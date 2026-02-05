@@ -13545,6 +13545,62 @@
         "isCorrect": true
       }
     ]
+  },
+
+        {
+    "id": 101,
+    "question": "Optimizing the response time in a database, can be made by:",
+    "answers": [
+      { "text": "a. Using clusters", "isCorrect": true },
+      { "text": "b. Creating optimized requests that are based on relational calculus and algebra", "isCorrect": false },
+      { "text": "c. Using views", "isCorrect": false },
+      { "text": "d. Using partitions", "isCorrect": true },
+      { "text": "e. Using indexes", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 102,
+    "question": "After running the command DROP TABLE employees CASCADE CONSTRAINTS;",
+    "answers": [
+      { "text": "a. Only the employees table is deleted.", "isCorrect": false },
+      { "text": "b. Only the data from the employees table is deleted.", "isCorrect": false },
+      { "text": "c. The employees table is not deleted if there are other tables that depend on it.", "isCorrect": false },
+      { "text": "d. The employees table is deleted, along with the integrity constraints on the tables that refer to it.", "isCorrect": true },
+      { "text": "e. Nothing is deleted.", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 103,
+    "question": "Choose the correct answer(s), referring to relational DBMS (RDBMS) vs NOSQL vs NewSQL.",
+    "answers": [
+      { "text": "a. RDBMS offers vertical scaling", "isCorrect": true },
+      { "text": "b. NOSQL offers SQL support", "isCorrect": false },
+      { "text": "c. NewSQL doesn't offer SQL support", "isCorrect": false },
+      { "text": "d. NOSQL offers horizontal scaling", "isCorrect": true },
+      { "text": "e. NewSQL offers horizontal scaling", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Having the following code, choose the correct answer(s). [Code snippet: update product_information p set product_name=replace(product_name, '_', ' ') ...]",
+    "answers": [
+      { "text": "a. Generates an error", "isCorrect": false },
+      { "text": "b. SELECT 1 FROM order_items o; displays the first row from the table", "isCorrect": false },
+      { "text": "c. Modifies the product's name, only for the products having a list_price larger than 100 or with no discount price.", "isCorrect": true },
+      { "text": "d. Modifies the product's name so that if it contains _ it will be replaced with space", "isCorrect": true },
+      { "text": "e. SELECT 1 FROM order_items o; displays 1 a few times", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Choose the correct statement(s), referring to indexes.",
+    "answers": [
+      { "text": "a. Indexes are automatically created when a unique constraint is created.", "isCorrect": true },
+      { "text": "b. Indexes are logically and physically independent of the data in the associated table.", "isCorrect": false },
+      { "text": "c. If an index is dropped, the applications will not be affected, but some queries might work slower.", "isCorrect": true },
+      { "text": "d. The indexes don't require additional storing space.", "isCorrect": false },
+      { "text": "e. The database automatically takes care of the indexes when an insert, update or delete operation is made.", "isCorrect": true }
+    ]
   }
 ];
 
@@ -13615,7 +13671,7 @@
                 return units;
             } else if (difficulty === 'book') {
                 return [
-                    { id: 'all', label: `Grile Carte`, sub: `Complete Set (1-100)`, min: 1, max: 100 }
+                    { id: 'all', label: `Grile Carte`, sub: `Complete Set (1-105)`, min: 1, max: 105 }
                 ];
             } else {
                 return [
@@ -13782,7 +13838,7 @@
         // --- 4. SCREENS ---
 
         function SetupScreen({ totalPool, onStart, hasSavedSession, onResume, difficulty, setDifficulty }) {
-            const [selectedCount, setSelectedCount] = useState(difficulty === 'easy' ? 28 : (difficulty === 'book' ? 100 : 30));
+            const [selectedCount, setSelectedCount] = useState(difficulty === 'easy' ? 28 : (difficulty === 'book' ? 105 : 30));
             const [customCount, setCustomCount] = useState("");
             const [isCustom, setIsCustom] = useState(false);
             const [mode, setMode] = useState('exam'); 
@@ -13818,7 +13874,7 @@
 
             const presetOptions = useMemo(() => {
                 if (difficulty === 'easy') return [5, 10, 20, 28];
-                if (difficulty === 'book') return [10, 25, 50, 100];
+                if (difficulty === 'book') return [10, 25, 50, 105];
                 return [10, 20, 30, 60]; 
             }, [difficulty]);
 
@@ -13856,7 +13912,7 @@
                                         <i className="ph-bold ph-cpu"></i> Generated (420)
                                     </button>
                                     <button onClick={() => setDifficulty('book')} className={`flex-1 py-2 rounded-md text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${difficulty === 'book' ? 'bg-white dark:bg-gray-600 text-purple-600 dark:text-purple-300 shadow-sm' : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'}`}>
-                                        <i className="ph-bold ph-book-open"></i> Grile Carte (100)
+                                        <i className="ph-bold ph-book-open"></i> Grile Carte (105)
                                     </button>
                                 </div>
                             </div>
