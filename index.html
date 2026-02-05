@@ -116,32 +116,6 @@
             ]
         },
         {
-            "id": 2,
-            "question": "Display the employees that have the same manager as the manager of their department.",
-            "answers": [
-                {
-                    "text": "select * from employees e, departments d where e.department_id = d.department_id and e.manager_id = d.manager_id;",
-                    "isCorrect": true
-                },
-                {
-                    "text": "select * from employees, departments;",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees natural join departments;",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees e join departments d using (manager_id, department_id);",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees e, departments d where e.manager_id = d.manager_id;",
-                    "isCorrect": false
-                }
-            ]
-        },
-        {
             "id": 3,
             "question": "In order to determine the DB efficiency, the following costs should be studied:",
             "answers": [
@@ -550,32 +524,6 @@
                 {
                     "text": "this is an example of hash partitioning.",
                     "isCorrect": true
-                }
-            ]
-        },
-        {
-            "id": 19,
-            "question": "Display the employees that have the same manager as the manager of their department.",
-            "answers": [
-                {
-                    "text": "select * from employees e, departments d where e.department_id=d.department_id and e.manager_id=d.manager_id;",
-                    "isCorrect": true
-                },
-                {
-                    "text": "select * from employees, departments;",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees natural join departments;",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees e join departments d using(manager_id,department_id);",
-                    "isCorrect": false
-                },
-                {
-                    "text": "select * from employees e, departments d where e.manager_id=d.manager_id;",
-                    "isCorrect": false
                 }
             ]
         },
