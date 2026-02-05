@@ -10944,8 +10944,8 @@
     }
 ];
 
-        // SET 3: BOOK SET (Book) - 100 Questions Total
-        const RAW_DATA_BOOK = [
+    // SET 3: BOOK SET (Book) - 100 Questions Total
+    const RAW_DATA_BOOK = [
   {
     "id": 1,
     "question": "The data model for the database is a set composed of:",
@@ -11492,7 +11492,7 @@
       }
     ]
   },
-{
+  {
     "id": 22,
     "question": "The design of RDB using the normalization technique:",
     "answers": [
@@ -12012,7 +12012,7 @@
       }
     ]
   },
-{
+  {
     "id": 42,
     "question": "In the methodology of developing databases, the entity-relationship diagram results from the:",
     "answers": [
@@ -12327,1229 +12327,1270 @@
   {
     "id": 54,
     "question": "In Oracle subpartitions can be:",
-    "answers":[
-    {
-      "text": "a) range",
-      "isCorrect": false
-    },
-    {
-      "text": "b) hash",
-      "isCorrect": true
-    },
-    {
-      "text": "c) list",
-      "isCorrect": true
-    },
-    {
-      "text": "d) index",
-      "isCorrect": false
-    },
-    {
-      "text": "e) cluster",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 55,
-  "question": "When creating range partitions, there must be specified:",
-  "answers": [
-    {
-      "text": "a) the partitioning method: range",
-      "isCorrect": true
-    },
-    {
-      "text": "b) the partitioning method: interval",
-      "isCorrect": false
-    },
-    {
-      "text": "c) the partition's column",
-      "isCorrect": true
-    },
-    {
-      "text": "d) the partition bounds",
-      "isCorrect": true
-    },
-    {
-      "text": "e) the partition values",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 56,
-  "question": "Whatever the partition's type, the following elements must be specified:",
-  "answers": [
-    {
-      "text": "a) the method",
-      "isCorrect": true
-    },
-    {
-      "text": "b) the intervals",
-      "isCorrect": false
-    },
-    {
-      "text": "c) the values",
-      "isCorrect": false
-    },
-    {
-      "text": "d) the partition columns",
-      "isCorrect": true
-    },
-    {
-      "text": "e) the number of partitions",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 57,
-  "question": "When creating range-hash partitions, there must be specified:",
-  "answers": [
-    {
-      "text": "a) the partitioning method: hash",
-      "isCorrect": false
-    },
-    {
-      "text": "b) the partition's column",
-      "isCorrect": true
-    },
-    {
-      "text": "c) the partition bounds",
-      "isCorrect": true
-    },
-    {
-      "text": "d) the subpartitioning method: hash",
-      "isCorrect": true
-    },
-    {
-      "text": "e) the subpartitioning method: range",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 58,
-  "question": "When creating hash partitions, there must be specified:",
-  "answers": [
-    {
-      "text": "a) the partition bounds",
-      "isCorrect": false
-    },
-    {
-      "text": "b) the partition intervals",
-      "isCorrect": false
-    },
-    {
-      "text": "c) the number of partitions",
-      "isCorrect": true
-    },
-    {
-      "text": "d) the columns of partitions",
-      "isCorrect": true
-    },
-    {
-      "text": "e) the partitioning method",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 59,
-  "question": "Clusters have:",
-  "answers": [
-    {
-      "text": "a) advantages for retrieving",
-      "isCorrect": true
-    },
-    {
-      "text": "b) advantages for updating",
-      "isCorrect": false
-    },
-    {
-      "text": "c) disadvantages for indexing",
-      "isCorrect": false
-    },
-    {
-      "text": "d) disadvantages for retrieving",
-      "isCorrect": false
-    },
-    {
-      "text": "e) disadvantages for updating",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 60,
-  "question": "Optimized requests can be obtained by:",
-  "answers": [
-    {
-      "text": "a) using indexes",
-      "isCorrect": true
-    },
-    {
-      "text": "b) using partitions",
-      "isCorrect": false
-    },
-    {
-      "text": "c) using the DBMS optimizer",
-      "isCorrect": false
-    },
-    {
-      "text": "d) using clusters",
-      "isCorrect": false
-    },
-    {
-      "text": "e) using views",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 61,
-  "question": "Optimizing the storing space can be made by:",
-  "answers": [
-    {
-      "text": "a) reusing data",
-      "isCorrect": true
-    },
-    {
-      "text": "b) reallocating the data",
-      "isCorrect": false
-    },
-    {
-      "text": "c) compaction of data",
-      "isCorrect": false
-    },
-    {
-      "text": "d) dynamic allocation of space",
-      "isCorrect": true
-    },
-    {
-      "text": "e) locking the accounts",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 62,
-  "question": "Clusters are created for tables that:",
-  "answers": [
-    {
-      "text": "a) are very big",
-      "isCorrect": false
-    },
-    {
-      "text": "b) are very small",
-      "isCorrect": false
-    },
-    {
-      "text": "c) are subjected to repeated requests and are rarely updated",
-      "isCorrect": true
-    },
-    {
-      "text": "d) are frequently queried together",
-      "isCorrect": true
-    },
-    {
-      "text": "e) participate in joins in multiple queries",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 63,
-  "question": "The decision for using clusters is made considering:",
-  "answers": [
-    {
-      "text": "a) the frequency of updates",
-      "isCorrect": true
-    },
-    {
-      "text": "b) the frequency of common queries on the clusters' indexes",
-      "isCorrect": false
-    },
-    {
-      "text": "c) the DBA's experience",
-      "isCorrect": false
-    },
-    {
-      "text": "d) the amount of data in tables",
-      "isCorrect": false
-    },
-    {
-      "text": "e) the number of indexes",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 64,
-  "question": "Clustering can be applied on:",
-  "answers": [
-    {
-      "text": "a) retail DB",
-      "isCorrect": false
-    },
-    {
-      "text": "b) telco DB",
-      "isCorrect": false
-    },
-    {
-      "text": "c) documentary DB",
-      "isCorrect": true
-    },
-    {
-      "text": "d) medical DB",
-      "isCorrect": false
-    },
-    {
-      "text": "e) airport DB",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 65,
-  "question": "The steps for creating a cluster index are:",
-  "answers": [
-    {
-      "text": "I. Create the view",
-      "isCorrect": false
-    },
-    {
-      "text": "II. Create the index",
-      "isCorrect": false
-    },
-    {
-      "text": "III. Create the cluster",
-      "isCorrect": true
-    },
-    {
-      "text": "IV. Insert data in cluster",
-      "isCorrect": true
-    },
-    {
-      "text": "V. Delete the view",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 66,
-  "question": "CREATE INDEX idx_1 ON CLUSTER cluster_3;",
-  "answers": [
-    {
-      "text": "a) is wrong because an index cannot be created on clusters",
-      "isCorrect": false
-    },
-    {
-      "text": "b) is wrong because the cluster has to have a table specified",
-      "isCorrect": false
-    },
-    {
-      "text": "c) is the command for creating a cluster index",
-      "isCorrect": true
-    },
-    {
-      "text": "d) is the command for creating a cluster table",
-      "isCorrect": false
-    },
-    {
-      "text": "e) assumes the cluster is already created",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 67,
-  "question": "ALL_CLUSTERS:",
-  "answers": [
-    {
-      "text": "a) is a view that contains all clusters from the DB",
-      "isCorrect": false
-    },
-    {
-      "text": "b) is a view that contains all clusters that are accessible to the current user",
-      "isCorrect": true
-    },
-    {
-      "text": "c) is a view that contains all clusters in user's schema",
-      "isCorrect": true
-    },
-    {
-      "text": "d) is a view that can be queried",
-      "isCorrect": true
-    },
-    {
-      "text": "e) is a cluster that can be queried",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 68,
-  "question": "Characteristics for the hierarchical structure:",
-  "answers": [
-    {
-      "text": "a) A subordinate can be reached in many ways",
-      "isCorrect": false
-    },
-    {
-      "text": "b) A subordinate node can have only one superior",
-      "isCorrect": true
-    },
-    {
-      "text": "c) A node can have any number of subordinates and superiors",
-      "isCorrect": false
-    },
-    {
-      "text": "d) A subordinate node must have many superiors",
-      "isCorrect": false
-    },
-    {
-      "text": "e) A superior may have one or many subordinates",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 69,
-  "question": "In a table one can have:",
-  "answers": [
-    {
-      "text": "a) A simple primary key",
-      "isCorrect": true
-    },
-    {
-      "text": "b) A composed primary key",
-      "isCorrect": true
-    },
-    {
-      "text": "c) A simple foreign key",
-      "isCorrect": true
-    },
-    {
-      "text": "d) A foreign primary key",
-      "isCorrect": false
-    },
-    {
-      "text": "e) A control key",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 70,
-  "question": "The conceptual schema is the result of:",
-  "answers": [
-    {
-      "text": "a) The system study",
-      "isCorrect": false
-    },
-    {
-      "text": "b) The system analysis",
-      "isCorrect": false
-    },
-    {
-      "text": "c) The application requirements",
-      "isCorrect": false
-    },
-    {
-      "text": "d) The database structure's design",
-      "isCorrect": true
-    },
-    {
-      "text": "e) The database functions' design",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 71,
-  "question": "The clusters are useful for:",
-  "answers": [
-    {
-      "text": "a) Optimizing the database access",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Requests",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Updates",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Data inserts",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Documentary databases",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 72,
-  "question": "A components database system architecture includes:",
-  "answers": [
-    {
-      "text": "a) data",
-      "isCorrect": true
-    },
-    {
-      "text": "b) database management system",
-      "isCorrect": true
-    },
-    {
-      "text": "c) application programs",
-      "isCorrect": true
-    },
-    {
-      "text": "d) legal and administrative regulations",
-      "isCorrect": false
-    },
-    {
-      "text": "e) hardware",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 73,
-  "question": "Having the table STUDENT (name, year, group, no_stud_group, group_secretary, birth_date), what affirmation(s) is(are) not true:",
-  "answers": [
-    {
-      "text": "a) The table is in 2NF",
-      "isCorrect": true
-    },
-    {
-      "text": "b) The table has a fully functionally dependence",
-      "isCorrect": true
-    },
-    {
-      "text": "c) The table has a non-transitive dependence",
-      "isCorrect": false
-    },
-    {
-      "text": "d) The table is normalized",
-      "isCorrect": true
-    },
-    {
-      "text": "e) The table has a composed primary key",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 74,
-  "question": "In the relational model:",
-  "answers": [
-    {
-      "text": "a) There is the “record” notion",
-      "isCorrect": false
-    },
-    {
-      "text": "b) The attributes that have a role in making the links between tables are called composed keys",
-      "isCorrect": false
-    },
-    {
-      "text": "c) The links between tables are described in DML",
-      "isCorrect": false
-    },
-    {
-      "text": "d) There is the “table schema” notion",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Projection, negation and existential are relational algebra operators",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 75,
-  "question": "The object is characterized by:",
-  "answers": [
-    {
-      "text": "a) identifier",
-      "isCorrect": true
-    },
-    {
-      "text": "b) methods",
-      "isCorrect": false
-    },
-    {
-      "text": "c) messages",
-      "isCorrect": false
-    },
-    {
-      "text": "d) public implementation",
-      "isCorrect": false
-    },
-    {
-      "text": "e) private interface",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 76,
-  "question": "Which of the following is NOT a characteristic of a database system?",
-  "answers": [
-    {
-      "text": "a) Data independence",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Controlled redundancy",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Centralized control",
-      "isCorrect": false
-    },
-    {
-      "text": "d) File-based processing",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Concurrent access",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 77,
-  "question": "In SQL, the GROUP BY clause is used to:",
-  "answers": [
-    {
-      "text": "a) sort rows",
-      "isCorrect": false
-    },
-    {
-      "text": "b) filter rows before grouping",
-      "isCorrect": false
-    },
-    {
-      "text": "c) group rows that have the same values in specified columns",
-      "isCorrect": true
-    },
-    {
-      "text": "d) join tables",
-      "isCorrect": false
-    },
-    {
-      "text": "e) define a view",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 78,
-  "question": "The HAVING clause in SQL is used to:",
-  "answers": [
-    {
-      "text": "a) filter rows before grouping",
-      "isCorrect": false
-    },
-    {
-      "text": "b) filter groups after aggregation",
-      "isCorrect": true
-    },
-    {
-      "text": "c) sort grouped results",
-      "isCorrect": false
-    },
-    {
-      "text": "d) specify join conditions",
-      "isCorrect": false
-    },
-    {
-      "text": "e) define computed columns",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 79,
-  "question": "A transaction in a DBMS must satisfy the ACID properties. 'C' stands for:",
-  "answers": [
-    {
-      "text": "a) Consistency",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Concurrency",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Control",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Commit",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Cache",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 80,
-  "question": "In Oracle, the command to enable row movement for a table (required for partition key updates) is:",
-  "answers": [
-    {
-      "text": "a) ALTER TABLE ... ENABLE ROW MOVEMENT",
-      "isCorrect": true
-    },
-    {
-      "text": "b) ALTER TABLE ... ALLOW MOVEMENT",
-      "isCorrect": false
-    },
-    {
-      "text": "c) SET ROW MOVEMENT ON",
-      "isCorrect": false
-    },
-    {
-      "text": "d) MODIFY TABLE ... MOVE ROWS",
-      "isCorrect": false
-    },
-    {
-      "text": "e) ENABLE TABLE MOVEMENT",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 81,
-  "question": "Having the following command: CREATE TABLE sales (invoice_no NUMBER, sale_year INT NOT NULL, sale_month INT NOT NULL, sale_day INT NOT NULL) PARTITION BY RANGE (sale_year, sale_month, sale_day) (PARTITION sales_q1 VALUES LESS THAN (1999, 04, 01), ...); what statement is true:",
-  "answers": [
-    {
-      "text": "a) A row with sale_year=1999, sale_month=8, and sale_day=1 would be stored in partition sales_q3.",
-      "isCorrect": true
-    },
-    {
-      "text": "b) A row with sale_year=1999, sale_month=10, and sale_day=11 would be stored in partition sales_q3.",
-      "isCorrect": false
-    },
-    {
-      "text": "c) this is an example of hash partitioning.",
-      "isCorrect": false
-    },
-    {
-      "text": "d) this is an example of range partitioning.",
-      "isCorrect": true
-    },
-    {
-      "text": "e) this is an example of list partitioning.",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 82,
-  "question": "What affirmation is it true:",
-  "answers": [
-    {
-      "text": "a) State-transition diagram comes from structural analysis",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Data flow diagram comes from functional analysis",
-      "isCorrect": true
-    },
-    {
-      "text": "c) State-transition diagram comes from functional analysis",
-      "isCorrect": false
-    },
-    {
-      "text": "d) State-transition diagram comes from dynamic analysis",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Entity-relationship diagram comes from conceptual analysis",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 83,
-  "question": "Choose the right answers about SQL commands:",
-  "answers": [
-    {
-      "text": "a) ALTER VIEW modifies a view",
-      "isCorrect": true
-    },
-    {
-      "text": "b) ALTER VIEW modifies a table",
-      "isCorrect": false
-    },
-    {
-      "text": "c) COMMIT completes all previous transactions",
-      "isCorrect": true
-    },
-    {
-      "text": "d) COMMIT is a command for updating",
-      "isCorrect": false
-    },
-    {
-      "text": "e) A view may be modified using CREATE OR REPLACE VIEW command.",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 84,
-  "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
-  "answers": [
-    {
-      "text": "a) There are 3 constraints defined for the STUDENTS table",
-      "isCorrect": true
-    },
-    {
-      "text": "b) The System names all the constraints",
-      "isCorrect": false
-    },
-    {
-      "text": "c) There is a referential constraint",
-      "isCorrect": false
-    },
-    {
-      "text": "d) IDS field has a domain constraint",
-      "isCorrect": false
-    },
-    {
-      "text": "e) an entity constraint is defined for the STUDENTS table",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 85,
-  "question": "The command: CREATE INDEX idx_cluster ON CLUSTER clust1;",
-  "answers": [
-    {
-      "text": "a) Creates a cluster called CLUST1",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Creates a table called CLUST1",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Creates an index called IDX_CLUSTER",
-      "isCorrect": true
-    },
-    {
-      "text": "d) Helps optimizing future requests",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Is not working",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 86,
-  "question": "The table STUDENT (id, name, addresses, group, year)",
-  "answers": [
-    {
-      "text": "a) Is not normalized",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Has group attributes",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Has repetitive attributes",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Has all attributes with basic values",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Has join dependences",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 87,
-  "question": "Characteristics for the network structure:",
-  "answers": [
-    {
-      "text": "a) A subordinate can be reached in multiple ways",
-      "isCorrect": true
-    },
-    {
-      "text": "b) A subordinate node can have only one superior",
-      "isCorrect": false
-    },
-    {
-      "text": "c) A node can have any number of subordinates and superiors",
-      "isCorrect": true
-    },
-    {
-      "text": "d) A superior may have one or many subordinates",
-      "isCorrect": true
-    },
-    {
-      "text": "e) A subordinate node must have many superiors",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 88,
-  "question": "In the design of OODB the objects can be grouped in:",
-  "answers": [
-    {
-      "text": "a) Composite objects = they have at least one multi-value property and all the properties are not objects",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Compound objects = they have at least one multi-value property and all the properties are not objects",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Aggregated objects = objects that represent groups of entities and contain group properties that are transmitted to all instances of subclasses (inheritance).",
-      "isCorrect": true
-    },
-    {
-      "text": "d) Simple objects = they have single-valued properties (domain with one value) and have properties which are objects",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Associated objects = independent objects that are designed to establish a link between other objects",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 89,
-  "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4); what statement is true:",
-  "answers": [
-    {
-      "text": "a) this is an example of range partitioning.",
-      "isCorrect": false
-    },
-    {
-      "text": "b) The \"id\" is the partitioning key.",
-      "isCorrect": true
-    },
-    {
-      "text": "c) this is an example of list partitioning.",
-      "isCorrect": false
-    },
-    {
-      "text": "d) The \"garden\" is the partitioning key.",
-      "isCorrect": false
-    },
-    {
-      "text": "e) this is an example of hash partitioning.",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 90,
-  "question": "Choose the right answers about SQL commands:",
-  "answers": [
-    {
-      "text": "a) A partition cannot be dropped",
-      "isCorrect": false
-    },
-    {
-      "text": "b) A partition can be dropped by using the DROP PARTITION command",
-      "isCorrect": false
-    },
-    {
-      "text": "c) A partition can be dropped by using the ALTER TABLE command",
-      "isCorrect": true
-    },
-    {
-      "text": "d) An index cannot be dropped",
-      "isCorrect": false
-    },
-    {
-      "text": "e) An index can be dropped using the DROP INDEX command",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 91,
-  "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
-  "answers": [
-    {
-      "text": "a) There are no integrity constraints",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Ck1 is a domain constraint",
-      "isCorrect": true
-    },
-    {
-      "text": "c) NAME field has a unique key constraint associated",
-      "isCorrect": false
-    },
-    {
-      "text": "d) IDS field has a unique key constraint associated",
-      "isCorrect": true
-    },
-    {
-      "text": "e) The primary key constraint has no name",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 92,
-  "question": "The command: CREATE TABLE products_cluster CLUSTER clust1(prod_id) AS SELECT * FROM products WHERE price>1000;",
-  "answers": [
-    {
-      "text": "a) Creates a cluster called CLUST1",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Creates a table called PRODUCTS_CLUSTER",
-      "isCorrect": true
-    },
-    {
-      "text": "c) Creates a cluster called PRODUCTS_CLUSTER",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Puts in the cluster only the products that have the price greater than 1000",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Is not working",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 93,
-  "question": "The table STUDENT (id, name, surname, faculty, city)",
-  "answers": [
-    {
-      "text": "a) Has a composed primary key",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Is normalized",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Is in the 3rd Normal Form",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Has a transitive dependence",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Has a non-transitive dependence",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 94,
-  "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4);",
-  "answers": [
-    {
-      "text": "a) The partitioning key is 'name'",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Each partition stores rows based on hash of 'id'",
-      "isCorrect": true
-    },
-    {
-      "text": "c) This is list partitioning",
-      "isCorrect": false
-    },
-    {
-      "text": "d) The number of partitions is 3",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Partition names are garden1–garden4",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 95,
-  "question": "In Oracle, to drop a partition, you use:",
-  "answers": [
-    {
-      "text": "a) DROP PARTITION",
-      "isCorrect": false
-    },
-    {
-      "text": "b) ALTER TABLE ... DROP PARTITION",
-      "isCorrect": true
-    },
-    {
-      "text": "c) DELETE PARTITION",
-      "isCorrect": false
-    },
-    {
-      "text": "d) REMOVE PARTITION",
-      "isCorrect": false
-    },
-    {
-      "text": "e) TRUNCATE PARTITION",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 96,
-  "question": "A clustered index in Oracle:",
-  "answers": [
-    {
-      "text": "a) Stores table data physically ordered by the index key",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Can be created on any table",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Requires the table to be organized as a cluster",
-      "isCorrect": true
-    },
-    {
-      "text": "d) Improves performance for range queries",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Cannot be unique",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 97,
-  "question": "Which of the following is true about views?",
-  "answers": [
-    {
-      "text": "a) A view can contain data from multiple tables",
-      "isCorrect": true
-    },
-    {
-      "text": "b) A view stores data physically",
-      "isCorrect": false
-    },
-    {
-      "text": "c) Views can be updated only if they are simple (single table, no aggregates)",
-      "isCorrect": true
-    },
-    {
-      "text": "d) CREATE OR REPLACE VIEW replaces an existing view",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Views improve security by restricting access",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 98,
-  "question": "In relational algebra, the natural join operator:",
-  "answers": [
-    {
-      "text": "a) Requires explicit attribute names",
-      "isCorrect": false
-    },
-    {
-      "text": "b) Combines tuples with equal values on common attributes",
-      "isCorrect": true
-    },
-    {
-      "text": "c) Is equivalent to Cartesian product + selection",
-      "isCorrect": true
-    },
-    {
-      "text": "d) Eliminates duplicate columns",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Is denoted by ⨝",
-      "isCorrect": true
-    }
-  ]
-},
-{
-  "id": 99,
-  "question": "The SQL command: SELECT city + state location FROM customers;",
-  "answers": [
-    {
-      "text": "a) Concatenates city and state into a column named location",
-      "isCorrect": true
-    },
-    {
-      "text": "b) Uses '+' as string concatenation (Oracle-specific)",
-      "isCorrect": true
-    },
-    {
-      "text": "c) Will fail in standard SQL (use || instead)",
-      "isCorrect": false
-    },
-    {
-      "text": "d) Returns one column",
-      "isCorrect": true
-    },
-    {
-      "text": "e) Is invalid because '+' is arithmetic only",
-      "isCorrect": false
-    }
-  ]
-},
-{
-  "id": 100,
-  "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4;",
-  "answers": [
-    {
-      "text": "a) This creates 4 partitions named SYS_P1, SYS_P2, etc.",
-      "isCorrect": true
-    },
-    {
-      "text": "b) The partitioning key must be NOT NULL",
-      "isCorrect": true
-    },
-    {
-      "text": "c) Rows are distributed evenly across partitions",
-      "isCorrect": true
-    },
-    {
-      "text": "d) You cannot specify storage clauses without STORE IN",
-      "isCorrect": false
-    },
-    {
-      "text": "e) Hash partitioning supports direct access via partition key",
-      "isCorrect": true
-    }
-  ]
-}
-]; // Paste your 100 questions JSON here
+    "answers": [
+      {
+        "text": "a) range",
+        "isCorrect": false
+      },
+      {
+        "text": "b) hash",
+        "isCorrect": true
+      },
+      {
+        "text": "c) list",
+        "isCorrect": true
+      },
+      {
+        "text": "d) index",
+        "isCorrect": false
+      },
+      {
+        "text": "e) cluster",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "question": "When creating range partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "a) the partitioning method: range",
+        "isCorrect": true
+      },
+      {
+        "text": "b) the partitioning method: interval",
+        "isCorrect": false
+      },
+      {
+        "text": "c) the partition's column",
+        "isCorrect": true
+      },
+      {
+        "text": "d) the partition bounds",
+        "isCorrect": true
+      },
+      {
+        "text": "e) the partition values",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Whatever the partition's type, the following elements must be specified:",
+    "answers": [
+      {
+        "text": "a) the method",
+        "isCorrect": true
+      },
+      {
+        "text": "b) the intervals",
+        "isCorrect": false
+      },
+      {
+        "text": "c) the values",
+        "isCorrect": false
+      },
+      {
+        "text": "d) the partition columns",
+        "isCorrect": true
+      },
+      {
+        "text": "e) the number of partitions",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "question": "When creating range-hash partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "a) the partitioning method: hash",
+        "isCorrect": false
+      },
+      {
+        "text": "b) the partition's column",
+        "isCorrect": true
+      },
+      {
+        "text": "c) the partition bounds",
+        "isCorrect": true
+      },
+      {
+        "text": "d) the subpartitioning method: hash",
+        "isCorrect": true
+      },
+      {
+        "text": "e) the subpartitioning method: range",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "question": "When creating hash partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "a) the partition bounds",
+        "isCorrect": false
+      },
+      {
+        "text": "b) the partition intervals",
+        "isCorrect": false
+      },
+      {
+        "text": "c) the number of partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "d) the columns of partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "e) the partitioning method",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Clusters have:",
+    "answers": [
+      {
+        "text": "a) advantages for retrieving",
+        "isCorrect": true
+      },
+      {
+        "text": "b) advantages for updating",
+        "isCorrect": false
+      },
+      {
+        "text": "c) disadvantages for indexing",
+        "isCorrect": false
+      },
+      {
+        "text": "d) disadvantages for retrieving",
+        "isCorrect": false
+      },
+      {
+        "text": "e) disadvantages for updating",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Optimized requests can be obtained by:",
+    "answers": [
+      {
+        "text": "a) using indexes",
+        "isCorrect": true
+      },
+      {
+        "text": "b) using partitions",
+        "isCorrect": false
+      },
+      {
+        "text": "c) using the DBMS optimizer",
+        "isCorrect": false
+      },
+      {
+        "text": "d) using clusters",
+        "isCorrect": false
+      },
+      {
+        "text": "e) using views",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Optimizing the storing space can be made by:",
+    "answers": [
+      {
+        "text": "a) reusing data",
+        "isCorrect": true
+      },
+      {
+        "text": "b) reallocating the data",
+        "isCorrect": false
+      },
+      {
+        "text": "c) compaction of data",
+        "isCorrect": false
+      },
+      {
+        "text": "d) dynamic allocation of space",
+        "isCorrect": true
+      },
+      {
+        "text": "e) locking the accounts",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Clusters are created for tables that:",
+    "answers": [
+      {
+        "text": "a) are very big",
+        "isCorrect": false
+      },
+      {
+        "text": "b) are very small",
+        "isCorrect": false
+      },
+      {
+        "text": "c) are subjected to repeated requests and are rarely updated",
+        "isCorrect": true
+      },
+      {
+        "text": "d) are frequently queried together",
+        "isCorrect": true
+      },
+      {
+        "text": "e) participate in joins in multiple queries",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "question": "The decision for using clusters is made considering:",
+    "answers": [
+      {
+        "text": "a) the frequency of updates",
+        "isCorrect": true
+      },
+      {
+        "text": "b) the frequency of common queries on the clusters' indexes",
+        "isCorrect": false
+      },
+      {
+        "text": "c) the DBA's experience",
+        "isCorrect": false
+      },
+      {
+        "text": "d) the amount of data in tables",
+        "isCorrect": false
+      },
+      {
+        "text": "e) the number of indexes",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Clustering can be applied on:",
+    "answers": [
+      {
+        "text": "a) retail DB",
+        "isCorrect": false
+      },
+      {
+        "text": "b) telco DB",
+        "isCorrect": false
+      },
+      {
+        "text": "c) documentary DB",
+        "isCorrect": true
+      },
+      {
+        "text": "d) medical DB",
+        "isCorrect": false
+      },
+      {
+        "text": "e) airport DB",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "question": "The steps for creating a cluster index are:",
+    "answers": [
+      {
+        "text": "I. Create the view",
+        "isCorrect": false
+      },
+      {
+        "text": "II. Create the index",
+        "isCorrect": false
+      },
+      {
+        "text": "III. Create the cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "IV. Insert data in cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "V. Delete the view",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "question": "CREATE INDEX idx_1 ON CLUSTER cluster_3;",
+    "answers": [
+      {
+        "text": "a) is wrong because an index cannot be created on clusters",
+        "isCorrect": false
+      },
+      {
+        "text": "b) is wrong because the cluster has to have a table specified",
+        "isCorrect": false
+      },
+      {
+        "text": "c) is the command for creating a cluster index",
+        "isCorrect": true
+      },
+      {
+        "text": "d) is the command for creating a cluster table",
+        "isCorrect": false
+      },
+      {
+        "text": "e) assumes the cluster is already created",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "question": "ALL_CLUSTERS:",
+    "answers": [
+      {
+        "text": "a) is a view that contains all clusters from the DB",
+        "isCorrect": false
+      },
+      {
+        "text": "b) is a view that contains all clusters that are accessible to the current user",
+        "isCorrect": true
+      },
+      {
+        "text": "c) is a view that contains all clusters in user's schema",
+        "isCorrect": true
+      },
+      {
+        "text": "d) is a view that can be queried",
+        "isCorrect": true
+      },
+      {
+        "text": "e) is a cluster that can be queried",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Characteristics for the hierarchical structure:",
+    "answers": [
+      {
+        "text": "a) A subordinate can be reached in many ways",
+        "isCorrect": false
+      },
+      {
+        "text": "b) A subordinate node can have only one superior",
+        "isCorrect": true
+      },
+      {
+        "text": "c) A node can have any number of subordinates and superiors",
+        "isCorrect": false
+      },
+      {
+        "text": "d) A subordinate node must have many superiors",
+        "isCorrect": false
+      },
+      {
+        "text": "e) A superior may have one or many subordinates",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "question": "In a table one can have:",
+    "answers": [
+      {
+        "text": "a) A simple primary key",
+        "isCorrect": true
+      },
+      {
+        "text": "b) A composed primary key",
+        "isCorrect": true
+      },
+      {
+        "text": "c) A simple foreign key",
+        "isCorrect": true
+      },
+      {
+        "text": "d) A foreign primary key",
+        "isCorrect": false
+      },
+      {
+        "text": "e) A control key",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "question": "The conceptual schema is the result of:",
+    "answers": [
+      {
+        "text": "a) The system study",
+        "isCorrect": false
+      },
+      {
+        "text": "b) The system analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "c) The application requirements",
+        "isCorrect": false
+      },
+      {
+        "text": "d) The database structure's design",
+        "isCorrect": true
+      },
+      {
+        "text": "e) The database functions' design",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "question": "The clusters are useful for:",
+    "answers": [
+      {
+        "text": "a) Optimizing the database access",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Requests",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Updates",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Data inserts",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Documentary databases",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "question": "A components database system architecture includes:",
+    "answers": [
+      {
+        "text": "a) data",
+        "isCorrect": true
+      },
+      {
+        "text": "b) database management system",
+        "isCorrect": true
+      },
+      {
+        "text": "c) application programs",
+        "isCorrect": true
+      },
+      {
+        "text": "d) legal and administrative regulations",
+        "isCorrect": false
+      },
+      {
+        "text": "e) hardware",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Having the table STUDENT (name, year, group, no_stud_group, group_secretary, birth_date), what affirmation(s) is(are) not true:",
+    "answers": [
+      {
+        "text": "a) The table is in 2NF",
+        "isCorrect": true
+      },
+      {
+        "text": "b) The table has a fully functionally dependence",
+        "isCorrect": true
+      },
+      {
+        "text": "c) The table has a non-transitive dependence",
+        "isCorrect": false
+      },
+      {
+        "text": "d) The table is normalized",
+        "isCorrect": true
+      },
+      {
+        "text": "e) The table has a composed primary key",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "question": "In the relational model:",
+    "answers": [
+      {
+        "text": "a) There is the “record” notion",
+        "isCorrect": false
+      },
+      {
+        "text": "b) The attributes that have a role in making the links between tables are called composed keys",
+        "isCorrect": false
+      },
+      {
+        "text": "c) The links between tables are described in DML",
+        "isCorrect": false
+      },
+      {
+        "text": "d) There is the “table schema” notion",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Projection, negation and existential are relational algebra operators",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "question": "The object is characterized by:",
+    "answers": [
+      {
+        "text": "a) identifier",
+        "isCorrect": true
+      },
+      {
+        "text": "b) methods",
+        "isCorrect": false
+      },
+      {
+        "text": "c) messages",
+        "isCorrect": false
+      },
+      {
+        "text": "d) public implementation",
+        "isCorrect": false
+      },
+      {
+        "text": "e) private interface",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Which of the following is NOT a characteristic of a database system?",
+    "answers": [
+      {
+        "text": "a) Data independence",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Controlled redundancy",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Centralized control",
+        "isCorrect": false
+      },
+      {
+        "text": "d) File-based processing",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Concurrent access",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "question": "In SQL, the GROUP BY clause is used to:",
+    "answers": [
+      {
+        "text": "a) sort rows",
+        "isCorrect": false
+      },
+      {
+        "text": "b) filter rows before grouping",
+        "isCorrect": false
+      },
+      {
+        "text": "c) group rows that have the same values in specified columns",
+        "isCorrect": true
+      },
+      {
+        "text": "d) join tables",
+        "isCorrect": false
+      },
+      {
+        "text": "e) define a view",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "question": "The HAVING clause in SQL is used to:",
+    "answers": [
+      {
+        "text": "a) filter rows before grouping",
+        "isCorrect": false
+      },
+      {
+        "text": "b) filter groups after aggregation",
+        "isCorrect": true
+      },
+      {
+        "text": "c) sort grouped results",
+        "isCorrect": false
+      },
+      {
+        "text": "d) specify join conditions",
+        "isCorrect": false
+      },
+      {
+        "text": "e) define computed columns",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "question": "A transaction in a DBMS must satisfy the ACID properties. 'C' stands for:",
+    "answers": [
+      {
+        "text": "a) Consistency",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Concurrency",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Control",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Commit",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Cache",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "question": "In Oracle, the command to enable row movement for a table (required for partition key updates) is:",
+    "answers": [
+      {
+        "text": "a) ALTER TABLE ... ENABLE ROW MOVEMENT",
+        "isCorrect": true
+      },
+      {
+        "text": "b) ALTER TABLE ... ALLOW MOVEMENT",
+        "isCorrect": false
+      },
+      {
+        "text": "c) SET ROW MOVEMENT ON",
+        "isCorrect": false
+      },
+      {
+        "text": "d) MODIFY TABLE ... MOVE ROWS",
+        "isCorrect": false
+      },
+      {
+        "text": "e) ENABLE TABLE MOVEMENT",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Having the following command: CREATE TABLE sales (invoice_no NUMBER, sale_year INT NOT NULL, sale_month INT NOT NULL, sale_day INT NOT NULL) PARTITION BY RANGE (sale_year, sale_month, sale_day) (PARTITION sales_q1 VALUES LESS THAN (1999, 04, 01), ...); what statement is true:",
+    "answers": [
+      {
+        "text": "a) A row with sale_year=1999, sale_month=8, and sale_day=1 would be stored in partition sales_q3.",
+        "isCorrect": true
+      },
+      {
+        "text": "b) A row with sale_year=1999, sale_month=10, and sale_day=11 would be stored in partition sales_q3.",
+        "isCorrect": false
+      },
+      {
+        "text": "c) this is an example of hash partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "d) this is an example of range partitioning.",
+        "isCorrect": true
+      },
+      {
+        "text": "e) this is an example of list partitioning.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "question": "What affirmation is it true:",
+    "answers": [
+      {
+        "text": "a) State-transition diagram comes from structural analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Data flow diagram comes from functional analysis",
+        "isCorrect": true
+      },
+      {
+        "text": "c) State-transition diagram comes from functional analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "d) State-transition diagram comes from dynamic analysis",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Entity-relationship diagram comes from conceptual analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Choose the right answers about SQL commands:",
+    "answers": [
+      {
+        "text": "a) ALTER VIEW modifies a view",
+        "isCorrect": true
+      },
+      {
+        "text": "b) ALTER VIEW modifies a table",
+        "isCorrect": false
+      },
+      {
+        "text": "c) COMMIT completes all previous transactions",
+        "isCorrect": true
+      },
+      {
+        "text": "d) COMMIT is a command for updating",
+        "isCorrect": false
+      },
+      {
+        "text": "e) A view may be modified using CREATE OR REPLACE VIEW command.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
+    "answers": [
+      {
+        "text": "a) There are 3 constraints defined for the STUDENTS table",
+        "isCorrect": true
+      },
+      {
+        "text": "b) The System names all the constraints",
+        "isCorrect": false
+      },
+      {
+        "text": "c) There is a referential constraint",
+        "isCorrect": false
+      },
+      {
+        "text": "d) IDS field has a domain constraint",
+        "isCorrect": false
+      },
+      {
+        "text": "e) an entity constraint is defined for the STUDENTS table",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "question": "The command: CREATE INDEX idx_cluster ON CLUSTER clust1;",
+    "answers": [
+      {
+        "text": "a) Creates a cluster called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Creates a table called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Creates an index called IDX_CLUSTER",
+        "isCorrect": true
+      },
+      {
+        "text": "d) Helps optimizing future requests",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Is not working",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "question": "The table STUDENT (id, name, addresses, group, year)",
+    "answers": [
+      {
+        "text": "a) Is not normalized",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Has group attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Has repetitive attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Has all attributes with basic values",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Has join dependences",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Characteristics for the network structure:",
+    "answers": [
+      {
+        "text": "a) A subordinate can be reached in multiple ways",
+        "isCorrect": true
+      },
+      {
+        "text": "b) A subordinate node can have only one superior",
+        "isCorrect": false
+      },
+      {
+        "text": "c) A node can have any number of subordinates and superiors",
+        "isCorrect": true
+      },
+      {
+        "text": "d) A superior may have one or many subordinates",
+        "isCorrect": true
+      },
+      {
+        "text": "e) A subordinate node must have many superiors",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "question": "In the design of OODB the objects can be grouped in:",
+    "answers": [
+      {
+        "text": "a) Composite objects = they have at least one multi-value property and all the properties are not objects",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Compound objects = they have at least one multi-value property and all the properties are not objects",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Aggregated objects = objects that represent groups of entities and contain group properties that are transmitted to all instances of subclasses (inheritance).",
+        "isCorrect": true
+      },
+      {
+        "text": "d) Simple objects = they have single-valued properties (domain with one value) and have properties which are objects",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Associated objects = independent objects that are designed to establish a link between other objects",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4); what statement is true:",
+    "answers": [
+      {
+        "text": "a) this is an example of range partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "b) The \"id\" is the partitioning key.",
+        "isCorrect": true
+      },
+      {
+        "text": "c) this is an example of list partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "d) The \"garden\" is the partitioning key.",
+        "isCorrect": false
+      },
+      {
+        "text": "e) this is an example of hash partitioning.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Choose the right answers about SQL commands:",
+    "answers": [
+      {
+        "text": "a) A partition cannot be dropped",
+        "isCorrect": false
+      },
+      {
+        "text": "b) A partition can be dropped by using the DROP PARTITION command",
+        "isCorrect": false
+      },
+      {
+        "text": "c) A partition can be dropped by using the ALTER TABLE command",
+        "isCorrect": true
+      },
+      {
+        "text": "d) An index cannot be dropped",
+        "isCorrect": false
+      },
+      {
+        "text": "e) An index can be dropped using the DROP INDEX command",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
+    "answers": [
+      {
+        "text": "a) There are no integrity constraints",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Ck1 is a domain constraint",
+        "isCorrect": true
+      },
+      {
+        "text": "c) NAME field has a unique key constraint associated",
+        "isCorrect": false
+      },
+      {
+        "text": "d) IDS field has a unique key constraint associated",
+        "isCorrect": true
+      },
+      {
+        "text": "e) The primary key constraint has no name",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "question": "The command: CREATE TABLE products_cluster CLUSTER clust1(prod_id) AS SELECT * FROM products WHERE price>1000;",
+    "answers": [
+      {
+        "text": "a) Creates a cluster called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Creates a table called PRODUCTS_CLUSTER",
+        "isCorrect": true
+      },
+      {
+        "text": "c) Creates a cluster called PRODUCTS_CLUSTER",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Puts in the cluster only the products that have the price greater than 1000",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Is not working",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "question": "The table STUDENT (id, name, surname, faculty, city)",
+    "answers": [
+      {
+        "text": "a) Has a composed primary key",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Is normalized",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Is in the 3rd Normal Form",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Has a transitive dependence",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Has a non-transitive dependence",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4);",
+    "answers": [
+      {
+        "text": "a) The partitioning key is 'name'",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Each partition stores rows based on hash of 'id'",
+        "isCorrect": true
+      },
+      {
+        "text": "c) This is list partitioning",
+        "isCorrect": false
+      },
+      {
+        "text": "d) The number of partitions is 3",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Partition names are garden1–garden4",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "question": "In Oracle, to drop a partition, you use:",
+    "answers": [
+      {
+        "text": "a) DROP PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "b) ALTER TABLE ... DROP PARTITION",
+        "isCorrect": true
+      },
+      {
+        "text": "c) DELETE PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "d) REMOVE PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "e) TRUNCATE PARTITION",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "question": "A clustered index in Oracle:",
+    "answers": [
+      {
+        "text": "a) Stores table data physically ordered by the index key",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Can be created on any table",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Requires the table to be organized as a cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "d) Improves performance for range queries",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Cannot be unique",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Which of the following is true about views?",
+    "answers": [
+      {
+        "text": "a) A view can contain data from multiple tables",
+        "isCorrect": true
+      },
+      {
+        "text": "b) A view stores data physically",
+        "isCorrect": false
+      },
+      {
+        "text": "c) Views can be updated only if they are simple (single table, no aggregates)",
+        "isCorrect": true
+      },
+      {
+        "text": "d) CREATE OR REPLACE VIEW replaces an existing view",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Views improve security by restricting access",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "question": "In relational algebra, the natural join operator:",
+    "answers": [
+      {
+        "text": "a) Requires explicit attribute names",
+        "isCorrect": false
+      },
+      {
+        "text": "b) Combines tuples with equal values on common attributes",
+        "isCorrect": true
+      },
+      {
+        "text": "c) Is equivalent to Cartesian product + selection",
+        "isCorrect": true
+      },
+      {
+        "text": "d) Eliminates duplicate columns",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Is denoted by ⨝",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "question": "The SQL command: SELECT city + state location FROM customers;",
+    "answers": [
+      {
+        "text": "a) Concatenates city and state into a column named location",
+        "isCorrect": true
+      },
+      {
+        "text": "b) Uses '+' as string concatenation (Oracle-specific)",
+        "isCorrect": true
+      },
+      {
+        "text": "c) Will fail in standard SQL (use || instead)",
+        "isCorrect": false
+      },
+      {
+        "text": "d) Returns one column",
+        "isCorrect": true
+      },
+      {
+        "text": "e) Is invalid because '+' is arithmetic only",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4;",
+    "answers": [
+      {
+        "text": "a) This creates 4 partitions named SYS_P1, SYS_P2, etc.",
+        "isCorrect": true
+      },
+      {
+        "text": "b) The partitioning key must be NOT NULL",
+        "isCorrect": true
+      },
+      {
+        "text": "c) Rows are distributed evenly across partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "d) You cannot specify storage clauses without STORE IN",
+        "isCorrect": false
+      },
+      {
+        "text": "e) Hash partitioning supports direct access via partition key",
+        "isCorrect": true
+      }
+    ]
+  }
+];
 
         // --- 2. LOGICĂ PROCESARE ---
         
+        // Helper to calculate score for a single question based on new rules
+        const calculatePointsForQuestion = (question, userAnswers, totalQuestions) => {
+            if (!question || !totalQuestions) return 0;
+            
+            // Handle potentially undefined userAnswers (if skipping question)
+            const safeUserAnswers = userAnswers || [];
+            
+            const totalCorrect = question.correctAnswers.length;
+            
+            // Max possible score per test is 5.0
+            // Value of one question = 5.0 / Total Questions
+            const maxQuestionScore = 5.0 / totalQuestions;
+            
+            // SPECIAL CASE: If NO answers are correct, user MUST select NOTHING to get points.
+            if (totalCorrect === 0) {
+                // If user selected nothing (empty array), they are correct
+                if (safeUserAnswers.length === 0) {
+                    return maxQuestionScore;
+                } else {
+                    // If user selected something, it's wrong.
+                    // Score is 0 (or penalty, but logically 0 fits best for "completely wrong premise")
+                    return 0; 
+                }
+            }
+            
+            const valuePerCorrect = maxQuestionScore / totalCorrect;
+            // Penalty is 20% of the specific question's value (ratio maintained from 0.1/0.5)
+            const penalty = maxQuestionScore * 0.2;
+            
+            let correctSelections = 0;
+            let wrongSelections = 0;
+            
+            safeUserAnswers.forEach(id => {
+                if (question.correctAnswers.includes(id)) correctSelections++;
+                else wrongSelections++;
+            });
+            
+            const rawScore = (correctSelections * valuePerCorrect) - (wrongSelections * penalty);
+            return Math.max(0, rawScore);
+        };
+
         const getUnitConfig = (difficulty) => {
             if (difficulty === 'hard') {
                 const perUnit = 30;
@@ -13573,12 +13614,10 @@
                 }
                 return units;
             } else if (difficulty === 'book') {
-                // BOOK SET: 1 Chapter, 100 questions
                 return [
                     { id: 'all', label: `Grile Carte`, sub: `Complete Set (1-100)`, min: 1, max: 100 }
                 ];
             } else {
-                // EASY SET: 1 Chapter, 28 questions
                 return [
                     { id: 'all', label: `Previous Exam`, sub: `Complete Set (1-28)`, min: 1, max: 28 }
                 ];
@@ -13594,7 +13633,6 @@
             return newArray;
         };
 
-        // PROCESS QUESTIONS (Detect multiple correct answers)
         function processQuestions(rawData) {
             if (!rawData) return [];
             return rawData.map(q => {
@@ -13610,8 +13648,8 @@
                     id: q.id,
                     text: q.question,
                     options: options,
-                    correctAnswers: correctAnswers, // Array of correct IDs
-                    isMultiple: correctAnswers.length > 1 // Flag for UI
+                    correctAnswers: correctAnswers, 
+                    isMultiple: correctAnswers.length > 1 
                 };
             });
         }
@@ -13642,10 +13680,9 @@
             );
         }
 
-        function QuestionCard({ question, index, selectedOptions, onSelect, showFeedback, mode = 'exam' }) {
+        function QuestionCard({ question, index, selectedOptions, onSelect, showFeedback, score, mode = 'exam' }) {
             if (!question) return null;
 
-            // Ensure selectedOptions is always an array
             const currentSelection = selectedOptions || [];
 
             return (
@@ -13664,6 +13701,13 @@
                                 <span className="inline-block px-1.5 py-0.5 bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-200 text-[10px] font-bold rounded uppercase tracking-wide flex items-center gap-1">
                                     <i className="ph-bold ph-check-square"></i>
                                     Multiple Answers
+                                </span>
+                            )}
+                            {showFeedback && typeof score === 'number' && (
+                                <span className={`inline-block px-1.5 py-0.5 text-[10px] font-bold rounded uppercase tracking-wide border ${
+                                    score > 0 ? 'bg-green-100 text-green-700 border-green-200 dark:bg-green-900/30 dark:text-green-300 dark:border-green-800' : 'bg-red-100 text-red-700 border-red-200 dark:bg-red-900/30 dark:text-red-300 dark:border-red-800'
+                                }`}>
+                                    {Number(score).toFixed(3).replace(/\.?0+$/, '')} pts
                                 </span>
                             )}
                         </div>
@@ -13703,7 +13747,7 @@
                                 <button 
                                     key={opt.id}
                                     onClick={() => onSelect(opt.id, question.isMultiple)}
-                                    disabled={showFeedback && mode === 'exam'} // Disable after validation or if strict exam
+                                    disabled={showFeedback && mode === 'exam'} 
                                     className={btnClass}
                                 >
                                     <div className={`flex-shrink-0 w-6 h-6 flex items-center justify-center text-xs font-bold border transition-colors ${
@@ -13775,7 +13819,7 @@
             const presetOptions = useMemo(() => {
                 if (difficulty === 'easy') return [5, 10, 20, 28];
                 if (difficulty === 'book') return [10, 25, 50, 100];
-                return [10, 20, 30, 60]; // hard
+                return [10, 20, 30, 60]; 
             }, [difficulty]);
 
             return (
@@ -13872,7 +13916,6 @@
             const [isChecked, setIsChecked] = useState(false);
 
             useEffect(() => {
-                // Reset check state when moving to a new question
                 setIsChecked(false);
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             }, [currentIdx]);
@@ -13881,27 +13924,11 @@
             const currentQ = questions[currentIdx];
             if (!currentQ) return <div>Error loading question.</div>;
 
-            // In exam mode, isAnswered just means user selected > 0 options (for validation to allow check)
             const isAnswered = answers[currentQ.id] && answers[currentQ.id].length > 0;
+            // Pass total questions count for correct weighting
+            // Safe to pass answers[currentQ.id] even if undefined, function handles it
+            const currentPoints = isChecked ? calculatePointsForQuestion(currentQ, answers[currentQ.id], questions.length) : 0;
             
-            // Score calc (hidden until end)
-            const score = useMemo(() => {
-                let correct = 0, wrong = 0;
-                Object.keys(answers).forEach(qid => {
-                    const q = questions.find(q => q.id === parseInt(qid));
-                    if(q) {
-                        const userAns = answers[qid] || [];
-                        const correctAns = q.correctAnswers;
-                        if (userAns.length === correctAns.length && userAns.every(v => correctAns.includes(v))) {
-                            correct++;
-                        } else {
-                            wrong++;
-                        }
-                    }
-                });
-                return { correct, wrong };
-            }, [answers, questions]);
-
             const progress = ((currentIdx + 1) / questions.length) * 100;
 
             const handleAction = () => {
@@ -13916,7 +13943,6 @@
                 <div className="min-h-screen flex flex-col max-w-xl mx-auto p-4 fade-in pb-20">
                     <ExitButton onExit={onExit} />
                     
-                    {/* Header Compact */}
                     <div className="sticky top-0 z-10 bg-gray-50 dark:bg-gray-900 pt-2 pb-3 mb-1">
                         <div className="flex justify-between items-center mb-2 bg-white dark:bg-gray-800 px-4 py-2 rounded-lg shadow-sm border border-gray-100 dark:border-gray-700">
                             <div>
@@ -13942,21 +13968,21 @@
                         index={currentIdx}
                         selectedOptions={answers[currentQ.id]}
                         onSelect={(optId, isMulti) => onAnswer(currentQ.id, optId, isMulti)}
-                        showFeedback={isChecked} // Show feedback if checked
+                        showFeedback={isChecked} 
+                        score={currentPoints}
                         mode="exam"
                     />
 
-                    {/* Footer - "Check/Next" button for Exam Mode */}
                     <div className="fixed bottom-0 left-0 w-full bg-white/95 dark:bg-gray-800/95 backdrop-blur-md border-t border-gray-200 dark:border-gray-700 p-3 flex justify-center z-20">
                         <div className="w-full max-w-xl">
                             <button 
                                 onClick={handleAction}
                                 className={`w-full py-3 text-white text-sm font-bold rounded-xl shadow-lg transition transform active:scale-[0.98] flex items-center justify-center gap-2 ${
-                                    isAnswered 
-                                    ? (isChecked ? 'bg-gray-900 dark:bg-white text-white dark:text-gray-900' : 'bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700')
-                                    : 'bg-gray-400 dark:bg-gray-700 cursor-not-allowed'
+                                    isChecked 
+                                    ? 'bg-gray-900 dark:bg-white text-white dark:text-gray-900' 
+                                    : 'bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700'
                                 }`}
-                                disabled={!isAnswered}
+                                // Disabled check removed entirely to allow empty submission
                             >
                                 <span>
                                     {!isChecked 
@@ -14030,6 +14056,7 @@
                                 selectedOptions={answers[q.id]}
                                 onSelect={(optId, isMulti) => !isSubmitted && onAnswer(q.id, optId, isMulti)}
                                 showFeedback={isSubmitted} 
+                                score={isSubmitted ? calculatePointsForQuestion(q, answers[q.id], questions.length) : undefined}
                                 mode="practice"
                             />
                         ))}
@@ -14087,15 +14114,21 @@
                         </div>
 
                         <h2 className={`text-2xl font-bold mb-1 ${colorClass}`}>{message}</h2>
-                        <p className="text-sm text-gray-500 dark:text-gray-400 mb-6">Quiz completed.</p>
+                        
+                        <div className="mb-6 p-4 bg-indigo-50 dark:bg-indigo-900/20 rounded-xl border border-indigo-100 dark:border-indigo-800">
+                            <span className="block text-xs font-bold text-indigo-500 dark:text-indigo-400 uppercase tracking-wide mb-1">Total Points</span>
+                            <span className="text-3xl font-bold text-indigo-700 dark:text-indigo-300">
+                                {score.totalPoints.toFixed(2)} <span className="text-sm font-medium text-indigo-400">/ 5.00</span>
+                            </span>
+                        </div>
 
                         <div className="grid grid-cols-2 gap-3 mb-6">
                             <div className="p-3 bg-green-50 dark:bg-green-900/20 rounded-xl border border-green-100 dark:border-green-800">
-                                <p className="text-green-600 dark:text-green-400 font-bold text-[10px] uppercase tracking-wider mb-0.5">Correct</p>
+                                <p className="text-green-600 dark:text-green-400 font-bold text-[10px] uppercase tracking-wider mb-0.5">Perfect</p>
                                 <p className="text-2xl font-bold text-green-700 dark:text-green-300">{score.correct}</p>
                             </div>
                             <div className="p-3 bg-red-50 dark:bg-red-900/20 rounded-xl border border-red-100 dark:border-red-800">
-                                <p className="text-red-600 dark:text-red-400 font-bold text-[10px] uppercase tracking-wider mb-0.5">Wrong</p>
+                                <p className="text-red-600 dark:text-red-400 font-bold text-[10px] uppercase tracking-wider mb-0.5">Wrong/Partial</p>
                                 <p className="text-2xl font-bold text-red-700 dark:text-red-300">{score.wrong}</p>
                             </div>
                         </div>
@@ -14276,16 +14309,24 @@
             const calculateScore = () => {
                 let correct = 0;
                 let wrong = 0;
+                let totalPoints = 0;
+
                 activeQuestions.forEach(q => {
                     const userAns = answers[q.id] || [];
                     const correctAns = q.correctAnswers;
+                    
+                    // Count perfect matches for statistics
                     if (userAns.length === correctAns.length && userAns.every(v => correctAns.includes(v))) {
                         correct++;
                     } else {
                         wrong++;
                     }
+
+                    // Calculate points with correct weighting
+                    totalPoints += calculatePointsForQuestion(q, userAns, activeQuestions.length);
                 });
-                return { correct, wrong };
+                
+                return { correct, wrong, totalPoints };
             };
 
             return (
