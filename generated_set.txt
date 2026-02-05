@@ -1,0 +1,2748 @@
+### Course 1 Questions
+1. Which of the following correctly describes the evolution of data organization in external memory?
+a) Sequential files → Sequential, indexed, direct files → Hierarchical, network databases → Relational databases → Object-oriented databases (Correct)
+b) Sequential files → Hierarchical, network databases → Sequential, indexed, direct files → Relational databases → Object-oriented databases
+c) Sequential files → Relational databases → Hierarchical, network databases → Sequential, indexed, direct files → Object-oriented databases
+d) Sequential files → Sequential, indexed, direct files → Relational databases → Hierarchical, network databases → Object-oriented databases
+e) Sequential files → Sequential, indexed, direct files → Object-oriented databases → Relational databases → Hierarchical, network databases
+
+2. Which of the following are characteristics of BIG DATA? (Select all that apply)
+a) Volume - huge amount of data (Correct)
+b) Velocity - high speed of data generation (Correct)
+c) Variety - structured data only
+d) Veracity - data certainty (Correct)
+e) Value - adds value to the business (Correct)
+
+3. Which of the following correctly describes the relationship between data, information, knowledge, and insight?
+a) Data: Employee Smith has 40 customers; Information: Employee Smith has 40 customers while other employees have an average of 20 customers; Knowledge: 40 vs 20 customers; Insight: Employee Smith will have a salary raise (Correct)
+b) Data: 40 vs 20 customers; Information: Employee Smith has 40 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith will have a salary raise
+c) Data: Employee Smith will have a salary raise; Information: 40 vs 20 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith has 40 customers
+d) Data: Employee Smith has 40 customers while other employees have an average of 20 customers; Information: Employee Smith has 40 customers; Knowledge: 40 vs 20 customers; Insight: Employee Smith will have a salary raise
+e) Data: Employee Smith has 40 customers; Information: 40 vs 20 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith will have a salary raise
+
+4. Which of the following are characteristics of a database?
+a) Organized, coherent, structured data (Correct)
+b) Minimum redundancy and control (Correct)
+c) Accessible to multiple users in a useful time (Correct)
+d) Data stored only in internal memory
+e) Data stored in a single file with no relationships
+
+5. Which of the following correctly describes the generations of database systems?
+a) First generation: hierarchical and network DB (until late 70s) (Correct)
+b) Second generation: object-oriented DB (late 80s and up to now)
+c) Third generation: relational DB (late 70s until now) (Correct)
+d) Advanced DB: spatial, MM, mobile, NoSQL (Correct)
+e) First generation: relational DB (until late 70s)
+
+6. Which of the following is NOT a characteristic of the file system compared to a database?
+a) Data is kept in programs
+b) The type of data must be homogeneous in the file
+c) Data is stored separately in disk files
+d) Data structure is stored in the database dictionary (Correct)
+e) File extensions typically include .txt
+
+7. Which of the following is true about the difference between network DB and graph DB?
+a) Network DB uses fixed record with a predefined set of fields while graph DB uses arbitrary key/value pairs on nodes/vertices and relations/edges (Correct)
+b) Network DB uses arbitrary key/value pairs while graph DB uses fixed record with a predefined set of fields
+c) Network DB stores data in tables while graph DB stores data in files
+d) Network DB is used for structured data while graph DB is used for unstructured data
+e) Network DB is a third generation database while graph DB is a first generation database
+
+8. Which of the following statements about database components is NOT true?
+a) Data is organized in a database according to a logical data model (Correct)
+b) Software is necessary for developing and implementing the database
+c) Auxiliary elements contribute to the development and functioning of the entire DBS
+d) The conceptual level is given by the database administrator's view over data
+e) The physical level is given by the system analyst's view over data
+
+9. Which of the following correctly describes the characteristics of a file?
+a) Modifying a file can mean inserting, updating or deleting records (Correct)
+b) The type of data must be heterogeneous in the file
+c) Processing the data file refers to the type and frequency of operations made on records (Correct)
+d) The amount of data in files is measured in megabytes only
+e) Files can contain data from multiple real-world entities (Correct)
+
+10. Which of the following are aspects of the evolution of organizing data? (Select all that apply)
+a) Way of organizing data (Correct)
+b) The structure of the data (Correct)
+c) Method of processing (Correct)
+d) Redundancy (Correct)
+e) Software (Correct)
+
+11. Which of the following is true about the relational data model?
+a) It was proposed by IBM and revolutionized the representation of data in the database (Correct)
+b) It makes the transition to the third generation of databases
+c) It has a weak theoretical foundation based on set theory
+d) It is difficult to apply for new types of applications like multimedia
+e) It cannot be used for applications of large volume and complexity (Correct)
+
+12. Which of the following are characteristics of the relational model? (Select all that apply)
+a) It was proposed by IBM and revolutionized data representation (Correct)
+b) It is simple with a solid theoretical foundation (Correct)
+c) All types of complex data structures can be represented using this model (Correct)
+d) It provides full logical independence of data to applications
+e) It cannot be used for applications of large volume and complexity (Correct)
+
+13. Which of the following statements about data in a database is NOT true?
+a) Range of values = the set of possible values for a feature
+b) Feature = defining and describing a particular aspect of a real-world entity
+c) Family of features = all characteristics that refer to the same real-world entity
+d) Data collection = a family of characteristics on which a predicate applies
+e) Data is stored only in the main memory (Correct)
+
+14. Which of the following correctly describes the structure of a file?
+a) The identifying part = labels placed at the beginning and end of the file (Correct)
+b) The data part = homogeneous data collection belonging to the same real-world entity (Correct)
+c) The data part = heterogeneous data collection belonging to different real-world entities
+d) The structure is file → records → fields → values (Correct)
+e) The structure is file → fields → records → values
+
+15. Which of the following is NOT a way of organizing data in files?
+a) Standard
+b) Classic (Elementary)
+c) Special (Complex)
+d) Relational (Correct)
+e) Partitions
+
+16. Which of the following are ways of data access? (Select all that apply)
+a) Sequential (Correct)
+b) Direct (Correct)
+c) Dynamic (Correct)
+d) Random
+e) Hierarchical
+
+17. Which of the following correctly describes sequential access?
+a) Location of records is made by going through all the records that preceded it (Correct)
+b) It is recommended for files which require in processing more than 50% of the total number of records (Correct)
+c) It can only be used with indexed-sequential files
+d) It is the fastest method of data access
+e) It requires a key defined by the programmer
+
+18. Which of the following is true about the hierarchical data model?
+a) It represents data as a tree structure with parent-child relationships (Correct)
+b) It allows many-to-many relationships between entities
+c) It was the third generation of database systems
+d) It is not used in any modern database systems
+e) It cannot represent one-to-many relationships
+
+19. Which of the following correctly describes the network data model?
+a) It represents data as a graph structure with owner and member nodes (Correct)
+b) It was the first generation of database systems
+c) It cannot represent one-to-many relationships
+d) It is more flexible than the hierarchical model but less flexible than the relational model
+e) It is not used in any modern database systems
+
+20. Which of the following statements about database systems is NOT true?
+a) A database system is a set of elements that contributes to the development and implementation of database applications (Correct)
+b) The architecture of a DBS is a graphical representation of the elements of a DBS and the links between them
+c) The components architecture gives an overview of the components of DBS and the interdependence between them
+d) The tiered architecture structures a DBS on three levels
+e) The physical level is given by the system analyst's view over data
+
+21. Which of the following are characteristics of the relational data model? (Select all that apply)
+a) Entities are represented by two-dimensional arrays called data tables or relations (Correct)
+b) The concepts used include domains, tables, attributes, tuples, and keys (Correct)
+c) The order of lines (tuples) and columns (attributes) in a table shouldn't be important (Correct)
+d) It uses a hierarchical structure to represent data
+e) It was developed by Microsoft in the 1990s
+
+22. Which of the following statements about the relational model is NOT true?
+a) It was proposed by IBM and revolutionized the representation of data in the database
+b) It is simple, has a solid theoretical foundation being based on set theory and mathematical logic
+c) All types of highly complex data structures from different fields can be represented using this model
+d) The limitations of the relational model include great simplicity making it difficult to apply for new applications (Correct)
+e) The relational database is a set of tables which store both the data and the links between it
+
+23. Which of the following correctly describes the structure of a relational database?
+a) It uses tables (relations) to store data
+b) It uses records to store data
+c) It uses files to store data
+d) It uses hierarchical structures to store data
+e) It uses network structures to store data (Correct)
+
+24. Which of the following is true about the data model?
+a) It is a set of concepts and tools for performing data collections' structure (Correct)
+b) It is composed of concepts, data structure description formalism, and data set for manipulation (Correct)
+c) It is only used for relational databases
+d) It is not necessary for database design
+e) It is only used for file systems
+
+25. Which of the following correctly describes the components of any data model?
+a) Defining the model's structure (structural part) (Correct)
+b) Model's operators (manipulation part) (Correct)
+c) Integrity rules (coherence part) (Correct)
+d) Data storage mechanisms
+e) Query optimization techniques
+
+26. Which of the following statements about data models is NOT true?
+a) The conceptual model is used in the analysis phase (Correct)
+b) The logical model is used in the design phase
+c) The physical model is the DBMS's task
+d) The conceptual model describes the system in terms that can be easily understood by users
+e) The logical model specifies the DB structure
+
+27. Which of the following is true about the hierarchical model?
+a) It represents data as a tree structure with a single root (Correct)
+b) It allows many-to-many relationships between entities
+c) It is more flexible than the network model
+d) It is the most commonly used model in modern database systems
+e) It cannot represent one-to-many relationships
+
+28. Which of the following correctly describes the network model?
+a) It represents data as a graph structure with owner and member nodes (Correct)
+b) It allows only one-to-one relationships between entities
+c) It was the second generation of database systems
+d) It is less flexible than the hierarchical model
+e) It is not used in any modern database systems
+
+29. Which of the following statements about database systems is NOT true?
+a) A database system is a set of elements that contributes to the development and implementation of database applications
+b) The architecture of a DBS is a graphical representation of the elements of a DBS and the links between them
+c) The components architecture gives an overview of the components of DBS and the interdependence between them
+d) The tiered architecture structures a DBS on three levels
+e) The conceptual level is given by the programmer's view over the DB (Correct)
+
+30. Which of the following correctly describes the evolution of data organization?
+a) Before 1965: Sequential files, logical coincides with physical, batch processing (Correct)
+b) The 60s: Sequential, indexed, direct files, logical and physical, batch and on-line (Correct)
+c) The 70s: Hierarchical, network databases, logical, physical, conceptual, batch, conventional (Correct)
+d) Late 70s until now: Relational databases, logical, physical, conceptual, conventional, interactive (Correct)
+e) Late 80s until now: Object-oriented databases, logical, physical, conceptual, interactive (Correct)
+
+### Course 2 Questions
+1. Which of the following correctly describes the components architecture of a DBS?
+a) It gives an overview of the components of DBS and the interdependence between them (Correct)
+b) It structures a DBS on three levels
+c) It is used to represent the data organization
+d) It is used to represent the physical storage
+e) It is used to represent the logical structure
+
+2. Which of the following are components of a DBS in the components architecture? (Select all that apply)
+a) Data that is organized in a database according to a logical data model (Correct)
+b) Software that is necessary for developing and implementing the database (Correct)
+c) Auxiliary elements that contribute to the development and functioning of the entire DBS (Correct)
+d) Network connections between database servers
+e) Cloud storage infrastructure
+
+3. Which of the following is true about the conceptual level in the tiered architecture?
+a) It is given by the programmer's view over the DB
+b) It is given by the database administrator's view over data (Correct)
+c) It is given by the system analyst's view over data
+d) It is independent of the applications that will be developed
+e) It is dependent on the physical implementation
+
+4. Which of the following correctly describes the logical level in the tiered architecture?
+a) It is given by the programmer's view over the DB (Correct)
+b) It is given by the database administrator's view over data
+c) It is given by the system analyst's view over data
+d) It is independent of technical information support
+e) It is dependent on the physical implementation
+
+5. Which of the following is true about the physical level in the tiered architecture?
+a) It is given by the programmer's view over the DB
+b) It is given by the database administrator's view over data
+c) It is given by the system analyst's view over data (Correct)
+d) It is independent of technical information support
+e) It is dependent on the applications that will be developed
+
+6. Which of the following correctly describes the result of the conceptual level?
+a) The external schema
+b) The conceptual schema (Correct)
+c) The internal schema
+d) The physical schema
+e) The logical schema
+
+7. Which of the following correctly describes the result of the logical level?
+a) The external schema (Correct)
+b) The conceptual schema
+c) The internal schema
+d) The physical schema
+e) The logical schema
+
+8. Which of the following correctly describes of the physical level?
+a) The external schema
+b) The conceptual schema
+c) The internal schema (Correct)
+d) The physical schema
+e) The logical schema
+
+9. Which of the following statements about the DBS tiered architecture is NOT true?
+a) The conceptual structure is obtained using a specific data model for DB and an appropriate design technique (Correct)
+b) The conceptual structure is a representation of reality within the system that a DB has transcribed it
+c) The administrator's view over the database is independent of the applications that will be developed
+d) The programmer's view is independent of technical information support
+e) The internal structure corresponds to data description on physical information support
+
+10. Which of the following are functions of a DBMS? (Select all that apply)
+a) Defining data (Correct)
+b) Data manipulation (Correct)
+c) Using data (Correct)
+d) Data administration (Correct)
+e) Data visualization
+
+11. Which of the following correctly describes the defining data function of a DBMS?
+a) It allows loading data in the database, retrieving data, modifying data (Correct)
+b) It allows describing and defining the data structure of a DB using a DDL (Correct)
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB
+e) It is the most important function of a DBMS
+
+12. Which of the following correctly describes the data manipulation function of a DBMS?
+a) It allows describing and defining the data structure of a DB using a DDL
+b) It allows loading data in the database, retrieving data, modifying data (Correct)
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB
+e) It is the most important function of a DBMS
+
+13. Which of the following correctly describes the using data function of a DBMS?
+a) It allows describing and defining the data structure of a DB using a DDL
+b) It allows loading data in the database, retrieving data, modifying data
+c) It provides interfaces needed for communication of all users with the database (Correct)
+d) It allows maintenance and management of DB
+e) It is the most important function of a DBMS
+
+14. Which of the following correctly describes the data administration function of a DBMS?
+a) It allows describing and defining the data structure of a DB using a DDL
+b) It allows loading data in the database, retrieving data, modifying data
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB (Correct)
+e) It is the most important function of a DBMS
+
+15. Which of the following statements about DB administrators is NOT true?
+a) Global administrator achieves DB (conceptual) schema, resulted from applications' requirements (Correct)
+b) Application administrator performs external (logical) schema for an application
+c) Database administrator makes internal (physical) schema of data
+d) Database administrator reorganizes the database
+e) Database administrator manages the DB functioning
+
+16. Which of the following are tasks of a database administrator? (Select all that apply)
+a) Defines the objectives of DB (Correct)
+b) Collaborates in formulating application requirements (Correct)
+c) Defines DB dictionary (schema, integrity constraints, etc.) (Correct)
+d) Designs data protection (Correct)
+e) Develops documentation for the DB (Correct)
+
+17. Which of the following correctly describes the database administrator's tasks for DB implementation?
+a) Defines the objectives of DB
+b) Collaborates in formulating application requirements
+c) Defines DB dictionary (schema, integrity constraints, etc.)
+d) Develops documentation (Correct)
+e) Designs data protection
+
+18. Which of the following correctly describes the database administrator's tasks for DB exploitation?
+a) Defines the objectives of DB
+b) Collaborates in formulating application requirements
+c) Defines DB dictionary (schema, integrity constraints, etc.)
+d) Develops documentation
+e) Monitoring the data access (Correct)
+
+19. Which of the following is true about the DBS architecture?
+a) The components architecture gives an overview of the components of DBS and the interdependence between them (Correct)
+b) The tiered architecture structures a DBS on two levels
+c) The tiered architecture structures a DBS on four levels
+d) The components architecture structures a DBS on three levels
+e) The tiered architecture gives an overview of the components of DBS
+
+20. Which of the following correctly describes the DBS components architecture?
+a) It structures a DBS on three levels
+b) It gives an overview of the components of DBS and the interdependence between them (Correct)
+c) It is used to represent the data organization
+d) It is used to represent the physical storage
+e) It is used to represent the logical structure
+
+21. Which of the following correctly describes the DBS tiered architecture?
+a) It gives an overview of the components of DBS and the interdependence between them
+b) It structures a DBS on three levels (Correct)
+c) It is used to represent the data organization
+d) It is used to represent the physical storage
+e) It is used to represent the logical structure
+
+22. Which of the following is true about the conceptual level in the tiered architecture?
+a) The conceptual structure is a representation of reality, within the system, that a DB has transcribed it (Correct)
+b) The conceptual structure is obtained using a specific data model for DB and an appropriate design technique
+c) The conceptual structure is dependent on the applications that will be developed
+d) The conceptual structure is dependent on the physical implementation
+e) The conceptual structure is given by the programmer's view over the DB
+
+23. Which of the following correctly describes the logical level in the tiered architecture?
+a) The programmer develops application programs for describing and manipulating data (Correct)
+b) The programmer develops the internal (physical) structure
+c) The programmer develops the conceptual structure
+d) The programmer develops the data dictionary
+e) The programmer develops the database schema
+
+24. Which of the following correctly describes the physical level in the tiered architecture?
+a) The system analyst develops the internal (physical) structure (Correct)
+b) The system analyst develops the conceptual structure
+c) The system analyst develops the logical structure
+d) The system analyst develops the data dictionary
+e) The system analyst develops the database schema
+
+25. Which of the following statements about the DBS components architecture is NOT true?
+a) Data that is organized in a database according to a logical data model contains actual data collections, data dictionary, and related files (Correct)
+b) Software that is necessary for developing and implementing the database contains database management system (DBMS) and application programs
+c) Auxiliary elements include set of automatic procedures and manuals, legal and administrative regulations, hardware resources, and involved staff
+d) The components architecture gives an overview of the components of DBS and the interdependence between them
+e) The components architecture structures a DBS on three levels
+
+26. Which of the following correctly describes the DBMS?
+a) A set of programs (software) that interfaces between a database and its users (Correct)
+b) A set of programs (software) that interfaces between a database and its users and provides specific activities (Correct)
+c) A set of programs (software) that interfaces between a database and its users and provides defining the database structure (Correct)
+d) A set of programs (software) that interfaces between a database and its users and provides data access (Correct)
+e) A set of programs (software) that interfaces between a database and its users and provides data protection (Correct)
+
+27. Which of the following statements about DBMS functions is NOT true?
+a) Defining data allows describing and defining the data structure of a DB using a DDL (Correct)
+b) Data manipulation allows loading data in the database, retrieving data, modifying data
+c) Using data provides interfaces needed for communication of all users with the database
+d) Data administration allows maintenance and management of DB
+e) The defining function results in the DB schema that is stored in internal code
+
+28. Which of the following correctly describes the defining function of a DBMS?
+a) It allows loading data in the database, retrieving data, modifying data
+b) It allows describing and defining the data structure of a DB using a DDL (Correct)
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB
+e) It is the most important function of a DBMS
+
+29. Which of the following correctly describes the data manipulation function of a DBMS?
+a) It allows describing and defining the data structure of a DB using a DDL
+b) It allows loading data in the database, retrieving data, modifying data (Correct)
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB
+e) It is the most important function of a DBMS
+
+30. Which of the following correctly describes the data administration function of a DBMS?
+a) It allows describing and defining the data structure of a DB using a DDL
+b) It allows loading data in the database, retrieving data, modifying data
+c) It provides interfaces needed for communication of all users with the database
+d) It allows maintenance and management of DB (Correct)
+e) It is the most important function of a DBMS
+
+### Course 3 Questions
+1. Which of the following correctly describes the evolution of data organization?
+a) Before 1965: Sequential files, logical coincides with physical, batch processing (Correct)
+b) The 60s: Sequential, indexed, direct files, logical and physical, batch and on-line (Correct)
+c) The 70s: Hierarchical, network databases, logical, physical, conceptual, batch, conventional (Correct)
+d) Late 70s until now: Relational databases, logical, physical, conceptual, conventional, interactive (Correct)
+e) Late 80s until now: Object-oriented databases, logical, physical, conceptual, interactive (Correct)
+
+2. Which of the following are characteristics of a file? (Select all that apply)
+a) Modifying a file can mean inserting, updating or deleting records (Correct)
+b) The type of data must be homogeneous in the file (Correct)
+c) Processing the data file refers to the type and frequency of operations made on records (Correct)
+d) The amount of data in files is measured in bytes (Correct)
+e) Files can contain data from multiple real-world entities
+
+3. Which of the following correctly describes the structure of a file?
+a) The identifying part = labels placed at the beginning and end of the file (Correct)
+b) The data part = homogeneous data collection belonging to the same real-world entity (Correct)
+c) The structure is file → records → fields → values (Correct)
+d) The structure is file → fields → records → values
+e) The data part = heterogeneous data collection belonging to different real-world entities
+
+4. Which of the following are ways of organizing data in files? (Select all that apply)
+a) Standard (Correct)
+b) Classic (Elementary) (Correct)
+c) Special (Complex) (Correct)
+d) Relational
+e) Hierarchical
+
+5. Which of the following correctly describes sequential file organization?
+a) The records are written in the file one after another without any predetermined order (Correct)
+b) Locating a record is made by browsing all previous records sequentially (Correct)
+c) All operating systems and programming languages support sequential organization (Correct)
+d) The records are arranged in the file in ascending order by a key
+e) A table index is attached to the file
+
+6. Which of the following correctly describes relative file organization?
+a) The records are written in the file one after another without any predetermined order
+b) Locating a record is made by browsing all previous records sequentially
+c) The records are arranged in a file one after the other and are numbered by the system (Correct)
+d) The records are arranged in the file in ascending order by a key
+e) A table index is attached to the file
+
+7. Which of the following correctly describes indexed-sequential file organization?
+a) The records are written in the file one after another without any predetermined order
+b) Locating a record is made by browsing all previous records sequentially
+c) The records are arranged in a file one after the other and are numbered by the system
+d) The records are arranged in the file in ascending order by a key (Correct)
+e) A table index is attached to the file (Correct)
+
+8. Which of the following correctly describes partitioned file organization?
+a) The file records are grouped into partitions that have a name (Correct)
+b) In a partition the records are organized sequentially (Correct)
+c) Are used in program libraries (Correct)
+d) The records are arranged in the file in ascending order by a key
+e) A table index is attached to the file
+
+9. Which of the following correctly describes multi-index file organization?
+a) It is an extension of indexing organizing by using multiple keys chosen by the programmer (Correct)
+b) The occupied space is larger (Correct)
+c) It is used for files that require intense multi-retrievals (Correct)
+d) The records are arranged in the file in ascending order by a key
+e) A table index is attached to the file
+
+10. Which of the following correctly describes reversed file organization?
+a) Assume the existence of two files: basic and reversed (Correct)
+b) The basic file contains the actual data and has sequential organization (Correct)
+c) The reversed file is built from the basic one through inversion technique (Correct)
+d) The space required is about 3.5 times higher than for the basic file (Correct)
+e) The reversed file is used for data storage
+
+11. Which of the following are ways of data access? (Select all that apply)
+a) Sequential (Correct)
+b) Direct (Correct)
+c) Dynamic (Correct)
+d) Random
+e) Hierarchical
+
+12. Which of the following correctly describes sequential access?
+a) Location of records is made by going through all the records that preceded it (Correct)
+b) It is recommended for files which require in processing more than 50% of the total number of records (Correct)
+c) It can only be used with indexed-sequential files
+d) It is the fastest method of data access
+e) It requires a key defined by the programmer
+
+13. Which of the following correctly describes direct access?
+a) Location of records is made by going through all the records that preceded it
+b) It is recommended for files which require in processing more than 50% of the total number of records
+c) Location of a record is made by using a key that is defined by the programmer (Correct)
+d) It can only be used with sequential files
+e) It requires browsing all previous records
+
+14. Which of the following correctly describes dynamic access?
+a) Location of records is made by going through all the records that preceded it
+b) It is recommended for files which require in processing more than 50% of the total number of records
+c) Location of a record is made by using a key that is defined by the programmer
+d) On one opening of the file, the records can be located alternately and repeatedly through sequential and direct access (Correct)
+e) It is the same as direct access
+
+15. Which of the following statements about the hierarchical data model is NOT true?
+a) It represents data as a tree structure with parent-child relationships (Correct)
+b) It allows one-to-many relationships between entities
+c) It was the first generation of database systems
+d) It cannot represent many-to-many relationships
+e) It is not used in any modern database systems
+
+16. Which of the following correctly describes the network data model?
+a) It represents data as a graph structure with owner and member nodes (Correct)
+b) It allows many-to-many relationships between entities (Correct)
+c) It was the second generation of database systems (Correct)
+d) It is more flexible than the hierarchical model (Correct)
+e) It is not used in any modern database systems
+
+17. Which of the following correctly describes the relational data model?
+a) It represents data as a two-dimensional array called data tables or relations (Correct)
+b) It uses domains, tables, attributes, tuples, and keys (Correct)
+c) The order of lines (tuples) and columns (attributes) in a table shouldn't be important (Correct)
+d) It is based on set theory and mathematical logic (Correct)
+e) It was developed by Microsoft in the 1990s
+
+18. Which of the following is true about the hierarchical data model?
+a) It represents data as a tree structure with parent-child relationships (Correct)
+b) It allows many-to-many relationships between entities
+c) It was the third generation of database systems
+d) It is not used in any modern database systems
+e) It cannot represent one-to-many relationships
+
+19. Which of the following correctly describes the network data model?
+a) It represents data as a graph structure with owner and member nodes (Correct)
+b) It was the first generation of database systems
+c) It cannot represent one-to-many relationships
+d) It is more flexible than the hierarchical model but less flexible than the relational model (Correct)
+e) It is not used in any modern database systems
+
+20. Which of the following correctly describes the structure of a relational database?
+a) It uses tables (relations) to store data (Correct)
+b) It uses records to store data
+c) It uses files to store data
+d) It uses hierarchical structures to store data
+e) It uses network structures to store data
+
+21. Which of the following is true about the data model?
+a) It is a set of concepts and tools for performing data collections' structure (Correct)
+b) It is composed of concepts, data structure description formalism, and data set for manipulation (Correct)
+c) It is only used for relational databases
+d) It is not necessary for database design
+e) It is only used for file systems
+
+22. Which of the following correctly describes the components of any data model?
+a) Defining the model's structure (structural part) (Correct)
+b) Model's operators (manipulation part) (Correct)
+c) Integrity rules (coherence part) (Correct)
+d) Data storage mechanisms
+e) Query optimization techniques
+
+23. Which of the following statements about data models is NOT true?
+a) The conceptual model is used in the analysis phase (Correct)
+b) The logical model is used in the design phase
+c) The physical model is the DBMS's task
+d) The conceptual model describes the system in terms that can be easily understood by users
+e) The logical model specifies the DB structure
+
+24. Which of the following is true about the hierarchical model?
+a) It represents data as a tree structure with a single root (Correct)
+b) It allows many-to-many relationships between entities
+c) It is more flexible than the network model
+d) It is the most commonly used model in modern database systems
+e) It cannot represent one-to-many relationships
+
+25. Which of the following correctly describes the network model?
+a) It represents data as a graph structure with owner and member nodes (Correct)
+b) It allows only one-to-one relationships between entities
+c) It was the second generation of database systems (Correct)
+d) It is less flexible than the hierarchical model
+e) It is not used in any modern database systems
+
+26. Which of the following statements about database systems is NOT true?
+a) A database system is a set of elements that contributes to the development and implementation of database applications
+b) The architecture of a DBS is a graphical representation of the elements of a DBS and the links between them
+c) The components architecture gives an overview of the components of DBS and the interdependence between them
+d) The tiered architecture structures a DBS on three levels
+e) The conceptual level is given by the programmer's view over the DB (Correct)
+
+27. Which of the following is true about the data organization in external memory?
+a) It defines and structures the data in the internal or external memory in collections and establishes links between data according to a data model (Correct)
+b) It defines and structures the data only in the internal memory
+c) It defines and structures the data only in the external memory
+d) It does not establish links between data
+e) It is not related to data models
+
+28. Which of the following correctly describes the characteristics of a database?
+a) Organized, coherent, structured data (Correct)
+b) Minimum redundancy and control (Correct)
+c) Accessible to multiple users in a useful time (Correct)
+d) Data stored only in internal memory
+e) Data stored in a single file with no relationships
+
+29. Which of the following correctly describes the relationship between data, information, knowledge, and insight?
+a) Data: Employee Smith has 40 customers; Information: Employee Smith has 40 customers while other employees have an average of 20 customers; Knowledge: 40 vs 20 customers; Insight: Employee Smith will have a salary raise (Correct)
+b) Data: 40 vs 20 customers; Information: Employee Smith has 40 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith will have a salary raise
+c) Data: Employee Smith will have a salary raise; Information: 40 vs 20 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith has 40 customers
+d) Data: Employee Smith has 40 customers while other employees have an average of 20 customers; Information: Employee Smith has 40 customers; Knowledge: 40 vs 20 customers; Insight: Employee Smith will have a salary raise
+e) Data: Employee Smith has 40 customers; Information: 40 vs 20 customers; Knowledge: Employee Smith has 40 customers while other employees have an average of 20 customers; Insight: Employee Smith will have a salary raise
+
+30. Which of the following correctly describes the characteristics of BIG DATA?
+a) Volume - huge amount of data (Correct)
+b) Velocity - high speed of data generation (Correct)
+c) Variety - structured data only
+d) Veracity - data certainty (Correct)
+e) Value - adds value to the business (Correct)
+
+### Course 4 Questions
+1. Which of the following correctly describes database protection?
+a) A set of measures necessary to ensure data security and integrity (Correct)
+b) A set of measures necessary to ensure data security only
+c) A set of measures necessary to ensure data integrity only
+d) A set of measures necessary to ensure data backup only
+e) A set of measures necessary to ensure data recovery only
+
+2. Which of the following are components of data security? (Select all that apply)
+a) Data authorization and access control (Correct)
+b) Views (Correct)
+c) Special procedures (Correct)
+d) Encryption (Correct)
+e) Backup and recovery
+
+3. Which of the following correctly describes data integrity?
+a) Denial of access to data to unauthorized users
+b) Correctness of loaded and manipulated data, that follows the data integrity constraints of the implemented data model (Correct)
+c) Storing data backups through specific techniques
+d) DB's restore consistency, starting from saved data
+e) Identifying the users and restricting access to different processing operations
+
+4. Which of the following are components of data integrity? (Select all that apply)
+a) Semantic integrity (Correct)
+b) Concurrency control (Correct)
+c) Backup and recovery (Correct)
+d) Data authorization and access control
+e) Views
+
+5. Which of the following correctly describes semantic integrity?
+a) Ensuring data coherence and simultaneity for transaction processing
+b) Preventing the inserting of incorrect data in the database and the achievement of incorrect processing, by following the constraints of integrity (Correct)
+c) Storing data backups through specific techniques
+d) DB's restore consistency, starting from saved data
+e) Identifying the users and restricting access to different processing operations
+
+6. Which of the following correctly describes concurrency control?
+a) Preventing the inserting of incorrect data in the database and the achievement of incorrect processing, by following the constraints of integrity
+b) Ensuring data coherence and simultaneity for transaction processing (Correct)
+c) Storing data backups through specific techniques
+d) DB's restore consistency, starting from saved data
+e) Identifying the users and restricting access to different processing operations
+
+7. Which of the following correctly describes backup and recovery?
+a) Preventing the inserting of incorrect data in the database and the achievement of incorrect processing, by following the constraints of integrity
+b) Ensuring data coherence and simultaneity for transaction processing
+c) Storing data backups through specific techniques (Correct)
+d) DB's restore consistency, starting from saved data (Correct)
+e) Identifying the users and restricting access to different processing operations
+
+8. Which of the following is true about the relational database?
+a) It uses the relational data model and related concepts (Correct)
+b) It has a weak theoretical foundation
+c) It is difficult to apply for new types of applications like multimedia
+d) It cannot be used for applications of large volume and complexity
+e) It provides poor data independence
+
+9. Which of the following correctly describes the concept of RDB?
+a) RDB use the relational data model and the related concepts (Correct)
+b) RDB have a weak theoretical foundation
+c) RDB= an organized set of tables (relations) with links between them (Correct)
+d) RDB cannot provide logical and physical data independence
+e) RDB structure data on two levels only
+
+10. Which of the following are advantages of RDB over files? (Select all that apply)
+a) Provide logical and physical data independence (Correct)
+b) Structure data on three levels: conceptual, logical and physical (Correct)
+c) Simplify the representation and usage of data through the data model (Correct)
+d) Ensure openness and portability of applications (Correct)
+e) Data structure is stored in the database dictionary, not in programs (Correct)
+
+11. Which of the following correctly describes the minimal conditions for a DBMS to be relational?
+a) To implement the relational data model through DDL and DML (Correct)
+b) To implement at least one relational language through DML (Correct)
+c) To implement the hierarchical data model through DDL and DML
+d) To implement at least one relational language through DDL
+e) To implement the network data model through DDL and DML
+
+12. Which of the following correctly describes update anomalies?
+a) They are undesirable situations that may arise in certain tables in their designing process (Correct)
+b) They include delete anomalies, adding anomalies, and modify anomalies (Correct)
+c) They are resolved by relational theory through design techniques (Correct)
+d) They do not happen to other types of DB (Correct)
+e) They include only delete anomalies
+
+13. Which of the following correctly describes delete anomalies?
+a) New information cannot be included in a table, because one does not know other useful information (Correct)
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information (Correct)
+c) It is difficult to change a value of an attribute when it appears in several tuples
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+14. Which of the following correctly describes adding anomalies?
+a) New information cannot be included in a table, because one does not know other useful information (Correct)
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information
+c) It is difficult to change a value of an attribute when it appears in several tuples
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+15. Which of the following correctly describes modify anomalies?
+a) New information cannot be included in a table, because one does not know other useful information
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information
+c) It is difficult to change a value of an attribute when it appears in several tuples (Correct)
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+16. Which of the following is true about normalization?
+a) It is the theory built around the concept of normal forms (NF), which improves the DB structure by gradually removing the deficiencies (Correct)
+b) It was originally conceived by E.F. CODD and later developed by other researchers (Correct)
+c) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+d) It resolves update anomalies that are undesirable situations in certain tables (Correct)
+e) It is not necessary for database design
+
+17. Which of the following correctly describes the normalization process?
+a) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+b) It is using the bottom-up method by combining tables into one
+c) It is using the top-down method by splitting a table into two or more tables, removing all link information
+d) It is using the bottom-up method by combining tables into one, adding link information
+e) It is not using any specific method
+
+18. Which of the following correctly describes the purpose of normalization?
+a) To improve the DB structure by gradually removing the deficiencies (Correct)
+b) To increase the redundancy in the database
+c) To decrease the performance of the database
+d) To make the database more complex
+e) To reduce the number of tables in the database
+
+19. Which of the following correctly describes the components of a relational database?
+a) It uses tables (relations) to store data (Correct)
+b) It uses records to store data
+c) It uses files to store data
+d) It uses hierarchical structures to store data
+e) It uses network structures to store data
+
+20. Which of the following correctly describes the characteristics of the relational model?
+a) It was proposed by IBM and revolutionized the representation of data in the database (Correct)
+b) It is simple, has a solid theoretical foundation being based on set theory and mathematical logic (Correct)
+c) All types of highly complex data structures from different fields can be represented using this model (Correct)
+d) Model implementation is made at logical level by attributes with key roles (Correct)
+e) The limitations of the relational model include great simplicity making it difficult to apply for new applications (Correct)
+
+21. Which of the following correctly describes the integrity constraints of the relational model?
+a) Structural constraints are defined by comparing the values in the tables (Correct)
+b) Semantic constraints are defined by the data behavior and take into account the values from the database (Correct)
+c) Structural constraints include unique key, referential, and entity constraints (Correct)
+d) Semantic constraints include domain restriction and temporary restrictions (Correct)
+e) Structural constraints are handled outside the data model
+
+22. Which of the following correctly describes the unique key constraint?
+a) In a table there should not be more tuples with the same value for the key assembly (Correct)
+b) In a table T1 that references a table T2, the foreign key values must be included in the values of primary key of T2 or be set to NULL
+c) In a table, the primary key attributes must not be set to NULL
+d) The domain corresponding to an attribute in a table must be between certain values
+e) The values of certain attributes are compared with some temporary values
+
+23. Which of the following correctly describes the referential constraint?
+a) In a table there should not be more tuples with the same value for the key assembly
+b) In a table T1 that references a table T2, the foreign key values must be included in the values of primary key of T2 or be set to NULL (Correct)
+c) In a table, the primary key attributes must not be set to NULL
+d) The domain corresponding to an attribute in a table must be between certain values
+e) The values of certain attributes are compared with some temporary values
+
+24. Which of the following correctly describes the entity constraint?
+a) In a table there should not be more tuples with the same value for the key assembly
+b) In a table T1 that references a table T2, the foreign key values must be included in the values of primary key of T2 or be set to NULL
+c) In a table, the primary key attributes must not be set to NULL (Correct)
+d) The domain corresponding to an attribute in a table must be between certain values
+e) The values of certain attributes are compared with some temporary values
+
+25. Which of the following correctly describes domain restriction?
+a) In a table there should not be more tuples with the same value for the key assembly
+b) In a table T1 that references a table T2, the foreign key values must be included in the values of primary key of T2 or be set to NULL
+c) In a table, the primary key attributes must not be set to NULL
+d) The domain corresponding to an attribute in a table must be between certain values (Correct)
+e) The values of certain attributes are compared with some temporary values
+
+26. Which of the following correctly describes temporary restrictions?
+a) In a table there should not be more tuples with the same value for the key assembly
+b) In a table T1 that references a table T2, the foreign key values must be included in the values of primary key of T2 or be set to NULL
+c) In a table, the primary key attributes must not be set to NULL
+d) The domain corresponding to an attribute in a table must be between certain values
+e) The values of certain attributes are compared with some temporary values (Correct)
+
+27. Which of the following correctly describes the relational database?
+a) RDB use the relational data model and the related concepts (Correct)
+b) RDB have a weak theoretical foundation
+c) RDB= an organized set of tables (relations) with links between them (Correct)
+d) RDB cannot provide logical and physical data independence
+e) RDB structure data on two levels only
+
+28. Which of the following correctly describes the minimal conditions for a DBMS to be relational?
+a) To implement the relational data model through DDL and DML (Correct)
+b) To implement at least one relational language through DML (Correct)
+c) To implement the hierarchical data model through DDL and DML
+d) To implement at least one relational language through DDL
+e) To implement the network data model through DDL and DML
+
+29. Which of the following correctly describes the advantages of RDB over files?
+a) Provide logical and physical data independence (Correct)
+b) Structure data on three levels: conceptual, logical and physical (Correct)
+c) Simplify the representation and usage of data through the data model (Correct)
+d) Ensure openness and portability of applications (Correct)
+e) Data structure is stored in the database dictionary, not in programs (Correct)
+
+30. Which of the following correctly describes the normalization process?
+a) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+b) It is using the bottom-up method by combining tables into one
+c) It is using the top-down method by splitting a table into two or more tables, removing all link information
+d) It is using the bottom-up method by combining tables into one, adding link information
+e) It is not using any specific method
+
+### Course 5 Questions
+1. Which of the following correctly describes a table in 1NF?
+a) All its attributes contain basic values (non-decomposable) (Correct)
+b) Each non-key attribute of the table is fully functionally dependent on the key
+c) Each non-key attribute depends in a non-transitive way on the table key
+d) It does not contain two or more multi-value dependencies
+e) Each join dependence is generated by a key candidate of the table
+
+2. Which of the following correctly describes a table in 2NF?
+a) All its attributes contain basic values (non-decomposable)
+b) Each non-key attribute of the table is fully functionally dependent on the key (Correct)
+c) Each non-key attribute depends in a non-transitive way on the table key
+d) It does not contain two or more multi-value dependencies
+e) Each join dependence is generated by a key candidate of the table
+
+3. Which of the following correctly describes a table in 3NF?
+a) All its attributes contain basic values (non-decomposable)
+b) Each non-key attribute of the table is fully functionally dependent on the key
+c) Each non-key attribute depends in a non-transitive way on the table key (Correct)
+d) It does not contain two or more multi-value dependencies
+e) Each join dependence is generated by a key candidate of the table
+
+4. Which of the following correctly describes BCNF?
+a) A table is in BCNF if each determinant is a key candidate (Correct)
+b) A table is in BCNF if each non-key attribute depends in a non-transitive way on the table key
+c) A table is in BCNF if it does not contain two or more multi-value dependencies
+d) A table is in BCNF if each join dependence is generated by a key candidate of the table
+e) A table is in BCNF if all its attributes contain basic values (non-decomposable)
+
+5. Which of the following correctly describes a table in 4NF?
+a) All its attributes contain basic values (non-decomposable)
+b) Each non-key attribute of the table is fully functionally dependent on the key
+c) Each non-key attribute depends in a non-transitive way on the table key
+d) It does not contain two or more multi-value dependencies (Correct)
+e) Each join dependence is generated by a key candidate of the table
+
+6. Which of the following correctly describes a table in 5NF?
+a) All its attributes contain basic values (non-decomposable)
+b) Each non-key attribute of the table is fully functionally dependent on the key
+c) Each non-key attribute depends in a non-transitive way on the table key
+d) It does not contain two or more multi-value dependencies
+e) Each join dependence is generated by a key candidate of the table (Correct)
+
+7. Which of the following is true about the 1NF?
+a) A table is in the 1NF if all its attributes contain basic values (non-decomposable) (Correct)
+b) A table is in the 1NF if each non-key attribute of the table is fully functionally dependent on the key
+c) A table is in the 1NF if each non-key attribute depends in a non-transitive way on the table key
+d) A table is in the 1NF if it does not contain two or more multi-value dependencies
+e) A table is in the 1NF if each join dependence is generated by a key candidate of the table
+
+8. Which of the following is true about the 2NF?
+a) A table is in the 2NF if all its attributes contain basic values (non-decomposable)
+b) A table is in the 2NF if each non-key attribute of the table is fully functionally dependent on the key (Correct)
+c) A table is in the 2NF if each non-key attribute depends in a non-transitive way on the table key
+d) A table is in the 2NF if it does not contain two or more multi-value dependencies
+e) A table is in the 2NF if each join dependence is generated by a key candidate of the table
+
+9. Which of the following is true about the 3NF?
+a) A table is in the 3NF if all its attributes contain basic values (non-decomposable)
+b) A table is in the 3NF if each non-key attribute of the table is fully functionally dependent on the key
+c) A table is in the 3NF if each non-key attribute depends in a non-transitive way on the table key (Correct)
+d) A table is in the 3NF if it does not contain two or more multi-value dependencies
+e) A table is in the 3NF if each join dependence is generated by a key candidate of the table
+
+10. Which of the following correctly describes the removal of incomplete dependencies?
+a) By decomposing the original table in two tables both containing the intermediate attribute (Correct)
+b) By decomposing the original table in two tables both containing the key attribute
+c) By decomposing the original table in two tables both containing the non-key attribute
+d) By decomposing the original table in two tables both containing the primary key
+e) By decomposing the original table in two tables both containing the foreign key
+
+11. Which of the following correctly describes the removal of transitive dependency?
+a) By decomposing the original table in two tables both containing the intermediate attribute (Correct)
+b) By decomposing the original table in two tables both containing the key attribute
+c) By decomposing the original table in two tables both containing the non-key attribute
+d) By decomposing the original table in two tables both containing the primary key
+e) By decomposing the original table in two tables both containing the foreign key
+
+12. Which of the following correctly describes the removal of multi-value dependency?
+a) By decomposing the original table in two tables both containing the intermediate attribute
+b) By decomposing the original table in two tables both containing the key attribute
+c) By decomposing the original table in two tables both containing the non-key attribute
+d) By decomposing the original table in two tables both containing the primary key
+e) By decomposing the original table in two tables both containing the foreign key (Correct)
+
+13. Which of the following correctly describes the removal of join dependence?
+a) By decomposing the original table in two tables both containing the intermediate attribute
+b) By decomposing the original table in two tables both containing the key attribute
+c) By decomposing the original table in two tables both containing the non-key attribute
+d) By decomposing the original table in two tables both containing the primary key
+e) By decomposing the original table in three tables both containing the key attribute (Correct)
+
+14. Which of the following correctly describes functional dependency?
+a) An attribute B of a table functionally depends on attribute A of the same table if each value of A corresponds to one value of B (Correct)
+b) An attribute B of a table functionally depends on attribute A of the same table if each value of B corresponds to one value of A
+c) An attribute B of a table functionally depends on attribute A of the same table if each value of A corresponds to multiple values of B
+d) An attribute B of a table functionally depends on attribute A of the same table if each value of B corresponds to multiple values of A
+e) An attribute B of a table functionally depends on attribute A of the same table if each value of A corresponds to no value of B
+
+15. Which of the following correctly describes full functional dependency?
+a) An attribute B of a table functionally depends on attribute A of the same table if each value of A corresponds to one value of B
+b) An attribute B is fully functionally dependent on a set of attributes A in the same table, if B is functionally dependent on the entire ensemble (Correct)
+c) An attribute B is fully functionally dependent on a set of attributes A in the same table, if B is functionally dependent on one attribute of the ensemble
+d) An attribute B is fully functionally dependent on a set of attributes A in the same table, if B is functionally dependent on the first attribute of the ensemble
+e) An attribute B is fully functionally dependent on a set of attributes A in the same table, if B is functionally dependent on the last attribute of the ensemble
+
+16. Which of the following correctly describes transitive dependency?
+a) In a table T, consider A, B, C three attributes with A the key. If B depends on A (A-> B) and C depends on B (B-> C), then C depends on A by transition (Correct)
+b) In a table T, consider A, B, C three attributes with A the key. If B depends on A (A-> B) and C depends on B (B-> C), then C depends on A directly
+c) In a table T, consider A, B, C three attributes with A the key. If B depends on A (A-> B) and C depends on B (B-> C), then C does not depend on A
+d) In a table T, consider A, B, C three attributes with A the key. If B depends on A (A-> B) and C depends on B (B-> C), then C depends on A by exclusion
+e) In a table T, consider A, B, C three attributes with A the key. If B depends on A (A-> B) and C depends on B (B-> C), then C depends on A by inclusion
+
+17. Which of the following correctly describes multi-value dependency?
+a) In a table T, consider A, B, C three attributes. The table T maintains the multi-value dependence on A (->>) if and only if the set of B values corresponding to a given pair (A, C) depends only on the one value of A and is independent of the values of C (Correct)
+b) In a table T, consider A, B, C three attributes. The table T maintains the multi-value dependence on A (->>) if and only if the set of B values corresponding to a given pair (A, C) depends on multiple values of A
+c) In a table T, consider A, B, C three attributes. The table T maintains the multi-value dependence on A (->>) if and only if the set of B values corresponding to a given pair (A, C) depends only on the one value of C
+d) In a table T, consider A, B, C three attributes. The table T maintains the multi-value dependence on A (->>) if and only if the set of B values corresponding to a given pair (A, C) depends only on the one value of B
+e) In a table T, consider A, B, C three attributes. The table T maintains the multi-value dependence on A (->>) if and only if the set of B values corresponding to a given pair (A, C) depends on multiple values of B
+
+18. Which of the following correctly describes join dependence?
+a) The table T(A, B,C) maintains the join dependence (AB, AC) if and only if T maintains the multi-value dependency A->> B or C (Correct)
+b) The table T(A, B,C) maintains the join dependence (AB, AC) if and only if T maintains the multi-value dependency A->> B and C
+c) The table T(A, B,C) maintains the join dependence (AB, AC) if and only if T maintains the multi-value dependency A->> B
+d) The table T(A, B,C) maintains the join dependence (AB, AC) if and only if T maintains the multi-value dependency A->> C
+e) The table T(A, B,C) maintains the join dependence (AB, AC) if and only if T maintains the multi-value dependency A->> B and A->> C
+
+19. Which of the following correctly describes the normalization process?
+a) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+b) It is using the bottom-up method by combining tables into one
+c) It is using the top-down method by splitting a table into two or more tables, removing all link information
+d) It is using the bottom-up method by combining tables into one, adding link information
+e) It is not using any specific method
+
+20. Which of the following correctly describes the purpose of normalization?
+a) To improve the DB structure by gradually removing the deficiencies (Correct)
+b) To increase the redundancy in the database
+c) To decrease the performance of the database
+d) To make the database more complex
+e) To reduce the number of tables in the database
+
+21. Which of the following correctly describes the update anomalies?
+a) They are undesirable situations that may arise in certain tables in their designing process (Correct)
+b) They include delete anomalies, adding anomalies, and modify anomalies (Correct)
+c) They are resolved by relational theory through design techniques (Correct)
+d) They do not happen to other types of DB (Correct)
+e) They include only delete anomalies
+
+22. Which of the following correctly describes delete anomalies?
+a) New information cannot be included in a table, because one does not know other useful information
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information (Correct)
+c) It is difficult to change a value of an attribute when it appears in several tuples
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+23. Which of the following correctly describes adding anomalies?
+a) New information cannot be included in a table, because one does not know other useful information (Correct)
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information
+c) It is difficult to change a value of an attribute when it appears in several tuples
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+24. Which of the following correctly describes modify anomalies?
+a) New information cannot be included in a table, because one does not know other useful information
+b) By deleting a tuple in a table, also relevant information may be lost, in addition to deleting the desired information
+c) It is difficult to change a value of an attribute when it appears in several tuples (Correct)
+d) They occur when a table is not in normal form
+e) They can be resolved by adding more attributes
+
+25. Which of the following correctly describes the normalization example?
+a) NF1: Identify repeating and group attributes. Remove these repeating attributes to a new table together with a copy of the key. Split the group attributes (Correct)
+b) NF2: Is each non-key attribute dependent on one part of the key? If yes, remove the attribute to a new table with a copy of the part of the key it is dependent upon (Correct)
+c) NF3: If a non-key attribute is more dependent on another non-key attribute than the table key (transitively-dependent on the key): Move the dependent attribute, together with a copy of the non-key attribute upon which it is dependent, to a new table (Correct)
+d) NF4: If a table contains two or more multi-value dependencies, decompose the table (Correct)
+e) NF5: If a table contains join dependencies, decompose the table (Correct)
+
+26. Which of the following correctly describes the normalization example for HR department?
+a) NF1: Jobs(job_id, job_title, job_description), Employees(job_id, employee_id, first_name, last_name, hire_date, salary, department_id, department_name, end_date) (Correct)
+b) NF2: Jobs(job_id, job_title, job_description), Jobs_history(job_id, employee_id, end_date), Employees(employee_id, first_name, last_name, hire_date, salary, department_id, department_name) (Correct)
+c) NF3: Jobs(job_id, job_title, job_description), Jobs_history(job_id, employee_id, end_date), Employees(employee_id, first_name, last_name, hire_date, salary, department_id), Departments(department_id, department_name) (Correct)
+d) NF4: Jobs(job_id, job_title, job_description), Jobs_history(job_id, employee_id, end_date), Employees(employee_id, first_name, last_name, hire_date, salary, department_id), Departments(department_id, department_name), Departments_history(department_id, department_name, end_date)
+e) NF5: Jobs(job_id, job_title, job_description), Jobs_history(job_id, employee_id, end_date), Employees(employee_id, first_name, last_name, hire_date, salary, department_id), Departments(department_id, department_name), Departments_history(department_id, department_name, end_date), Employees_departments(employee_id, department_id, start_date, end_date)
+
+27. Which of the following correctly describes the purpose of the normalization example?
+a) To optimize the database schema for the HR department in a company (Correct)
+b) To demonstrate the concept of relational algebra
+c) To demonstrate the concept of relational calculus
+d) To demonstrate the concept of database protection
+e) To demonstrate the concept of database security
+
+28. Which of the following correctly describes the characteristics of the normalization process?
+a) It is the theory built around the concept of normal forms (NF), which improves the DB structure by gradually removing the deficiencies (Correct)
+b) It was originally conceived by E.F. CODD and later developed by other researchers (Correct)
+c) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+d) It resolves update anomalies that are undesirable situations in certain tables (Correct)
+e) It is not necessary for database design
+
+29. Which of the following correctly describes the characteristics of the relational model?
+a) It was proposed by IBM and revolutionized the representation of data in the database (Correct)
+b) It is simple, has a solid theoretical foundation being based on set theory and mathematical logic (Correct)
+c) All types of highly complex data structures from different fields can be represented using this model (Correct)
+d) Model implementation is made at logical level by attributes with key roles (Correct)
+e) The limitations of the relational model include great simplicity making it difficult to apply for new applications (Correct)
+
+30. Which of the following correctly describes the normalization process?
+a) It is using the top-down method by splitting a table into two or more tables, keeping the link information (Correct)
+b) It is using the bottom-up method by combining tables into one
+c) It is using the top-down method by splitting a table into two or more tables, removing all link information
+d) It is using the bottom-up method by combining tables into one, adding link information
+e) It is not using any specific method
+
+### Course 6 Questions
+1. Which of the following correctly describes the objectives for developing a DB?
+a) Partitioning: the same data must be used in different ways by different users (Correct)
+b) Openness: data must be easily adaptable to changes (Correct)
+c) Efficiency: data storage and processing should be at low cost (time and space) (Correct)
+d) Reuse: existing processed data can be reused in different applications (Correct)
+e) Retrieval: requests must be easily addressed by all users, according to different criteria (Correct)
+
+2. Which of the following correctly describes the steps in developing a DB?
+a) System analysis (Correct)
+b) Design (Correct)
+c) Implementation of logical components (Correct)
+d) Testing and deployment (Correct)
+e) Maintenance (Correct)
+
+3. Which of the following correctly describes the system analysis phase?
+a) It highlights the application requirements and resources (Correct)
+b) It involves studying the existing situation (Correct)
+c) It involves analyzing the existing system (Correct)
+d) It involves structural, dynamic, and functional analysis (Correct)
+e) It involves designing the database schema
+
+4. Which of the following correctly describes the structural analysis?
+a) It highlights the data structures and the links between them (Correct)
+b) It is performed under three aspects: structural, dynamic, functional
+c) It uses the entity-relationship technique (Correct)
+d) It identifies entities, relationships, and attributes (Correct)
+e) It results in the static (structural) model (entity-relationship diagram) (Correct)
+
+5. Which of the following correctly describes the dynamic analysis?
+a) It highlights the behavior of the system elements that are faced to certain events (Correct)
+b) It is performed under three aspects: structural, dynamic, functional
+c) It uses the state-transition diagram technique (Correct)
+d) It identifies states, events, and transitions (Correct)
+e) It results in the dynamic model (state-transition diagram) (Correct)
+
+6. Which of the following correctly describes the functional analysis?
+a) It highlights how informational requirements of the system (flow processing) can be met (Correct)
+b) It is performed under three aspects: structural, dynamic, functional
+c) It uses the data flow diagram technique (Correct)
+d) It identifies data sources, movement, processing, and results (Correct)
+e) It results in the functional model (data flow diagram) (Correct)
+
+7. Which of the following correctly describes the design phase?
+a) It starts from the models made in the analysis activity (Correct)
+b) It involves selecting the DBMS (Correct)
+c) It involves designing DB's features (Correct)
+d) It involves designing DB's schemas (Correct)
+e) It involves designing specialized functional modules (Correct)
+
+8. Which of the following correctly describes the DBMS selection process?
+a) It considers application requirements (Correct)
+b) It considers technical performances of the DBMS (Correct)
+c) It considers the amount of data expected to be stored (Correct)
+d) It considers the complexity of the problem to be solved (Correct)
+e) It considers the frequency of input/output operations (Correct)
+
+9. Which of the following correctly describes the conceptual schema design?
+a) It starts with identifying the data set required by the system (Correct)
+b) It involves integrating and structuring data in a schema (Correct)
+c) It involves gradual improvement of the conceptual schema by removing anomalies (Correct)
+d) It involves establishing the final conceptual schema (Correct)
+e) It involves designing the physical storage
+
+10. Which of the following correctly describes the external schema design?
+a) It specifies each user's view over the database (Correct)
+b) It involves identifying the data required for each view (Correct)
+c) It involves structuring data logically in sub-schemas (Correct)
+d) It involves building views with the DBMS (Correct)
+e) It involves granting access rights (Correct)
+
+11. Which of the following correctly describes the internal schema design?
+a) It involves establishing the structures for physical storage of data (Correct)
+b) It involves defining ways to access the data (Correct)
+c) It involves estimating the physical space for the database (Correct)
+d) It involves defining indexes for direct access by keys (Correct)
+e) It involves building clusters for faster access (Correct)
+
+12. Which of the following correctly describes the design of functional modules?
+a) It involves informational flow (Correct)
+b) It involves loading and manipulation modules of data (Correct)
+c) It involves specialized interfaces (Correct)
+d) It involves integration of designed elements with DB organization (Correct)
+e) It involves integration of designed elements with DB functioning (Correct)
+
+13. Which of the following correctly describes the implementation of logical components?
+a) It involves implementing application programs (Correct)
+b) It involves implementing according to the functional modules (Correct)
+c) It involves implementing logical components that are mostly developed in the chosen DBMS (Correct)
+d) It involves developing technical documentation (Correct)
+e) It involves developing operational documentation (Correct)
+
+14. Which of the following correctly describes the testing and deployment phase?
+a) It involves testing DB functions with test data (Correct)
+b) It involves testing DB functions with real data (Correct)
+c) It involves loading data in the database (Correct)
+d) It involves manipulation procedures (Correct)
+e) It involves finalizing application documentation (Correct)
+
+15. Which of the following correctly describes the maintenance phase?
+a) It involves taking into account changes in the database (Correct)
+b) It involves addressing disrupting factors (Correct)
+c) It involves organizational changes (Correct)
+d) It involves technical progress changes (Correct)
+e) It involves new requirements of the beneficiary (Correct)
+
+16. Which of the following correctly describes the organizing data inputs?
+a) It involves source of data (Correct)
+b) It involves data updating (Correct)
+c) It involves data input control (Correct)
+d) It involves data storage
+e) It involves data protection
+
+17. Which of the following correctly describes the organizing data storing?
+a) It involves principles of storage (Correct)
+b) It involves storage optimization (Correct)
+c) It involves internal/external memory (Correct)
+d) It involves access (Correct)
+e) It involves storage type (Correct)
+
+18. Which of the following correctly describes the organizing data protection?
+a) It involves tools provided by the DBMS (Correct)
+b) It involves personal methods (Correct)
+c) It involves authorizing access (Correct)
+d) It involves log files (Correct)
+e) It involves archiving (Correct)
+
+19. Which of the following correctly describes the organizing database connections with other applications?
+a) It involves establishing connections with other applications (Correct)
+b) It involves defining interfaces (Correct)
+c) It involves ensuring data consistency (Correct)
+d) It involves ensuring data integrity (Correct)
+e) It involves ensuring data security (Correct)
+
+20. Which of the following correctly describes the partitioning objective?
+a) The same data must be used in different ways by different users (Correct)
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Requests must be easily addressed by all users, according to different criteria
+
+21. Which of the following correctly describes the openness objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes (Correct)
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Requests must be easily addressed by all users, according to different criteria
+
+22. Which of the following correctly describes the efficiency objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space) (Correct)
+d) Existing processed data can be reused in different applications
+e) Requests must be easily addressed by all users, according to different criteria
+
+23. Which of the following correctly describes the reuse objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications (Correct)
+e) Requests must be easily addressed by all users, according to different criteria
+
+24. Which of the following correctly describes the retrieval objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Requests must be easily addressed by all users, according to different criteria (Correct)
+
+25. Which of the following correctly describes the access objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Data must be located in various ways in order to be quickly and easily accessed (Correct)
+
+26. Which of the following correctly describes the modularization objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) DB development should be modularly made and there should be the possibility of teamwork (Correct)
+
+27. Which of the following correctly describes the protection objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Ensure data security and integrity (Correct)
+
+28. Which of the following correctly describes the redundancy objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Minimum and controlled redundancy is provided by the implementation of a data model and by using design techniques for the database (Correct)
+e) Requests must be easily addressed by all users, according to different criteria
+
+29. Which of the following correctly describes the data independence objective?
+a) The same data must be used in different ways by different users
+b) Data must be easily adaptable to changes
+c) Data storage and processing should be at low cost (time and space)
+d) Existing processed data can be reused in different applications
+e) Data independence to programs from logical and physical levels (Correct)
+
+30. Which of the following correctly describes the study in the system analysis phase?
+a) It defines general characteristics of the organization (Correct)
+b) It identifies the carried activities (Correct)
+c) It identifies the existing resources (Correct)
+d) It identifies the needs for processing (Correct)
+e) It evaluates these requirements by modeling (Correct)
+
+### Course 7 Questions
+1. Which of the following correctly describes SQL features?
+a) It is a relational language built on relational expressions transformation (Correct)
+b) It is a descriptive programming language (Correct)
+c) It has an interpretative working style (Correct)
+d) It has great retrieval power (Correct)
+e) It is the standard relational language (Correct)
+
+2. Which of the following correctly describes SQL language elements?
+a) Expressions used in commands are built using operators and operands (Correct)
+b) The expression can be of several types, depending on the type of operators (Correct)
+c) The operands of expressions are: constants, variables, functions, tables (Correct)
+d) Comments can be written in three ways: /* Text */, --, REM[ARK] (Correct)
+e) Comments can be written in two ways: /* Text */, -- (Correct)
+
+3. Which of the following correctly describes the types of expressions in SQL?
+a) Arithmetic (+,-,*,/) (Correct)
+b) Comparison (=,<>,>,>=,<,<=) (Correct)
+c) Logical (AND, OR, NOT) (Correct)
+d) Special (LIKE, IN, BETWEEN) (Correct)
+e) Relational (projection, selection, join, union, intersection, minus) (Correct)
+
+4. Which of the following correctly describes SQL commands for setting options?
+a) SET assigns values/changes status to parameters/variables of the system (Correct)
+b) ACCEPT creates a programmer variable and assigns a value taken from standard input (Correct)
+c) PROMPT writes on standard data output peripheral-screen (Correct)
+d) DEFINE defines a string programmer variable in internal memory (Correct)
+e) UNDEFINE deletes a previously defined programmer variable (Correct)
+
+5. Which SQL commands are used for defining data structures?
+a) CREATE TABLE (Correct)
+b) ALTER TABLE (Correct)
+c) DROP TABLE (Correct)
+d) CREATE INDEX (Correct)
+e) CREATE VIEW (Correct)
+
+6. Which of the following are SQL data manipulation commands?
+a) INSERT (Correct)
+b) UPDATE (Correct)
+c) DELETE (Correct)
+d) SELECT
+e) CREATE
+
+7. What is the purpose of the COMMIT command in SQL?
+a) To cancel all previous transactions
+b) To complete all previous transactions (Correct)
+c) To mark save-points in a transaction
+d) To set automatic completion as default
+e) To rollback changes
+
+8. Which SQL commands are used for transaction control?
+a) SET TRANSACTION (Correct)
+b) COMMIT (Correct)
+c) ROLLBACK (Correct)
+d) SAVEPOINT (Correct)
+e) SET AUTOCOMMIT (Correct)
+
+9. What does the CREATE TABLESPACE command do?
+a) Creates a user partition
+b) Defines a model for allocating physical space for a table/index/cluster (Correct)
+c) Creates a virtual table
+d) Creates a synonym for a table
+e) Creates a database trigger
+
+10. Which of the following are aggregate functions in Oracle SQL?
+a) AVG() (Correct)
+b) SUM() (Correct)
+c) COUNT() (Correct)
+d) MAX() (Correct)
+e) MIN() (Correct)
+
+11. What is the result of the LENGTH() function in Oracle SQL?
+a) It converts a string to lowercase
+b) It provides the length of the string (Correct)
+c) It extracts a substring from a given string
+d) It converts a string to uppercase
+e) It trims characters from a string
+
+12. Which conversion functions are available in Oracle SQL?
+a) TO_CHAR (Correct)
+b) TO_DATE (Correct)
+c) TO_NUMBER (Correct)
+d) TO_TIMESTAMP (Correct)
+e) TO_BINARY
+
+13. What does the GROUP BY clause do in SQL?
+a) It orders the rows in ascending order
+b) It groups lines to identify common values of groups (Correct)
+c) It restricts groups based on a condition
+d) It retrieves only records that fulfill a specified condition
+e) It performs calculations on arithmetic expressions
+
+14. Which of the following are character manipulation functions in Oracle SQL?
+a) UPPER() (Correct)
+b) LOWER() (Correct)
+c) CONCAT() (Correct)
+d) SUBSTR() (Correct)
+e) ASCII() (Correct)
+
+15. What is the purpose of the HAVING clause in SQL?
+a) To retrieve only records that fulfill a specified condition
+b) To restrict groups created by GROUP BY based on a group function condition (Correct)
+c) To order the rows in descending order
+d) To group lines to identify common values
+e) To perform calculations on arithmetic expressions
+
+16. Which SQL command creates a virtual table from a retrieval request?
+a) CREATE SYNONYM
+b) CREATE OR REPLACE VIEW (Correct)
+c) CREATE CLUSTER
+d) CREATE INDEX
+e) CREATE TABLE
+
+17. What does the DROP INDEX command do?
+a) Validates the integrity of an index file
+b) Deletes the specified index (Correct)
+c) Creates an index file attached to a table
+d) Updates an existing index
+e) Displays index information
+
+18. Which of the following are valid SQL comparison operators?
+a) = (Correct)
+b) <> (Correct)
+c) > (Correct)
+d) <= (Correct)
+e) >= (Correct)
+
+19. What is the purpose of the SET command in SQL?
+a) To create a programmer variable
+b) To assign values or change status to parameters/variables of the system (Correct)
+c) To write on standard data output
+d) To define a string programmer variable
+e) To delete a previously defined programmer variable
+
+20. Which SQL command is used to copy data from one source to one destination table?
+a) MOVE
+b) COPY (Correct)
+c) TRANSFER
+d) MIGRATE
+e) EXPORT
+
+21. What does the ACCEPT command do in SQL?
+a) Writes on standard data output peripheral
+b) Creates a programmer variable and assigns a value from the input peripheral - keyboard (Correct)
+c) Defines a string programmer variable in internal memory
+d) Deletes a previously defined programmer variable
+e) Displays a table's data structure
+
+22. Which of the following statements about SQL are true?
+a) SQL is part of the core architecture of a relational DBMS (Correct)
+b) SQL ensures portability for relational databases (Correct)
+c) SQL is built on relational expressions transformation (Correct)
+d) SQL is a procedural language like C or Java
+e) SQL requires compilation before execution
+
+23. What does the COMPUTE command do in SQL?
+a) Retrieves simple or complex queries
+b) Performs calculations as indicated in arithmetic expression (Correct)
+c) Displays values of system variables
+d) Copies data from one source to destination
+e) Sets working conditions for a transaction
+
+24. Which SQL commands are used for creating database objects?
+a) CREATE DATABASE (Correct)
+b) CREATE TABLE (Correct)
+c) CREATE INDEX (Correct)
+d) CREATE CLUSTER (Correct)
+e) CREATE SYNONYM (Correct)
+
+25. What is the purpose of the DEFINE command in SQL?
+a) Creates a programmer variable from keyboard input
+b) Defines a string programmer variable in standard internal memory (Correct)
+c) Writes on standard data output peripheral
+d) Displays a table's data structure
+e) Assigns values to system parameters
+
+26. Which of the following are NOT valid SQL logical operators?
+a) AND
+b) NAND (Correct)
+c) OR
+d) NOT
+e) XOR (Correct)
+
+27. What does the VALIDATE INDEX command do?
+a) Creates an index file attached to a table
+b) Checks the integrity of a file index (Correct)
+c) Deletes the specified index
+d) Updates an existing index
+e) Displays index statistics
+
+28. Which SQL command creates a synonym/alias for a table or view?
+a) CREATE ALIAS
+b) CREATE SYNONYM (Correct)
+c) CREATE NICKNAME
+d) CREATE REFERENCE
+e) CREATE POINTER
+
+29. What is the purpose of the UNDEFINE command in SQL?
+a) Creates a programmer variable
+b) Deletes a previously defined programmer variable (Correct)
+c) Defines a string programmer variable
+d) Assigns values to system parameters
+e) Displays variable values
+
+30. Which of the following statements about SQL features is NOT true?
+a) SQL is a relational language built on relational expressions transformation
+b) SQL requires explicit compilation before execution (Correct)
+c) SQL has an interpretative working style
+d) SQL has great retrieval power
+e) SQL is the standard relational language
+
+### Course 8 Questions
+
+1. Which of the following are types of joins in Oracle SQL?
+a) Inner join (Correct)
+b) Natural join (Correct)
+c) Outer join (Correct)
+d) Self join (Correct)
+e) Cartesian Product (Correct)
+
+2. What is the result of an INNER JOIN operation between two relations R1 and R2?
+a) All tuples from R1 and R2 combined
+b) A new relation containing tuples obtained by concatenating tuples of R1 with tuples of R2 having the same values for join condition attributes (Correct)
+c) Only tuples from R1 that don't match R2
+d) Only tuples from R2 that don't match R1
+e) A Cartesian product of R1 and R2
+
+3. Which Oracle proprietary syntax is used for LEFT OUTER JOIN?
+a) WHERE t1.column = t2.column(+)
+b) WHERE t1.column(+)=t2.column
+c) WHERE t1.column = t2.column (+) (Correct)
+d) WHERE t1.column(+) = t2.column(+)
+e) WHERE t1.column *= t2.column
+
+4. What is a NATURAL JOIN in SQL?
+a) A join that requires explicit ON clause
+b) A join that assumes existence of attributes with the same name in both relations (Correct)
+c) A join that always returns all tuples from both tables
+d) A join that uses only numeric columns
+e) A join that requires USING clause
+
+5. Which ANSI/ISO SQL99 syntax is used for FULL OUTER JOIN?
+a) SELECT * FROM t1, t2 WHERE t1.col = t2.col
+b) SELECT * FROM t1 FULL JOIN t2 ON t1.col = t2.col (Correct)
+c) SELECT * FROM t1 FULL OUTER JOIN t2 ON t1.col = t2.col (Correct)
+d) SELECT * FROM t1, t2 WHERE t1.col = t2.col UNION SELECT * FROM t1, t2 WHERE t1.col(+) = t2.col
+e) SELECT * FROM t1 CROSS JOIN t2
+
+6. What is a SELF JOIN in SQL?
+a) A join between two different tables
+b) A join of a table with itself (Correct)
+c) A join that returns only matching rows
+d) A join that uses the NATURAL keyword
+e) A join that requires no join condition
+
+7. Which of the following are set operations in relational algebra/SQL?
+a) UNION (Correct)
+b) INTERSECT (Correct)
+c) MINUS (Correct)
+d) JOIN
+e) SELECT
+
+8. What does the UNION operator do in SQL?
+a) Returns only rows that exist in both relations
+b) Builds a new relation with tuples from both R1 and R2, taken together once (Correct)
+c) Returns rows from R1 that are not in R2
+d) Multiplies tuples from both relations
+e) Filters tuples based on a condition
+
+9. What is the difference between UNION and UNION ALL?
+a) UNION ALL removes duplicate rows
+b) UNION removes duplicate rows while UNION ALL keeps them (Correct)
+c) UNION ALL only works with numeric columns
+d) UNION requires identical column names
+e) UNION ALL cannot be used with more than two tables
+
+10. What does the MINUS operator return?
+a) All tuples from both relations
+b) Tuples from R1 which are not found in R2 (Correct)
+c) Tuples that exist in both R1 and R2
+d) A Cartesian product of R1 and R2
+e) Concatenated tuples from R1 and R2
+
+11. Which of the following is the correct ANSI/ISO SQL99 syntax for CROSS JOIN?
+a) SELECT * FROM t1, t2 WHERE t1.col = t2.col
+b) SELECT * FROM t1 CROSS JOIN t2 (Correct)
+c) SELECT * FROM t1 JOIN t2 ON t1.col = t2.col
+d) SELECT * FROM t1 NATURAL JOIN t2
+e) SELECT * FROM t1 LEFT JOIN t2
+
+12. What is a SEMIJOIN in Oracle SQL?
+a) A join that returns all rows from both tables
+b) A semijoin returns rows that match an EXISTS subquery without duplicating rows from the left side (Correct)
+c) A join that only works with indexed columns
+d) A join that returns rows that don't match
+e) A join that requires the USING clause
+
+13. What is an ANTIJOIN in SQL?
+a) A join that returns matching rows from both tables
+b) An antijoin returns rows from the left side for which there are no corresponding rows on the right side (Correct)
+c) A join that combines all rows from both tables
+d) A join that requires a NATURAL clause
+e) A join that only returns NULL values
+
+14. Which Oracle proprietary syntax represents RIGHT OUTER JOIN?
+a) WHERE t1.column = t2.column(+)
+b) WHERE t1.column(+)=t2.column (Correct)
+c) WHERE t1.column = t2.column
+d) WHERE t1.column(+) = t2.column(+)
+e) WHERE t1.column *= t2.column
+
+15. What is the purpose of the USING clause in a JOIN?
+a) To specify a WHERE condition
+b) To join tables that have fields called the same way (Correct)
+c) To perform a Cartesian product
+d) To specify aggregate functions
+e) To order the result set
+
+16. Which of the following statements about JOIN syntax is true?
+a) The column used in USING cannot have a qualifier anywhere in the SELECT (Correct)
+b) NATURAL JOIN requires explicit ON clause
+c) JOIN+ON has restrictions on join conditions
+d) Oracle proprietary syntax is the only supported syntax
+e) USING clause requires table aliases
+
+17. What is a NON-EQUIJOIN?
+a) A join that uses only the = operator
+b) A join where the condition is not "=" (Correct)
+c) A join that returns no rows
+d) A join that requires identical column names
+e) A join that only works with numeric data
+
+18. What does the INTERSECT operator return?
+a) All tuples from both relations
+b) Tuples that are the same in R1 and R2 (Correct)
+c) Tuples from R1 not in R2
+d) Concatenated tuples from R1 and R2
+e) A Cartesian product
+
+19. Which join type returns all rows from the left table and matching rows from the right table?
+a) RIGHT OUTER JOIN
+b) LEFT OUTER JOIN (Correct)
+c) FULL OUTER JOIN
+d) INNER JOIN
+e) CROSS JOIN
+
+20. What is the mathematical representation of UNION in relational algebra?
+a) R1 - R2
+b) R1 ∪ R2 (Correct)
+c) R1 ∩ R2
+d) R1 × R2
+e) R1 ÷ R2
+
+21. Which of the following is NOT a valid join type in Oracle SQL?
+a) Inner join
+b) Byte Tree Join (Correct)
+c) Outer join
+d) Self join
+e) Equijoin
+
+22. What is the result of a CARTESIAN PRODUCT between two relations?
+a) Only matching rows from both tables
+b) Tuples made of pairs having elements from R1 and R2 (Correct)
+c) Only rows from the first table
+d) Only rows from the second table
+e) Rows that don't match
+
+23. Which ANSI/ISO SQL99 syntax is correct for INNER JOIN with ON clause?
+a) SELECT * FROM t1, t2 WHERE t1.col = t2.col
+b) SELECT * FROM t1 JOIN t2 ON t1.col = t2.col (Correct)
+c) SELECT * FROM t1 NATURAL JOIN t2
+d) SELECT * FROM t1 CROSS JOIN t2
+e) SELECT * FROM t1 FULL JOIN t2
+
+24. What is an EQUIJOIN?
+a) A join that uses any comparison operator
+b) A join that uses the equality operator (=) (Correct)
+c) A join that returns all rows from both tables
+d) A join that doesn't require a join condition
+e) A join that only works with string columns
+
+25. Which of the following statements about FULL OUTER JOIN is true?
+a) It returns only matching rows from both tables
+b) It returns all rows from both tables with NULLs where there is no match (Correct)
+c) It returns only rows from the left table
+d) It requires the NATURAL keyword
+e) It cannot be expressed in Oracle proprietary syntax
+
+26. What does the following Oracle syntax represent: WHERE t1.col = t2.col(+)?
+a) RIGHT OUTER JOIN
+b) LEFT OUTER JOIN (Correct)
+c) FULL OUTER JOIN
+d) INNER JOIN
+e) CROSS JOIN
+
+27. Which join type is most appropriate when you need to find rows in one table that have no matching rows in another table?
+a) INNER JOIN
+b) ANTIJOIN (Correct)
+c) SEMIJOIN
+d) CROSS JOIN
+e) SELF JOIN
+
+28. What is the purpose of the JOIN+USING syntax?
+a) To perform a Cartesian product
+b) To join tables with same-named columns without qualifiers (Correct)
+c) To specify complex join conditions
+d) To exclude certain columns from the result
+e) To perform aggregate calculations
+
+29. Which of the following operations is NOT a set operation in relational algebra?
+a) UNION
+b) JOIN (Correct)
+c) INTERSECT
+d) MINUS
+e) All are set operations
+
+30. What is the mathematical representation of MINUS in relational algebra?
+a) R1 ∪ R2
+b) R1 - R2 (Correct)
+c) R1 ∩ R2
+d) R1 × R2
+e) R1 ÷ R2
+
+### Course 9 Questions
+
+1. Which of the following are single-row functions in Oracle SQL?
+a) UPPER() (Correct)
+b) LOWER() (Correct)
+c) LENGTH() (Correct)
+d) SUBSTR() (Correct)
+e) ROUND() (Correct)
+
+2. What does the INITCAP() function do in Oracle SQL?
+a) Converts a string to uppercase
+b) Converts the first letter of each word to uppercase and the rest to lowercase (Correct)
+c) Converts a string to lowercase
+d) Initializes a capital variable
+e) Capitalizes only the first character of the string
+
+3. Which of the following are aggregate (group) functions in Oracle SQL?
+a) SUM() (Correct)
+b) AVG() (Correct)
+c) COUNT() (Correct)
+d) MAX() (Correct)
+e) MIN() (Correct)
+
+4. What is the purpose of the NVL() function in Oracle SQL?
+a) To convert NULL to a specified value (Correct)
+b) To check if two expressions are equal
+c) To decode values based on conditions
+d) To trim characters from a string
+e) To calculate the null value
+
+5. Which date functions are available in Oracle SQL?
+a) SYSDATE (Correct)
+b) NEXT_DAY() (Correct)
+c) LAST_DAY() (Correct)
+d) ADD_MONTHS() (Correct)
+e) MONTHS_BETWEEN() (Correct)
+
+6. What does the DECODE() function do?
+a) Encrypts data for security
+b) Compares an expression to search values and returns a result (Correct)
+c) Converts character sets
+d) Decodes binary data
+e) Compresses data storage
+
+7. Which of the following are conversion functions in Oracle SQL?
+a) TO_CHAR() (Correct)
+b) TO_DATE() (Correct)
+c) TO_NUMBER() (Correct)
+d) TO_TIMESTAMP() (Correct)
+e) TO_BINARY()
+
+8. What does the NULLIF() function return?
+a) Always returns NULL
+b) Returns NULL if two expressions are equal, otherwise returns the first expression (Correct)
+c) Returns the first expression always
+d) Returns the second expression always
+e) Returns zero if expressions are equal
+
+9. Which string manipulation functions are available in Oracle SQL?
+a) CONCAT() (Correct)
+b) LPAD() / RPAD() (Correct)
+c) LTRIM() / RTRIM() (Correct)
+d) TRIM() (Correct)
+e) INSTR() (Correct)
+
+10. What does the EXTRACT() function do when used with dates?
+a) Converts dates to strings
+b) Extracts a specific component (DAY, MONTH, YEAR) from a date (Correct)
+c) Adds time to a date
+d) Subtracts dates
+e) Formats a date for display
+
+11. Which of the following are numeric manipulation functions in Oracle SQL?
+a) ROUND() (Correct)
+b) TRUNC() (Correct)
+c) MOD() (Correct)
+d) ABS()
+e) SQRT()
+
+12. What is the purpose of the CASE expression in SQL?
+a) To create database cases
+b) Works similar to a single row function for conditional logic (Correct)
+c) To define table constraints
+d) To create database users
+e) To manage transactions
+
+13. Which aggregate function calculates the arithmetic mean of values?
+a) SUM()
+b) AVG() (Correct)
+c) COUNT()
+d) MAX()
+e) MIN()
+
+14. What does the SUBSTR() function do?
+a) Converts a string to uppercase
+b) Extracts a substring from a given string (Correct)
+c) Returns the length of a string
+d) Replaces characters in a string
+e) Trims whitespace from a string
+
+15. Which of the following is NOT a valid Oracle SQL aggregate function?
+a) COUNT()
+b) MERGE() (Correct)
+c) SUM()
+d) AVG()
+e) MAX()
+
+16. What does the REPLACE() function do?
+a) Removes all occurrences of a substring
+b) Replaces occurrences of a substring with another substring (Correct)
+c) Replaces the entire string
+d) Replaces NULL values only
+e) Replaces numeric values with strings
+
+17. Which function returns the ASCII value of a specified character?
+a) CHR()
+b) ASCII() (Correct)
+c) ORD()
+d) VALUE()
+e) CODE()
+
+18. What is the result of MOD(11, 2) in Oracle SQL?
+a) 5
+b) 1 (Correct)
+c) 0
+d) 5.5
+e) 2
+
+19. Which of the following functions can be used with both numbers and dates?
+a) ROUND() (Correct)
+b) TRUNC() (Correct)
+c) MOD()
+d) ABS()
+e) SQRT()
+
+20. What does the LISTAGG() function do?
+a) Counts distinct values
+b) Orders data within groups
+c) Aggregates string values into a single string (Correct)
+d) Calculates statistical variance
+e) Performs linear regression
+
+21. Which function returns the character corresponding to an ASCII value?
+a) ASCII()
+b) CHR() (Correct)
+c) CHAR()
+d) TO_CHAR()
+e) FROM_ASCII()
+
+22. What is the purpose of the GROUP BY clause when used with aggregate functions?
+a) To filter individual rows
+b) To group rows that have the same values in specified columns (Correct)
+c) To order the result set
+d) To join multiple tables
+e) To create subqueries
+
+23. Which of the following is a valid use of the HAVING clause?
+a) To filter rows before grouping
+b) To restrict groups based on aggregate function conditions (Correct)
+c) To order the final result
+d) To specify join conditions
+e) To define column aliases
+
+24. What does the COUNT(*) function return?
+a) The sum of all values
+b) The number of rows including NULLs and duplicates (Correct)
+c) The average of all values
+d) The maximum value
+e) The minimum value
+
+25. Which of the following statements about single-row functions is true?
+a) They return multiple rows for each input row
+b) They return one result row for each input row (Correct)
+c) They only work with numeric data
+d) They cannot be nested
+e) They always ignore NULL values
+
+26. What is the difference between COUNT(*) and COUNT(column)?
+a) There is no difference
+b) COUNT(*) counts all rows while COUNT(column) ignores NULLs in that column (Correct)
+c) COUNT(column) is faster than COUNT(*)
+d) COUNT(*) only works with numeric columns
+e) COUNT(column) counts duplicates twice
+
+27. Which function would you use to round a date to the nearest year?
+a) TRUNC(date, 'Year')
+b) ROUND(date, 'Year') (Correct)
+c) ADD_MONTHS(date, 12)
+d) MONTHS_BETWEEN(date, SYSDATE)
+e) EXTRACT(YEAR FROM date)
+
+28. What does the INSTR() function return?
+a) The string itself
+b) The position of a substring within a string (Correct)
+c) The length of the string
+d) A modified string
+e) A boolean value
+
+29. Which of the following is NOT a valid format for TO_CHAR with dates?
+a) 'YYYY-MM-DD'
+b) 'BINARY_DATE' (Correct)
+c) 'DD-MON-YYYY'
+d) 'MM/DD/YYYY'
+e) 'YYYY/MM/DD'
+
+30. What is the purpose of the RANK() function?
+a) To sort data alphabetically
+b) To assign a rank to each row within a partition of a result set (Correct)
+c) To encrypt data
+d) To compress data
+e) To validate data integrity
+
+### Course 10 Questions
+
+1. Which of the following are types of indexes in Oracle?
+a) B-tree indexes (Correct)
+b) Function-based indexes (Correct)
+c) Unique indexes (Correct)
+d) Bitmap indexes
+e) Hash indexes
+
+2. What is the most common index type used in Oracle DBMS?
+a) Bitmap index
+b) B-tree index (Correct)
+c) Hash index
+d) Quad tree index
+e) R-tree index
+
+3. Which of the following are partitioning methods in Oracle?
+a) Range partitions (Correct)
+b) Hash partitions (Correct)
+c) List partitions (Correct)
+d) Composite range-hash partitions (Correct)
+e) Composite range-list partitions (Correct)
+
+4. What is the purpose of function-based indexes?
+a) To store functions in the database
+b) To optimize queries that use expressions containing functions (Correct)
+c) To replace table columns
+d) To encrypt index data
+e) To compress index storage
+
+5. When should you consider partitioning a table?
+a) When the table is greater than 2 GB (Correct)
+b) When the table contains historical data (Correct)
+c) When data must be distributed across different storage devices (Correct)
+d) When the table has only 100 rows
+e) When the table is never updated
+
+6. What is the syntax for creating a B-tree index in Oracle?
+a) CREATE INDEX index_name ON table_name (columns) (Correct)
+b) CREATE B-TREE INDEX index_name ON table_name (columns)
+c) CREATE TREE INDEX index_name ON table_name (columns)
+d) CREATE BTREE INDEX index_name ON table_name (columns)
+e) CREATE ORGANIZED INDEX index_name ON table_name (columns)
+
+7. Which of the following are valid hints for index usage in Oracle?
+a) /*+NO_INDEX(table_name)*/ (Correct)
+b) /*+INDEX(table_name index_name)*/ (Correct)
+c) /*+FULL_INDEX(table_name)*/
+d) /*+USE_INDEX(table_name)*/
+e) /*+FORCE_INDEX(table_name)*/
+
+8. What is range partitioning used for?
+a) Distributing data evenly across partitions
+b) Defining intervals of values between which all values in a column can be placed (Correct)
+c) Grouping data by discrete values only
+d) Creating subpartitions automatically
+e) Encrypting partition data
+
+9. What must be specified when creating hash partitions?
+a) The hash partitioning method (Correct)
+b) The partitioning columns (Correct)
+c) The number of partitions (Correct)
+d) The partition bounds
+e) The list of values for each partition
+
+10. When is list partitioning most appropriate?
+a) When data needs to be distributed evenly
+b) When there is a list of discrete values for the partitioning column that is not so big (Correct)
+c) When partitioning by date ranges
+d) When creating composite partitions only
+e) When the table is very small
+
+11. What is a composite partition?
+a) A partition that uses only one partitioning method
+b) A partition that uses one method for partitions and another for subpartitions (Correct)
+c) A partition that combines multiple tables
+d) A partition that is automatically managed
+e) A partition that cannot have indexes
+
+12. Which command can be used to add values to a list partition?
+a) ALTER TABLE table_name ADD PARTITION
+b) ALTER TABLE table_name MODIFY PARTITION partition_name ADD VALUES (Correct)
+c) ALTER TABLE table_name EXTEND PARTITION
+d) ALTER TABLE table_name UPDATE PARTITION
+e) ALTER TABLE table_name EXPAND PARTITION
+
+13. What happens when rows are inserted or deleted from an indexed table?
+a) Nothing happens to indexes
+b) All indexes on the table must be updated (Correct)
+c) Only the primary key index is updated
+d) Indexes are automatically disabled
+e) The table is automatically reorganized
+
+14. Which of the following is NOT a valid partitioning method in Oracle?
+a) Range
+b) Byte partitioning (Correct)
+c) Hash
+d) List
+e) Composite
+
+15. What is the purpose of the TABLESPACE clause in partition creation?
+a) To encrypt partition data
+b) To specify where the partition data is stored (Correct)
+c) To define partition bounds
+d) To create partition indexes
+e) To compress partition data
+
+16. Which of the following statements about indexes is true?
+a) Indexes are logically and physically dependent on table data
+b) Indexes can be created or dropped without affecting tables or applications (Correct)
+c) Indexes must always be unique
+d) Indexes cannot be partitioned
+e) Indexes are only used for primary keys
+
+17. What is the MAXVALUE keyword used for in range partitioning?
+a) To specify the minimum partition value
+b) To specify the upper bound for the last partition (Correct)
+c) To define the maximum number of partitions
+d) To set the maximum index size
+e) To limit the partition tablespace
+
+18. Which command is used to drop a partition?
+a) DELETE PARTITION
+b) ALTER TABLE table_name DROP PARTITION partition_name (Correct)
+c) REMOVE PARTITION
+d) DROP TABLE PARTITION
+e) TRUNCATE PARTITION
+
+19. What is the advantage of partitioning for historical data?
+a) It increases storage requirements
+b) It allows individual partitions to be accessed instead of the entire table (Correct)
+c) It prevents data updates
+d) It automatically deletes old data
+e) It eliminates the need for indexes
+
+20. Which of the following are benefits of using partitioned indexes?
+a) Avoid index maintenance when data is removed (Correct)
+b) Perform maintenance on parts without invalidating the entire index (Correct)
+c) Reduce index skew (Correct)
+d) Increase storage space requirements
+e) Eliminate the need for backup
+
+21. What does the COALESCE PARTITION command do for hash-partitioned tables?
+a) Adds a new partition
+b) Reduces the number of partitions by merging them (Correct)
+c) Drops all partitions
+d) Reorganizes partition data
+e) Creates subpartitions
+
+22. Which of the following is a valid reason to partition an index?
+a) To increase query response time for all queries
+b) To avoid index maintenance when data is removed (Correct)
+c) To eliminate the need for table partitioning
+d) To reduce the number of columns in the index
+e) To disable index functionality
+
+23. What is the STORAGE clause used for when creating indexes or partitions?
+a) To define encryption settings
+b) To specify physical storage parameters like INITIAL, NEXT, MINEXTENTS (Correct)
+c) To define column data types
+d) To specify table constraints
+e) To create partition bounds
+
+24. Which of the following statements about function-based indexes is NOT true?
+a) They are used when expressions containing functions are frequently used
+b) They can only be created on numeric columns (Correct)
+c) They help optimize queries with function calls
+d) They are created using CREATE INDEX with an expression
+e) They improve performance for specific query patterns
+
+25. What is the purpose of the PCTFREE parameter in storage clauses?
+a) To specify the percentage of free space to leave in a data block for future updates (Correct)
+b) To define the percentage of used space before adding new data
+c) To set the percentage of index fragmentation allowed
+d) To specify the partition free space percentage
+e) To define the tablespace free space
+
+26. Which partitioning method is ideal for historical data with range and hash subpartitions?
+a) List partitioning
+b) Composite range-hash partitioning (Correct)
+c) Simple hash partitioning
+d) Single range partitioning
+e) No partitioning
+
+27. What happens when a unique constraint is stated on a table?
+a) Nothing happens
+b) Indexes are automatically created (Correct)
+c) The table is automatically partitioned
+d) All columns become indexed
+e) The table is compressed
+
+28. Which of the following is NOT a valid subpartitioning method?
+a) Hash subpartitions
+b) List subpartitions
+c) Range subpartitions
+)d) Byte subpartitions (Correct)
+e) All are valid subpartitioning methods
+
+29. What is the purpose of the SUBPARTITIONS clause in composite partitioning?
+a) To define the number of subpartitions (Correct)
+b) To specify partition bounds
+c) To create partition indexes
+d) To define column constraints
+e) To encrypt subpartition data
+
+30. Which of the following statements about partitioned tables is true?
+a) Each partition must have different column definitions
+b) All partitions share the same logical attributes (Correct)
+c) Partitions cannot be managed individually
+d) Indexes cannot be created on partitioned tables
+e) Partitions cannot have different tablespaces
+
+### Course 11 Questions
+
+1. What are the main reasons for optimizing access to databases?
+a) Obtaining a smaller amount of time spent with each request (Correct)
+b) Storing space has to be as small as possible (Correct)
+c) Increasing data redundancy
+d) Eliminating all indexes
+e) Removing all constraints
+
+2. What is a cluster in Oracle databases?
+a) A group of database servers
+b) Physical grouping of data from one or more tables to increase efficiency of data requests (Correct)
+c) A type of index structure
+d) A backup mechanism
+e) A security feature
+
+3. Which of the following are methods for optimizing time in database access?
+a) Creating optimized requests based on relational calculus and algebra (Correct)
+b) Using indexes (Correct)
+c) Using clusters (Correct)
+d) Using partitions (Correct)
+e) Increasing data redundancy (Correct)
+
+4. What are the advantages of using clusters?
+a) Advantages for retrieving data (Correct)
+b) Disadvantages for updating data (Correct)
+c) Faster insert operations
+d) Reduced storage space
+e) Simplified backup procedures
+
+5. Which tables are suitable for clustering?
+a) Tables subjected to repeated requests and rarely updated (Correct)
+b) Tables frequently queried together (Correct)
+c) Tables that participate in joins in multiple queries (Correct)
+d) Tables with intense transaction activity
+e) Tables that are never queried together
+
+6. What is the key cluster?
+a) A primary key constraint
+b) A column or group of columns that the tables have in common (Correct)
+c) A foreign key relationship
+d) An index type
+e) A security key
+
+7. What is a tablespace in Oracle?
+a) A physical data file
+b) A logical group of data files in a database (Correct)
+c) A type of index
+d) A memory buffer
+e) A network configuration
+
+8. Which physical attributes are specified when creating a cluster?
+a) PCTFREE (Correct)
+b) PCTUSED (Correct)
+c) SIZE (Correct)
+d) TABLESPACE (Correct)
+e) STORAGE parameters (Correct)
+
+9. What does PCTFREE specify?
+a) When a data block should be considered empty enough for new inserts
+b) How much space should be left in a data block for future updates (Correct)
+c) The percentage of used space in a table
+d) The free space percentage in a tablespace
+e) The fragmentation level of an index
+
+10. What does PCTUSED specify?
+a) The maximum space that can be used in a block
+b) The limit under which a data block has to have occupied space to permit inserts again (Correct)
+c) The percentage of free space in a data block
+d) The used space in a tablespace
+e) The index usage percentage
+
+11. What is the smallest physical structure in which Oracle stores data?
+a) Extent
+b) Data block or page (Correct)
+c) Segment
+d) Tablespace
+e) Data file
+
+12. Which of the following are components of a data segment?
+a) Extents (Correct)
+b) Data blocks (Correct)
+c) Tablespaces
+d) Indexes only
+e) Control files
+
+13. What is an extent in Oracle storage structure?
+a) A single data block
+b) One or many data blocks that represent a certain type of information (Correct)
+c) A complete table
+d) A database file
+e) A memory area
+
+14. Which command creates a cluster in Oracle?
+a) CREATE GROUP
+b) CREATE CLUSTER (Correct)
+c) CREATE SEGMENT
+d) CREATE EXTENT
+e) CREATE BLOCK
+
+15. What is the correct order for creating cluster objects?
+a) Create tables, then create cluster, then create index
+b) Create cluster, then create index, then insert data in tables (Correct)
+c) Create index, then create cluster, then create tables
+d) Insert data, then create cluster, then create index
+e) Create cluster and tables simultaneously
+
+16. What is the command for creating an index on a cluster?
+a) CREATE INDEX index_name ON TABLE cluster_name
+b) CREATE INDEX index_name ON CLUSTER cluster_name (Correct)
+c) CREATE CLUSTER INDEX index_name ON cluster_name
+d) CREATE INDEX ON CLUSTER index_name
+e) ALTER CLUSTER ADD INDEX
+
+17. Which of the following is a restriction on cluster indexes?
+a) They can have the UNIQUE constraint
+b) They cannot have the UNIQUE constraint (Correct)
+c) They must contain LONG columns
+d) They cannot be created on multiple columns
+e) They must be bitmap indexes
+
+18. What happens when cluster and associated index are on different tablespaces and disks?
+a) Nothing special happens
+b) Speed of processing increases by accessing disks in parallel (Correct)
+c) Data becomes corrupted
+d) Queries become slower
+e) The cluster becomes invalid
+
+19. Which Oracle feature allows applications on different computers to access the same database?
+a) Oracle Data Guard
+b) Oracle Database RAC - Real Application Cluster (Correct)
+c) Oracle Streams
+d) Oracle GoldenGate
+e) Oracle Sharding
+
+20. What is virtualization in the context of database clustering evolution?
+a) Deleting virtual machines
+b) Extending hardware resources to a virtual level for better resource sharing (Correct)
+c) Compressing database files
+d) Encrypting database connections
+e) Removing physical servers
+
+21. What is grid computing?
+a) A type of database index
+b) Distributed computing where resources are put together to reach a goal (Correct)
+c) A backup strategy
+d) A security protocol
+e) A data compression method
+
+22. What is cloud computing?
+a) Local data storage only
+b) Use of hardware and software resources delivered as services through a network (Correct)
+c) A type of database cluster
+d) An indexing technique
+e) A partitioning method
+
+23. Which command modifies a cluster's storage parameters?
+a) UPDATE CLUSTER
+b) ALTER CLUSTER cluster_name option (Correct)
+c) MODIFY CLUSTER
+d) CHANGE CLUSTER
+e) SET CLUSTER
+
+24. What does the INCLUDING TABLES option do when dropping a cluster?
+a) Keeps the tables
+b) Drops the cluster and all its tables (Correct)
+c) Only drops empty tables
+d) Creates backup tables
+e) Moves tables to another cluster
+
+25. Which view shows all clusters in the user's schema?
+a) DBA_CLUSTERS
+b) USER_CLUSTERS (Correct)
+c) ALL_CLUSTERS
+d) SESSION_CLUSTERS
+e) SYSTEM_CLUSTERS
+
+26. What is the SIZE parameter in cluster creation?
+a) The number of tables in the cluster
+b) The maximum size in bytes for the cluster (Correct)
+c) The number of rows in the cluster
+d) The index size
+e) The tablespace size
+
+27. Which of the following is NOT a valid cluster management command?
+a) ALTER CLUSTER
+b) MERGE CLUSTER (Correct)
+c) DROP CLUSTER
+d) CREATE CLUSTER
+e) CREATE INDEX ON CLUSTER
+
+28. What does the INITIAL parameter in STORAGE clause specify?
+a) The final size of the data segment
+b) The initial size of the data segment (Correct)
+c) The incremental size of extents
+d) The maximum number of extents
+e) The minimum number of extents
+
+29. Which type of databases are clusters intensively used for?
+a) Transaction-intensive databases like hypermarkets
+b) Documentary databases like libraries and archives (Correct)
+c) Real-time medical systems
+d) Air traffic control systems
+e) Online banking systems
+
+30. What does the CASCADE CONSTRAINTS option do when dropping a cluster?
+a) Preserves all constraints
+b) Drops the cluster and removes all referential integrity constraints (Correct)
+c) Only drops primary key constraints
+d) Creates new constraints
+e) Disables but doesn't drop constraints
+
+### Course 12 Questions
+
+1. What are the main mechanisms for optimizing queries in Oracle?
+a) Relational transformations (Correct)
+b) Allocation optimization (Correct)
+c) Access optimization (Correct)
+d) Data compression only
+e) Index elimination
+
+2. What is the purpose of relational transformations in query optimization?
+a) To increase storage space
+b) To rewrite queries using equivalent relational algebra/calculus expressions (Correct)
+c) To eliminate all indexes
+d) To add more tables to queries
+e) To disable query caching
+
+3. Which optimization strategy recommends performing selection before projection?
+a) Specific optimization
+b) General optimization based on relational algebra properties (Correct)
+c) Allocation optimization
+d) Access optimization
+e) Storage optimization
+
+4. What does allocation optimization focus on?
+a) Query syntax improvement
+b) Efficient use of database space through reuse, reallocation, compression (Correct)
+c) Increasing query complexity
+d) Adding more indexes
+e) Eliminating constraints
+
+5. What is the Explain Plan tool in Oracle?
+a) A data backup tool
+b) A tool for analyzing time and execution algorithms for queries (Correct)
+c) A user management tool
+d) A security auditing tool
+e) A data import tool
+
+6. Which factors does the Oracle optimizer consider when choosing execution plans?
+a) Relational operators (Correct)
+b) Number of records in tables (Correct)
+c) Available indexes, clusters, partitions (Correct)
+d) Available physical resources (CPU, memory, I/O) (Correct)
+e) Data access patterns and joins order (Correct)
+
+7. What is the cost of executing a query measured by?
+a) Only response time
+b) Response time and physical resources involved (memory, CPU, I/O) (Correct)
+c) Only the number of tables accessed
+d) Only the number of indexes used
+e) Only the query length
+
+8. Which optimization algorithm is used for joins in Oracle?
+a) FULL TABLE SCANS (Correct)
+b) INDEX SCANS (Correct)
+c) NESTED LOOPS (Correct)
+d) HASH JOINS (Correct)
+e) SORT MERGE JOINS (Correct)
+
+9. What is the recommendation regarding indexing columns used in WHERE clauses?
+a) Avoid indexing these columns
+b) Index columns frequently used in WHERE clause for direct access (Correct)
+c) Only index primary key columns
+d) Index all columns in the table
+e) Remove indexes from these columns
+
+10. What should you do when using UPPER or LOWER functions on indexed columns?
+a) Nothing, indexes work automatically
+b) Create function-based indexes with the function (Correct)
+c) Remove the indexes
+d) Avoid using these functions entirely
+e) Use table scans instead
+
+11. What is the recommended alternative to using SUBSTR on indexed columns?
+a) Use the SUBSTR function anyway
+b) Use LIKE with a pattern starting with the search string (Correct)
+c) Remove the index
+d) Use a full table scan
+e) Use the INSTR function instead
+
+12. Why is EXISTS clause recommended over DISTINCT?
+a) EXISTS is easier to write
+b) EXISTS is more efficient for checking existence (Correct)
+c) DISTINCT is always wrong
+d) EXISTS uses less memory
+e) DISTINCT doesn't work with joins
+
+13. What is wrong with placing non-group function conditions in the HAVING clause?
+a) Nothing, it's the correct approach
+b) It prevents the use of indexes and is less efficient (Correct)
+c) It causes syntax errors
+d) It improves performance
+e) It's required by Oracle
+
+14. What is the benefit of using clusters for frequently accessed tables?
+a) Reduced insert performance
+b) Tables are physically stored in the same data blocks, reducing I/O operations (Correct)
+c) Increased storage space
+d) Slower query performance
+e) More complex SQL syntax
+
+15. What is a function-based index used for?
+a) To store function results permanently
+b) To optimize queries using expressions in the WHERE clause (Correct)
+c) To replace table columns
+d) To encrypt sensitive data
+e) To compress table data
+
+16. Why should columns whose values are often sorted be indexed?
+a) To slow down queries
+b) To optimize ORDER BY operations (Correct)
+c) To increase storage space
+d) To prevent sorting
+e) To eliminate the need for GROUP BY
+
+17. What is recommended for the COUNT function to improve performance?
+a) Use COUNT(*) always
+b) Use ROWID or indexed columns in COUNT function (Correct)
+c) Use COUNT on all columns
+d) Avoid using COUNT entirely
+e) Use COUNT with DISTINCT
+
+18. What is the benefit of partitioning large tables?
+a) Increased storage requirements
+b) Queries can access individual partitions instead of entire tables (Correct)
+c) Slower query performance
+d) More complex backup procedures
+e) Elimination of indexes
+
+19. What are hints in Oracle SQL?
+a) Comments for documentation
+b) Guidelines inserted in SQL code to influence the optimizer (Correct)
+c) Error messages
+d) Table aliases
+e) Column constraints
+
+20. Which of the following is a valid hint for forcing index usage?
+a) /*+FORCE_INDEX(table_name)*/
+b) /*+INDEX(table_name index_name)*/ (Correct)
+c) /*+USE_INDEX(table_name)*/
+d) /*+MUST_INDEX(table_name)*/
+e) /*+REQUIRE_INDEX(table_name)*/
+
+21. What does the NO_INDEX hint do?
+a) Forces the optimizer to use the specified index
+b) Forces the optimizer not to use the specified indexes (Correct)
+c) Deletes the index
+d) Creates a new index
+e) Validates the index
+
+22. What is the purpose of the OPTIMIZER_MODE parameter?
+a) To set the database character set
+b) To set optimization goals for specific queries (Correct)
+c) To configure network settings
+d) To manage user permissions
+e) To control backup schedules
+
+23. Which of the following is NOT a valid optimization recommendation?
+a) Use function-based indexes when needed
+b) Always use DISTINCT instead of EXISTS (Correct)
+c) Index columns used in WHERE clauses
+d) Use partitions for large tables
+e) Place conditions in WHERE not HAVING when possible
+
+24. What should be avoided when writing queries with indexed columns?
+a) Using equality operators
+b) Using functions on indexed columns without function-based indexes (Correct)
+c) Using comparison operators
+d) Using the WHERE clause
+e) Using JOIN operations
+
+25. What is the benefit of using ROWID in COUNT function?
+a) It counts only unique rows
+b) It provides faster access as ROWID is the fastest way to access a row (Correct)
+c) It counts NULL values differently
+d) It eliminates the need for indexes
+e) It automatically groups results
+
+26. What is the purpose of allocation schemas in Oracle?
+a) To define user permissions
+b) To define structures for physical storage of data (Correct)
+c) To create virtual tables
+d) To manage network connections
+e) To encrypt data
+
+27. Which of the following statements about query optimization is true?
+a) Optimization is only needed for complex queries
+b) Optimization should be considered during all phases of DB application development (Correct)
+c) Optimization is only done after deployment
+d) Optimization is automatic and requires no attention
+e) Optimization only affects storage space
+
+28. What is the effect of using clusters on update operations?
+a) Updates become faster
+b) Updates are slower due to physical grouping (Correct)
+c) Updates have no effect
+d) Updates are prevented
+e) Updates automatically propagate to all clusters
+
+29. What is the purpose of special purpose memory areas in allocation optimization?
+a) To increase storage space
+b) To improve database performance through efficient memory usage (Correct)
+c) To store backup copies
+d) To manage user sessions
+e) To encrypt sensitive data
+
+30. What should be considered when choosing an optimization algorithm?
+a) Only the query complexity
+b) Statistics obtained from metadata about tables, indexes, and available resources (Correct)
+c) Only the number of users
+d) Only the database size
+e) Only the query syntax
+
+### Course 13 Questions
+
+1. Which of the following are new types of databases discussed in this course?
+a) NoSQL databases (Correct)
+b) In-memory databases (IMDB) (Correct)
+c) NewSQL databases (Correct)
+d) Hierarchical databases
+e) Network databases
+
+2. What are the main characteristics of NoSQL databases?
+a) Allow efficient work with semi-structured and unstructured data (Correct)
+b) Use several query languages (Correct)
+c) Do not impose a certain data structure (schema-less) (Correct)
+d) Can handle big data volumes (Correct)
+e) Use a distributed architecture (Correct)
+
+3. What are the limitations of NoSQL databases?
+a) No standardization (Correct)
+b) No efficient data protection (Correct)
+c) Data consistency is not ensured (Correct)
+d) Cannot handle large volumes
+e) Only support structured data
+
+4. What does the CAP theorem state?
+a) A distributed DBS can only offer 2 of 3 guarantees: Consistency, Availability, Partition Tolerance (Correct)
+b) All three guarantees are always available
+c) Only consistency matters
+d) Partition tolerance is not important
+e) Availability is always guaranteed
+
+5. Which of the following are ACID properties?
+a) Atomicity (Correct)
+b) Consistency (Correct)
+c) Isolation (Correct)
+d) Durability (Correct)
+e) Availability
+
+6. What is the difference between vertical and horizontal scaling?
+a) Vertical adds more machines, horizontal adds more power to existing machine
+b) Vertical adds more power to existing machine, horizontal adds more machines (Correct)
+c) Both are the same
+d) Vertical is only for NoSQL
+e) Horizontal is only for SQL
+
+7. Which of the following are types of NoSQL databases?
+a) Key-value structures DB (Correct)
+b) Column DB (Correct)
+c) Document DB (Correct)
+d) Graph DB (Correct)
+e) Relational DB
+
+8. What is an in-memory database (IMDB) primarily based on?
+a) Disk storage
+b) Internal memory for data storage (Correct)
+c) Tape storage
+d) Optical storage
+e) Cloud storage only
+
+9. What are the characteristics of IMDB?
+a) Speed - memory access is faster than disk access (Correct)
+b) Internal optimization algorithms are simpler (Correct)
+c) Executes fewer processor instructions (Correct)
+d) Offers faster and more predictable performance (Correct)
+e) Requires more complex algorithms
+
+10. What are the limitations of IMDB?
+a) Volatility of RAM (Correct)
+b) Data sustainability is not ensured (Correct)
+c) Too slow for most applications
+d) Cannot handle large volumes
+e) Only supports structured data
+
+11. What are NewSQL databases?
+a) A type of NoSQL database
+b) Relational DBMS that provide NoSQL scalability while maintaining ACID properties (Correct)
+c) A type of graph database
+d) A type of key-value store
+e) A type of document database
+
+12. What are the characteristics of NewSQL databases?
+a) Relational data model and ACID transactional consistency (Correct)
+b) SQL familiarity and interactivity (Correct)
+c) NoSQL scalability and speed (Correct)
+d) Schema-less design
+e) Only horizontal scaling
+
+13. Which of the following is a benefit of NewSQL databases?
+a) Minimizing application complexity (Correct)
+b) SQL language and standardized tools (Correct)
+c) More complex analytical analysis using SQL (Correct)
+d) No transaction support
+e) Schema-less design
+
+14. What are the limitations of NewSQL databases?
+a) Not as general as traditional SQL systems (Correct)
+b) In-memory architectures may be inadequate for very large data volumes (Correct)
+c) Only partial access to traditional SQL tools (Correct)
+d) No SQL support
+e) No ACID properties
+
+15. Which of the following is an example of a NoSQL database?
+a) Oracle Database
+b) MongoDB (Correct)
+c) MySQL
+d) Microsoft SQL Server
+e) PostgreSQL
+
+16. Which of the following is an example of an in-memory database?
+a) Oracle 11g
+b) SAP HANA (Correct)
+c) SQLite
+d) DB2
+e) Microsoft Access
+
+17. Which of the following is an example of a NewSQL database?
+a) MySQL
+b) CockroachDB (Correct)
+c) MongoDB
+d) Redis
+e) Cassandra
+
+18. What type of data does NoSQL handle well?
+a) Only structured data
+b) Semi-structured and unstructured data (Correct)
+c) Only numeric data
+d) Only text data
+e) Only binary data
+
+19. What is the scalability approach of traditional SQL databases?
+a) Horizontal scaling
+b) Vertical scaling (Correct)
+c) Both equally
+d) Neither
+e) Only distributed scaling
+
+20. What is the scalability approach of NoSQL databases?
+a) Vertical scaling
+b) Horizontal scaling (Correct)
+c) No scaling possible
+d) Only single-server deployment
+e) Only mainframe deployment
+
+21. Which ACID property ensures that after a transaction completes, changes persist?
+a) Atomicity
+b) Durability (Correct)
+c) Consistency
+d) Isolation
+e) Availability
+
+22. What does Partition Tolerance in CAP theorem mean?
+a) The system can be partitioned into multiple databases
+b) The system continues to operate despite network message drops between nodes (Correct)
+c) Data is always partitioned
+d) The network is always available
+e) Partitions are never needed
+
+23. Which of the following is a key-value NoSQL database?
+a) MongoDB
+b) Redis (Correct)
+c) Cassandra
+d) Neo4J
+e) CouchDB
+
+24. Which of the following is a column-family NoSQL database?
+a) MongoDB
+b) Cassandra (Correct)
+c) Redis
+d) Neo4J
+e) CouchDB
+
+25. What is the main advantage of NewSQL over traditional SQL?
+a) Schema-less design
+b) Horizontal scalability (Correct)
+c) No ACID support
+d) Simpler query language
+e) No transaction support
+
+26. What is the main advantage of NewSQL over NoSQL?
+a) Schema-less design
+b) ACID transactional consistency (Correct)
+c) Horizontal scaling only
+d) No SQL support
+e) Better handling of unstructured data
+
+27. Which of the following applications is IMDB most suitable for?
+a) Batch processing systems
+b) Applications where response time is critical like telecommunications and banking (Correct)
+c) Archival systems with rare access
+d) Systems with no memory constraints
+e) Systems requiring permanent storage only
+
+28. What does "schema-less" mean in NoSQL context?
+a) No database schema exists at all
+b) No fixed schema is imposed on the data (Correct)
+c) Schema is automatically generated
+d) Schema is always relational
+e) Schema is mandatory but flexible
+
+29. Which of the following is NOT a characteristic of cloud computing?
+a) Resources delivered as services through a network
+b) Requires physical access to all hardware (Correct)
+c) Uses Internet for delivery
+d) Includes hardware and software resources
+e) Provides scalable resources
+
+30. What is the relationship between IMDB and NewSQL databases?
+a) They are completely unrelated
+b) Some of the most popular NewSQL DBs are in-memory DBs (Correct)
+c) IMDB is a type of NewSQL
+d) NewSQL is a type of IMDB
+e) They cannot be used together

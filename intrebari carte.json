@@ -1,0 +1,2602 @@
+[
+  {
+    "id": 1,
+    "question": "The data model for the database is a set composed of:",
+    "answers": [
+      {
+        "text": "concepts",
+        "isCorrect": true
+      },
+      {
+        "text": "the structure of the program",
+        "isCorrect": false
+      },
+      {
+        "text": "the data structure",
+        "isCorrect": true
+      },
+      {
+        "text": "internal schema",
+        "isCorrect": false
+      },
+      {
+        "text": "functional structure",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "In the relational model of the database:",
+    "answers": [
+      {
+        "text": "union and projection are relational calculus operators",
+        "isCorrect": false
+      },
+      {
+        "text": "in a table two tuples cannot have the same value for the composed key assembly",
+        "isCorrect": true
+      },
+      {
+        "text": "the key composed of several attributes is called primary key",
+        "isCorrect": false
+      },
+      {
+        "text": "the model implementation is done at a logical level",
+        "isCorrect": false
+      },
+      {
+        "text": "defining data is made through two-dimensional arrays called relations",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "The structure of a file is given by its components:",
+    "answers": [
+      {
+        "text": "the program",
+        "isCorrect": false
+      },
+      {
+        "text": "the identification",
+        "isCorrect": true
+      },
+      {
+        "text": "the index file structure",
+        "isCorrect": false
+      },
+      {
+        "text": "the data",
+        "isCorrect": true
+      },
+      {
+        "text": "the communication",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "The file access mode / method can be:",
+    "answers": [
+      {
+        "text": "indexed-sequential",
+        "isCorrect": false
+      },
+      {
+        "text": "undetermined",
+        "isCorrect": false
+      },
+      {
+        "text": "dynamic",
+        "isCorrect": true
+      },
+      {
+        "text": "structured",
+        "isCorrect": false
+      },
+      {
+        "text": "standard",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "The elements / components of any data model of the database are:",
+    "answers": [
+      {
+        "text": "integrity rules",
+        "isCorrect": true
+      },
+      {
+        "text": "the rules of behavior",
+        "isCorrect": false
+      },
+      {
+        "text": "the rules of communication",
+        "isCorrect": false
+      },
+      {
+        "text": "defining the calculation procedures",
+        "isCorrect": false
+      },
+      {
+        "text": "defining the objects / entities",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Considering the implemented data model, databases can be:",
+    "answers": [
+      {
+        "text": "generalized",
+        "isCorrect": false
+      },
+      {
+        "text": "special",
+        "isCorrect": false
+      },
+      {
+        "text": "statistics",
+        "isCorrect": false
+      },
+      {
+        "text": "management",
+        "isCorrect": false
+      },
+      {
+        "text": "archiving",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "In the hierarchical model of the database:",
+    "answers": [
+      {
+        "text": "any access to a node can be done in several ways",
+        "isCorrect": false
+      },
+      {
+        "text": "a parent node can have multiple child nodes",
+        "isCorrect": true
+      },
+      {
+        "text": "the relationship parent - child can be 1:1, 1:M",
+        "isCorrect": false
+      },
+      {
+        "text": "the number of possible hierarchies increases combinatorial with the number of records",
+        "isCorrect": false
+      },
+      {
+        "text": "there is a locating operator for the tree",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "The elements / components of any data model of the database are:",
+    "answers": [
+      {
+        "text": "defining the entities / objects",
+        "isCorrect": true
+      },
+      {
+        "text": "the operator acting on the structure of the data",
+        "isCorrect": false
+      },
+      {
+        "text": "arithmetic operators",
+        "isCorrect": false
+      },
+      {
+        "text": "defining the links between entities / associations",
+        "isCorrect": true
+      },
+      {
+        "text": "Codd's rules",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "In the relational model of the database:",
+    "answers": [
+      {
+        "text": "defining of the objects is made through record types",
+        "isCorrect": false
+      },
+      {
+        "text": "the tuple is a table's column and has a name",
+        "isCorrect": true
+      },
+      {
+        "text": "the domain is a subset of Cartesian product of many tables",
+        "isCorrect": false
+      },
+      {
+        "text": "potentially, any table can link to any table",
+        "isCorrect": false
+      },
+      {
+        "text": "the quantifiers are domain oriented operators of relational calculus",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "In object-oriented model for databases:",
+    "answers": [
+      {
+        "text": "object's behavior is implemented through methods",
+        "isCorrect": true
+      },
+      {
+        "text": "messages are requests for retrieval",
+        "isCorrect": false
+      },
+      {
+        "text": "an object derives its data and functionality from another object",
+        "isCorrect": false
+      },
+      {
+        "text": "the object properties can be updated",
+        "isCorrect": true
+      },
+      {
+        "text": "there are four fundamental (basic) characteristics of objects",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "In object-oriented model for databases:",
+    "answers": [
+      {
+        "text": "there is the integrity restriction: access to objects is not limited",
+        "isCorrect": false
+      },
+      {
+        "text": "there is the integrity restriction: the object identifier ensures the integrity of reference to it",
+        "isCorrect": true
+      },
+      {
+        "text": "there is the operator for updating the properties",
+        "isCorrect": false
+      },
+      {
+        "text": "there is the operator for updating the classes",
+        "isCorrect": true
+      },
+      {
+        "text": "objects can respond differently to the same properties",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "The manipulation part of a data model for the database is given by:",
+    "answers": [
+      {
+        "text": "defining the entities",
+        "isCorrect": false
+      },
+      {
+        "text": "defining the links",
+        "isCorrect": false
+      },
+      {
+        "text": "defining the attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "integrity rules",
+        "isCorrect": false
+      },
+      {
+        "text": "the derivation rules",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "In object-oriented model for databases:",
+    "answers": [
+      {
+        "text": "the base concept is the class of tuples",
+        "isCorrect": false
+      },
+      {
+        "text": "the object has a name and interface",
+        "isCorrect": true
+      },
+      {
+        "text": "the object has a name and message",
+        "isCorrect": false
+      },
+      {
+        "text": "there is an operator for the object identifier",
+        "isCorrect": false
+      },
+      {
+        "text": "there are the following characteristics of objects: the message, polymorphism",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "In the relational model of the database:",
+    "answers": [
+      {
+        "text": "the links between tables are described in DDL",
+        "isCorrect": false
+      },
+      {
+        "text": "the relational operators are implemented in DDL",
+        "isCorrect": false
+      },
+      {
+        "text": "there is the set type restriction",
+        "isCorrect": false
+      },
+      {
+        "text": "there is the location operator for records",
+        "isCorrect": false
+      },
+      {
+        "text": "there is the NULL value",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "When organizing data in files, the reference levels are:",
+    "answers": [
+      {
+        "text": "conceptual",
+        "isCorrect": false
+      },
+      {
+        "text": "programmer",
+        "isCorrect": false
+      },
+      {
+        "text": "global",
+        "isCorrect": false
+      },
+      {
+        "text": "network",
+        "isCorrect": false
+      },
+      {
+        "text": "overall",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "In the hierarchical model of the database:",
+    "answers": [
+      {
+        "text": "implementation of the model is made physically",
+        "isCorrect": true
+      },
+      {
+        "text": "implementation of the model is made logically",
+        "isCorrect": false
+      },
+      {
+        "text": "if a record type has no achievements, neither have its descendents",
+        "isCorrect": false
+      },
+      {
+        "text": "there is an operator for locating a tree",
+        "isCorrect": false
+      },
+      {
+        "text": "there is an operator for locating a database",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "For the evolution of organizing data in external memory, the following aspects are envisaged:",
+    "answers": [
+      {
+        "text": "data organizing mode",
+        "isCorrect": true
+      },
+      {
+        "text": "levels of structuring data",
+        "isCorrect": false
+      },
+      {
+        "text": "processing data modes",
+        "isCorrect": true
+      },
+      {
+        "text": "redundancy of programs",
+        "isCorrect": false
+      },
+      {
+        "text": "related software",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "In the relational database model:",
+    "answers": [
+      {
+        "text": "here is the entity restriction",
+        "isCorrect": true
+      },
+      {
+        "text": "there is the concept of inner key",
+        "isCorrect": false
+      },
+      {
+        "text": "here is the notion of foreign key",
+        "isCorrect": true
+      },
+      {
+        "text": "T (a1: D1, ..., an: Dn), where T – table, ai – attribute, Di – domain, is the relational schema",
+        "isCorrect": false
+      },
+      {
+        "text": "the order of rows and columns in a table is of great importance for creating the table",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "The DB protection, in terms of data security relates to:",
+    "answers": [
+      {
+        "text": "encryption",
+        "isCorrect": true
+      },
+      {
+        "text": "concurrency control",
+        "isCorrect": false
+      },
+      {
+        "text": "views",
+        "isCorrect": true
+      },
+      {
+        "text": "control keys",
+        "isCorrect": false
+      },
+      {
+        "text": "backup",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "The DB protection, in terms of data integrity relates to:",
+    "answers": [
+      {
+        "text": "vision of network administrator",
+        "isCorrect": false
+      },
+      {
+        "text": "manual procedures",
+        "isCorrect": false
+      },
+      {
+        "text": "concurrent access control",
+        "isCorrect": true
+      },
+      {
+        "text": "data encryption",
+        "isCorrect": false
+      },
+      {
+        "text": "backup and recovery",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "The protection of the database is provided through:",
+    "answers": [
+      {
+        "text": "data security",
+        "isCorrect": true
+      },
+      {
+        "text": "the integrity of programs",
+        "isCorrect": false
+      },
+      {
+        "text": "the security of programs",
+        "isCorrect": false
+      },
+      {
+        "text": "network software",
+        "isCorrect": false
+      },
+      {
+        "text": "DBMS",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "The design of RDB using the normalization technique:",
+    "answers": [
+      {
+        "text": "removes the insert anomaly",
+        "isCorrect": false
+      },
+      {
+        "text": "removes the update anomaly",
+        "isCorrect": false
+      },
+      {
+        "text": "is a top-down approach",
+        "isCorrect": false
+      },
+      {
+        "text": "removes the delete anomaly",
+        "isCorrect": true
+      },
+      {
+        "text": "is a bottom-up approach",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "A table is in NF2 if:",
+    "answers": [
+      {
+        "text": "it is in NF3",
+        "isCorrect": false
+      },
+      {
+        "text": "all its attributes are atomic",
+        "isCorrect": false
+      },
+      {
+        "text": "it has no transitive dependencies",
+        "isCorrect": false
+      },
+      {
+        "text": "is in NF1 and each non-key attribute is fully functionally dependent on the table key",
+        "isCorrect": true
+      },
+      {
+        "text": "is in NF1 and has no incomplete functional dependencies",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Relational calculus:",
+    "answers": [
+      {
+        "text": "is a procedural language",
+        "isCorrect": false
+      },
+      {
+        "text": "is implemented in SQL language",
+        "isCorrect": false
+      },
+      {
+        "text": "can be tuple oriented having as basic construction the tuple calculus expression",
+        "isCorrect": true
+      },
+      {
+        "text": "is implemented in Quelle language",
+        "isCorrect": true
+      },
+      {
+        "text": "contains the projection operator",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "A database is in 1NF if:",
+    "answers": [
+      {
+        "text": "it is in NF2",
+        "isCorrect": false
+      },
+      {
+        "text": "is in NF2",
+        "isCorrect": true
+      },
+      {
+        "text": "has all tables in 1NF",
+        "isCorrect": true
+      },
+      {
+        "text": "has no transitive dependencies",
+        "isCorrect": false
+      },
+      {
+        "text": "has only simple keys",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "A table is in FN1 if:",
+    "answers": [
+      {
+        "text": "there are no composite attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "there are no multi-valued attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "there are no decomposable attributes",
+        "isCorrect": true
+      },
+      {
+        "text": "there are no derived attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "there are no repetitive attributes",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Similar concepts for RBD and files are:",
+    "answers": [
+      {
+        "text": "record - column",
+        "isCorrect": false
+      },
+      {
+        "text": "table - file",
+        "isCorrect": true
+      },
+      {
+        "text": "key - index",
+        "isCorrect": true
+      },
+      {
+        "text": "domain - data type",
+        "isCorrect": false
+      },
+      {
+        "text": "tuple - row",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "The following statements about relational algebra are true:",
+    "answers": [
+      {
+        "text": "it is a procedural language",
+        "isCorrect": true
+      },
+      {
+        "text": "it is a declarative language",
+        "isCorrect": false
+      },
+      {
+        "text": "the result of an operation is a relation",
+        "isCorrect": true
+      },
+      {
+        "text": "it uses operators that act on one or two relations",
+        "isCorrect": true
+      },
+      {
+        "text": "it is implemented in QUEL language",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "The following are DML commands:",
+    "answers": [
+      {
+        "text": "CREATE",
+        "isCorrect": false
+      },
+      {
+        "text": "DROP",
+        "isCorrect": false
+      },
+      {
+        "text": "SELECT",
+        "isCorrect": true
+      },
+      {
+        "text": "INSERT",
+        "isCorrect": true
+      },
+      {
+        "text": "GRANT",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "The following are DDL commands:",
+    "answers": [
+      {
+        "text": "UPDATE",
+        "isCorrect": false
+      },
+      {
+        "text": "ALTER",
+        "isCorrect": true
+      },
+      {
+        "text": "DELETE",
+        "isCorrect": false
+      },
+      {
+        "text": "CREATE",
+        "isCorrect": true
+      },
+      {
+        "text": "REVOKE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Test question 1: The command to create a table is:",
+    "answers": [
+      {
+        "text": "MAKE TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "NEW TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "CREATE TABLE",
+        "isCorrect": true
+      },
+      {
+        "text": "BUILD TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "DEFINE TABLE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Test question 2: To delete a table, you use:",
+    "answers": [
+      {
+        "text": "REMOVE TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "DROP TABLE",
+        "isCorrect": true
+      },
+      {
+        "text": "DELETE TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "ERASE TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "CLEAR TABLE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Test question 3: To add a new column to an existing table, you use:",
+    "answers": [
+      {
+        "text": "ADD COLUMN",
+        "isCorrect": false
+      },
+      {
+        "text": "INSERT COLUMN",
+        "isCorrect": false
+      },
+      {
+        "text": "ALTER TABLE ... ADD",
+        "isCorrect": true
+      },
+      {
+        "text": "MODIFY TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "EXTEND TABLE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Test question 4: The command to remove all records from a table but keep the structure is:",
+    "answers": [
+      {
+        "text": "DELETE FROM table",
+        "isCorrect": true
+      },
+      {
+        "text": "DROP TABLE",
+        "isCorrect": false
+      },
+      {
+        "text": "TRUNCATE TABLE",
+        "isCorrect": true
+      },
+      {
+        "text": "REMOVE ALL",
+        "isCorrect": false
+      },
+      {
+        "text": "CLEAR TABLE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Test question 5: To grant privileges to a user, you use:",
+    "answers": [
+      {
+        "text": "ASSIGN",
+        "isCorrect": false
+      },
+      {
+        "text": "PERMIT",
+        "isCorrect": false
+      },
+      {
+        "text": "ALLOW",
+        "isCorrect": false
+      },
+      {
+        "text": "GRANT",
+        "isCorrect": true
+      },
+      {
+        "text": "AUTHORIZE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Test question 6: To revoke privileges from a user, you use:",
+    "answers": [
+      {
+        "text": "DENY",
+        "isCorrect": false
+      },
+      {
+        "text": "REMOVE PRIVILEGE",
+        "isCorrect": false
+      },
+      {
+        "text": "REVOKE",
+        "isCorrect": true
+      },
+      {
+        "text": "CANCEL",
+        "isCorrect": false
+      },
+      {
+        "text": "WITHDRAW",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Test question 7: The command to modify data in a table is:",
+    "answers": [
+      {
+        "text": "CHANGE",
+        "isCorrect": false
+      },
+      {
+        "text": "MODIFY",
+        "isCorrect": false
+      },
+      {
+        "text": "UPDATE",
+        "isCorrect": true
+      },
+      {
+        "text": "EDIT",
+        "isCorrect": false
+      },
+      {
+        "text": "SET",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Test question 8: To retrieve data from a table, you use:",
+    "answers": [
+      {
+        "text": "GET",
+        "isCorrect": false
+      },
+      {
+        "text": "FETCH",
+        "isCorrect": false
+      },
+      {
+        "text": "SELECT",
+        "isCorrect": true
+      },
+      {
+        "text": "QUERY",
+        "isCorrect": false
+      },
+      {
+        "text": "FIND",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Test question 9: To insert new data into a table, you use:",
+    "answers": [
+      {
+        "text": "ADD",
+        "isCorrect": false
+      },
+      {
+        "text": "PUT",
+        "isCorrect": false
+      },
+      {
+        "text": "INSERT INTO",
+        "isCorrect": true
+      },
+      {
+        "text": "INCLUDE",
+        "isCorrect": false
+      },
+      {
+        "text": "APPEND",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Test question 10: To delete specific records from a table, you use:",
+    "answers": [
+      {
+        "text": "REMOVE",
+        "isCorrect": false
+      },
+      {
+        "text": "DROP",
+        "isCorrect": false
+      },
+      {
+        "text": "DELETE FROM ... WHERE",
+        "isCorrect": true
+      },
+      {
+        "text": "ERASE",
+        "isCorrect": false
+      },
+      {
+        "text": "PURGE",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Test question 11: The command ALTER TABLE can be used to:",
+    "answers": [
+      {
+        "text": "change the name of the table",
+        "isCorrect": false
+      },
+      {
+        "text": "add a new column",
+        "isCorrect": false
+      },
+      {
+        "text": "drop a column",
+        "isCorrect": false
+      },
+      {
+        "text": "modify a column's data type",
+        "isCorrect": false
+      },
+      {
+        "text": "all of the above",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "In the methodology of developing databases, the entity-relationship diagram results from the:",
+    "answers": [
+      {
+        "text": "functional analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "dynamic design",
+        "isCorrect": false
+      },
+      {
+        "text": "structural analysis",
+        "isCorrect": true
+      },
+      {
+        "text": "dynamic analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "logical design",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "When organizing a database, the following aspects are considered:",
+    "answers": [
+      {
+        "text": "organizing input data",
+        "isCorrect": false
+      },
+      {
+        "text": "organizing output data",
+        "isCorrect": false
+      },
+      {
+        "text": "organizing storing data",
+        "isCorrect": true
+      },
+      {
+        "text": "organizing the final processing",
+        "isCorrect": false
+      },
+      {
+        "text": "organizing programs",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "question": "The effectiveness of a database can be assessed by:",
+    "answers": [
+      {
+        "text": "the study of the flowchart of an organization",
+        "isCorrect": false
+      },
+      {
+        "text": "the study of initial costs",
+        "isCorrect": false
+      },
+      {
+        "text": "the calculation of return",
+        "isCorrect": true
+      },
+      {
+        "text": "relational calculus",
+        "isCorrect": false
+      },
+      {
+        "text": "relational algebra",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "question": "In the methodology for developing a database, building a view is made in the:",
+    "answers": [
+      {
+        "text": "external schema design",
+        "isCorrect": true
+      },
+      {
+        "text": "conceptual schema design",
+        "isCorrect": false
+      },
+      {
+        "text": "internal schema design",
+        "isCorrect": false
+      },
+      {
+        "text": "logical analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "overall analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "question": "The objectives in achieving a database are:",
+    "answers": [
+      {
+        "text": "the same data cannot be used in different ways",
+        "isCorrect": false
+      },
+      {
+        "text": "increasing the cost for data storage",
+        "isCorrect": false
+      },
+      {
+        "text": "retrieval requests should only be predetermined",
+        "isCorrect": false
+      },
+      {
+        "text": "database applications must be able to reuse already existing data",
+        "isCorrect": true
+      },
+      {
+        "text": "minimum redundancy, but uncontrolled",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Types of user for the databases are:",
+    "answers": [
+      {
+        "text": "small and medium enterprises",
+        "isCorrect": false
+      },
+      {
+        "text": "aggregates",
+        "isCorrect": false
+      },
+      {
+        "text": "intensives",
+        "isCorrect": false
+      },
+      {
+        "text": "end-users",
+        "isCorrect": true
+      },
+      {
+        "text": "specialists",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "In the methodology for database developing, the design phase contains:",
+    "answers": [
+      {
+        "text": "choosing the DBMS",
+        "isCorrect": true
+      },
+      {
+        "text": "choosing the involved personnel",
+        "isCorrect": false
+      },
+      {
+        "text": "choosing real world entities",
+        "isCorrect": false
+      },
+      {
+        "text": "dynamic design",
+        "isCorrect": false
+      },
+      {
+        "text": "schemas design",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "In the methodology for database developing, the analytical activity is conducted under the following aspects:",
+    "answers": [
+      {
+        "text": "static informational",
+        "isCorrect": false
+      },
+      {
+        "text": "structural",
+        "isCorrect": true
+      },
+      {
+        "text": "modular",
+        "isCorrect": false
+      },
+      {
+        "text": "object",
+        "isCorrect": false
+      },
+      {
+        "text": "functional",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "In order to achieve a database, choosing a DBMS takes into account the following aspects:",
+    "answers": [
+      {
+        "text": "legislative requirements",
+        "isCorrect": false
+      },
+      {
+        "text": "application requirements",
+        "isCorrect": true
+      },
+      {
+        "text": "technical facilities of DBMS",
+        "isCorrect": true
+      },
+      {
+        "text": "universal programming languages",
+        "isCorrect": false
+      },
+      {
+        "text": "limits of users",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "question": "These are types of indexes:",
+    "answers": [
+      {
+        "text": "trees",
+        "isCorrect": true
+      },
+      {
+        "text": "networks",
+        "isCorrect": false
+      },
+      {
+        "text": "spatial",
+        "isCorrect": true
+      },
+      {
+        "text": "distributed",
+        "isCorrect": false
+      },
+      {
+        "text": "hash",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "question": "When choosing an indexing key:",
+    "answers": [
+      {
+        "text": "the attributes in ORDER BY clause are candidates for the key.",
+        "isCorrect": false
+      },
+      {
+        "text": "the attributes in FROM clause are candidates for the key.",
+        "isCorrect": false
+      },
+      {
+        "text": "the attributes in HAVING clause are candidates for the key.",
+        "isCorrect": false
+      },
+      {
+        "text": "the attributes in GROUP BY clause are candidates for the key.",
+        "isCorrect": false
+      },
+      {
+        "text": "the attributes in WHERE clause are candidates for the key.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "question": "The partitioning methods offered by Oracle are:",
+    "answers": [
+      {
+        "text": "range partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "hash partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "list partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "composite range-hash partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "composite range-list partitions",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "question": "In Oracle subpartitions can be:",
+    "answers": [
+      {
+        "text": "range",
+        "isCorrect": false
+      },
+      {
+        "text": "hash",
+        "isCorrect": true
+      },
+      {
+        "text": "list",
+        "isCorrect": true
+      },
+      {
+        "text": "index",
+        "isCorrect": false
+      },
+      {
+        "text": "cluster",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "question": "When creating range partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "the partitioning method: range",
+        "isCorrect": true
+      },
+      {
+        "text": "the partitioning method: interval",
+        "isCorrect": false
+      },
+      {
+        "text": "the partition's column",
+        "isCorrect": true
+      },
+      {
+        "text": "the partition bounds",
+        "isCorrect": true
+      },
+      {
+        "text": "the partition values",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Whatever the partition's type, the following elements must be specified:",
+    "answers": [
+      {
+        "text": "the method",
+        "isCorrect": true
+      },
+      {
+        "text": "the intervals",
+        "isCorrect": false
+      },
+      {
+        "text": "the values",
+        "isCorrect": false
+      },
+      {
+        "text": "the partition columns",
+        "isCorrect": true
+      },
+      {
+        "text": "the number of partitions",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "question": "When creating range-hash partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "the partitioning method: hash",
+        "isCorrect": false
+      },
+      {
+        "text": "the partition's column",
+        "isCorrect": true
+      },
+      {
+        "text": "the partition bounds",
+        "isCorrect": true
+      },
+      {
+        "text": "the subpartitioning method: hash",
+        "isCorrect": true
+      },
+      {
+        "text": "the subpartitioning method: range",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "question": "When creating hash partitions, there must be specified:",
+    "answers": [
+      {
+        "text": "the partition bounds",
+        "isCorrect": false
+      },
+      {
+        "text": "the partition intervals",
+        "isCorrect": false
+      },
+      {
+        "text": "the number of partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "the columns of partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "the partitioning method",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Clusters have:",
+    "answers": [
+      {
+        "text": "advantages for retrieving",
+        "isCorrect": true
+      },
+      {
+        "text": "advantages for updating",
+        "isCorrect": false
+      },
+      {
+        "text": "disadvantages for indexing",
+        "isCorrect": false
+      },
+      {
+        "text": "disadvantages for retrieving",
+        "isCorrect": false
+      },
+      {
+        "text": "disadvantages for updating",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Optimized requests can be obtained by:",
+    "answers": [
+      {
+        "text": "using indexes",
+        "isCorrect": true
+      },
+      {
+        "text": "using partitions",
+        "isCorrect": false
+      },
+      {
+        "text": "using the DBMS optimizer",
+        "isCorrect": false
+      },
+      {
+        "text": "using clusters",
+        "isCorrect": false
+      },
+      {
+        "text": "using views",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Optimizing the storing space can be made by:",
+    "answers": [
+      {
+        "text": "reusing data",
+        "isCorrect": true
+      },
+      {
+        "text": "reallocating the data",
+        "isCorrect": false
+      },
+      {
+        "text": "compaction of data",
+        "isCorrect": false
+      },
+      {
+        "text": "dynamic allocation of space",
+        "isCorrect": true
+      },
+      {
+        "text": "locking the accounts",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Clusters are created for tables that:",
+    "answers": [
+      {
+        "text": "are very big",
+        "isCorrect": false
+      },
+      {
+        "text": "are very small",
+        "isCorrect": false
+      },
+      {
+        "text": "are subjected to repeated requests and are rarely updated",
+        "isCorrect": true
+      },
+      {
+        "text": "are frequently queried together",
+        "isCorrect": true
+      },
+      {
+        "text": "participate in joins in multiple queries",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "question": "The decision for using clusters is made considering:",
+    "answers": [
+      {
+        "text": "the frequency of updates",
+        "isCorrect": true
+      },
+      {
+        "text": "the frequency of common queries on the clusters' indexes",
+        "isCorrect": false
+      },
+      {
+        "text": "the DBA's experience",
+        "isCorrect": false
+      },
+      {
+        "text": "the amount of data in tables",
+        "isCorrect": false
+      },
+      {
+        "text": "the number of indexes",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Clustering can be applied on:",
+    "answers": [
+      {
+        "text": "retail DB",
+        "isCorrect": false
+      },
+      {
+        "text": "telco DB",
+        "isCorrect": false
+      },
+      {
+        "text": "documentary DB",
+        "isCorrect": true
+      },
+      {
+        "text": "medical DB",
+        "isCorrect": false
+      },
+      {
+        "text": "airport DB",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "question": "The steps for creating a cluster index are:",
+    "answers": [
+      {
+        "text": "I. Create the view",
+        "isCorrect": false
+      },
+      {
+        "text": "II. Create the index",
+        "isCorrect": false
+      },
+      {
+        "text": "III. Create the cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "IV. Insert data in cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "V. Delete the view",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "question": "CREATE INDEX idx_1 ON CLUSTER cluster_3;",
+    "answers": [
+      {
+        "text": "is wrong because an index cannot be created on clusters",
+        "isCorrect": false
+      },
+      {
+        "text": "is wrong because the cluster has to have a table specified",
+        "isCorrect": false
+      },
+      {
+        "text": "is the command for creating a cluster index",
+        "isCorrect": true
+      },
+      {
+        "text": "is the command for creating a cluster table",
+        "isCorrect": false
+      },
+      {
+        "text": "assumes the cluster is already created",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "question": "ALL_CLUSTERS:",
+    "answers": [
+      {
+        "text": "is a view that contains all clusters from the DB",
+        "isCorrect": false
+      },
+      {
+        "text": "is a view that contains all clusters that are accessible to the current user",
+        "isCorrect": true
+      },
+      {
+        "text": "is a view that contains all clusters in user's schema",
+        "isCorrect": true
+      },
+      {
+        "text": "is a view that can be queried",
+        "isCorrect": true
+      },
+      {
+        "text": "is a cluster that can be queried",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Characteristics for the hierarchical structure:",
+    "answers": [
+      {
+        "text": "A subordinate can be reached in many ways",
+        "isCorrect": false
+      },
+      {
+        "text": "A subordinate node can have only one superior",
+        "isCorrect": true
+      },
+      {
+        "text": "A node can have any number of subordinates and superiors",
+        "isCorrect": false
+      },
+      {
+        "text": "A subordinate node must have many superiors",
+        "isCorrect": false
+      },
+      {
+        "text": "A superior may have one or many subordinates",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "question": "In a table one can have:",
+    "answers": [
+      {
+        "text": "A simple primary key",
+        "isCorrect": true
+      },
+      {
+        "text": "A composed primary key",
+        "isCorrect": true
+      },
+      {
+        "text": "A simple foreign key",
+        "isCorrect": true
+      },
+      {
+        "text": "A foreign primary key",
+        "isCorrect": false
+      },
+      {
+        "text": "A control key",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "question": "The conceptual schema is the result of:",
+    "answers": [
+      {
+        "text": "The system study",
+        "isCorrect": false
+      },
+      {
+        "text": "The system analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "The application requirements",
+        "isCorrect": false
+      },
+      {
+        "text": "The database structure's design",
+        "isCorrect": true
+      },
+      {
+        "text": "The database functions' design",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "question": "The clusters are useful for:",
+    "answers": [
+      {
+        "text": "Optimizing the database access",
+        "isCorrect": true
+      },
+      {
+        "text": "Requests",
+        "isCorrect": false
+      },
+      {
+        "text": "Updates",
+        "isCorrect": false
+      },
+      {
+        "text": "Data inserts",
+        "isCorrect": false
+      },
+      {
+        "text": "Documentary databases",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "question": "A components database system architecture includes:",
+    "answers": [
+      {
+        "text": "data",
+        "isCorrect": true
+      },
+      {
+        "text": "database management system",
+        "isCorrect": true
+      },
+      {
+        "text": "application programs",
+        "isCorrect": true
+      },
+      {
+        "text": "legal and administrative regulations",
+        "isCorrect": false
+      },
+      {
+        "text": "hardware",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Having the table STUDENT (name, year, group, no_stud_group, group_secretary, birth_date), what affirmation(s) is(are) not true:",
+    "answers": [
+      {
+        "text": "The table is in 2NF",
+        "isCorrect": true
+      },
+      {
+        "text": "The table has a fully functionally dependence",
+        "isCorrect": true
+      },
+      {
+        "text": "The table has a non-transitive dependence",
+        "isCorrect": false
+      },
+      {
+        "text": "The table is normalized",
+        "isCorrect": true
+      },
+      {
+        "text": "The table has a composed primary key",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "question": "In the relational model:",
+    "answers": [
+      {
+        "text": "There is the “record” notion",
+        "isCorrect": false
+      },
+      {
+        "text": "The attributes that have a role in making the links between tables are called composed keys",
+        "isCorrect": false
+      },
+      {
+        "text": "The links between tables are described in DML",
+        "isCorrect": false
+      },
+      {
+        "text": "There is the “table schema” notion",
+        "isCorrect": true
+      },
+      {
+        "text": "Projection, negation and existential are relational algebra operators",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "question": "The object is characterized by:",
+    "answers": [
+      {
+        "text": "identifier",
+        "isCorrect": true
+      },
+      {
+        "text": "methods",
+        "isCorrect": false
+      },
+      {
+        "text": "messages",
+        "isCorrect": false
+      },
+      {
+        "text": "public implementation",
+        "isCorrect": false
+      },
+      {
+        "text": "private interface",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Which of the following is NOT a characteristic of a database system?",
+    "answers": [
+      {
+        "text": "Data independence",
+        "isCorrect": false
+      },
+      {
+        "text": "Controlled redundancy",
+        "isCorrect": false
+      },
+      {
+        "text": "Centralized control",
+        "isCorrect": false
+      },
+      {
+        "text": "File-based processing",
+        "isCorrect": true
+      },
+      {
+        "text": "Concurrent access",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "question": "In SQL, the GROUP BY clause is used to:",
+    "answers": [
+      {
+        "text": "sort rows",
+        "isCorrect": false
+      },
+      {
+        "text": "filter rows before grouping",
+        "isCorrect": false
+      },
+      {
+        "text": "group rows that have the same values in specified columns",
+        "isCorrect": true
+      },
+      {
+        "text": "join tables",
+        "isCorrect": false
+      },
+      {
+        "text": "define a view",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "question": "The HAVING clause in SQL is used to:",
+    "answers": [
+      {
+        "text": "filter rows before grouping",
+        "isCorrect": false
+      },
+      {
+        "text": "filter groups after aggregation",
+        "isCorrect": true
+      },
+      {
+        "text": "sort grouped results",
+        "isCorrect": false
+      },
+      {
+        "text": "specify join conditions",
+        "isCorrect": false
+      },
+      {
+        "text": "define computed columns",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "question": "A transaction in a DBMS must satisfy the ACID properties. 'C' stands for:",
+    "answers": [
+      {
+        "text": "Consistency",
+        "isCorrect": true
+      },
+      {
+        "text": "Concurrency",
+        "isCorrect": false
+      },
+      {
+        "text": "Control",
+        "isCorrect": false
+      },
+      {
+        "text": "Commit",
+        "isCorrect": false
+      },
+      {
+        "text": "Cache",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "question": "In Oracle, the command to enable row movement for a table (required for partition key updates) is:",
+    "answers": [
+      {
+        "text": "ALTER TABLE ... ENABLE ROW MOVEMENT",
+        "isCorrect": true
+      },
+      {
+        "text": "ALTER TABLE ... ALLOW MOVEMENT",
+        "isCorrect": false
+      },
+      {
+        "text": "SET ROW MOVEMENT ON",
+        "isCorrect": false
+      },
+      {
+        "text": "MODIFY TABLE ... MOVE ROWS",
+        "isCorrect": false
+      },
+      {
+        "text": "ENABLE TABLE MOVEMENT",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Having the following command: CREATE TABLE sales (invoice_no NUMBER, sale_year INT NOT NULL, sale_month INT NOT NULL, sale_day INT NOT NULL) PARTITION BY RANGE (sale_year, sale_month, sale_day) (PARTITION sales_q1 VALUES LESS THAN (1999, 04, 01), ...); what statement is true:",
+    "answers": [
+      {
+        "text": "A row with sale_year=1999, sale_month=8, and sale_day=1 would be stored in partition sales_q3.",
+        "isCorrect": true
+      },
+      {
+        "text": "A row with sale_year=1999, sale_month=10, and sale_day=11 would be stored in partition sales_q3.",
+        "isCorrect": false
+      },
+      {
+        "text": "this is an example of hash partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "this is an example of range partitioning.",
+        "isCorrect": true
+      },
+      {
+        "text": "this is an example of list partitioning.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "question": "What affirmation is it true:",
+    "answers": [
+      {
+        "text": "State-transition diagram comes from structural analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "Data flow diagram comes from functional analysis",
+        "isCorrect": true
+      },
+      {
+        "text": "State-transition diagram comes from functional analysis",
+        "isCorrect": false
+      },
+      {
+        "text": "State-transition diagram comes from dynamic analysis",
+        "isCorrect": true
+      },
+      {
+        "text": "Entity-relationship diagram comes from conceptual analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Choose the right answers about SQL commands:",
+    "answers": [
+      {
+        "text": "ALTER VIEW modifies a view",
+        "isCorrect": true
+      },
+      {
+        "text": "ALTER VIEW modifies a table",
+        "isCorrect": false
+      },
+      {
+        "text": "COMMIT completes all previous transactions",
+        "isCorrect": true
+      },
+      {
+        "text": "COMMIT is a command for updating",
+        "isCorrect": false
+      },
+      {
+        "text": "A view may be modified using CREATE OR REPLACE VIEW command.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
+    "answers": [
+      {
+        "text": "There are 3 constraints defined for the STUDENTS table",
+        "isCorrect": true
+      },
+      {
+        "text": "The System names all the constraints",
+        "isCorrect": false
+      },
+      {
+        "text": "There is a referential constraint",
+        "isCorrect": false
+      },
+      {
+        "text": "IDS field has a domain constraint",
+        "isCorrect": false
+      },
+      {
+        "text": "an entity constraint is defined for the STUDENTS table",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "question": "The command: CREATE INDEX idx_cluster ON CLUSTER clust1;",
+    "answers": [
+      {
+        "text": "Creates a cluster called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "Creates a table called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "Creates an index called IDX_CLUSTER",
+        "isCorrect": true
+      },
+      {
+        "text": "Helps optimizing future requests",
+        "isCorrect": true
+      },
+      {
+        "text": "Is not working",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "question": "The table STUDENT (id, name, addresses, group, year)",
+    "answers": [
+      {
+        "text": "Is not normalized",
+        "isCorrect": true
+      },
+      {
+        "text": "Has group attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "Has repetitive attributes",
+        "isCorrect": false
+      },
+      {
+        "text": "Has all attributes with basic values",
+        "isCorrect": false
+      },
+      {
+        "text": "Has join dependences",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Characteristics for the network structure:",
+    "answers": [
+      {
+        "text": "A subordinate can be reached in multiple ways",
+        "isCorrect": true
+      },
+      {
+        "text": "A subordinate node can have only one superior",
+        "isCorrect": false
+      },
+      {
+        "text": "A node can have any number of subordinates and superiors",
+        "isCorrect": true
+      },
+      {
+        "text": "A superior may have one or many subordinates",
+        "isCorrect": true
+      },
+      {
+        "text": "A subordinate node must have many superiors",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "question": "In the design of OODB the objects can be grouped in:",
+    "answers": [
+      {
+        "text": "Composite objects = they have at least one multi-value property and all the properties are not objects",
+        "isCorrect": true
+      },
+      {
+        "text": "Compound objects = they have at least one multi-value property and all the properties are not objects",
+        "isCorrect": false
+      },
+      {
+        "text": "Aggregated objects = objects that represent groups of entities and contain group properties that are transmitted to all instances of subclasses (inheritance).",
+        "isCorrect": true
+      },
+      {
+        "text": "Simple objects = they have single-valued properties (domain with one value) and have properties which are objects",
+        "isCorrect": false
+      },
+      {
+        "text": "Associated objects = independent objects that are designed to establish a link between other objects",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4); what statement is true:",
+    "answers": [
+      {
+        "text": "this is an example of range partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "The \"id\" is the partitioning key.",
+        "isCorrect": true
+      },
+      {
+        "text": "this is an example of list partitioning.",
+        "isCorrect": false
+      },
+      {
+        "text": "The \"garden\" is the partitioning key.",
+        "isCorrect": false
+      },
+      {
+        "text": "this is an example of hash partitioning.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Choose the right answers about SQL commands:",
+    "answers": [
+      {
+        "text": "A partition cannot be dropped",
+        "isCorrect": false
+      },
+      {
+        "text": "A partition can be dropped by using the DROP PARTITION command",
+        "isCorrect": false
+      },
+      {
+        "text": "A partition can be dropped by using the ALTER TABLE command",
+        "isCorrect": true
+      },
+      {
+        "text": "An index cannot be dropped",
+        "isCorrect": false
+      },
+      {
+        "text": "An index can be dropped using the DROP INDEX command",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Having the following command: CREATE TABLE students (ids VARCHAR2(10) PRIMARY KEY, name VARCHAR2(20) NOT NULL, faculty VARCHAR2(3) CONSTRAINT ckl CHECK(faculty IN ('COM','CIB','MAN')))",
+    "answers": [
+      {
+        "text": "There are no integrity constraints",
+        "isCorrect": false
+      },
+      {
+        "text": "Ck1 is a domain constraint",
+        "isCorrect": true
+      },
+      {
+        "text": "NAME field has a unique key constraint associated",
+        "isCorrect": false
+      },
+      {
+        "text": "IDS field has a unique key constraint associated",
+        "isCorrect": true
+      },
+      {
+        "text": "The primary key constraint has no name",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "question": "The command: CREATE TABLE products_cluster CLUSTER clust1(prod_id) AS SELECT * FROM products WHERE price>1000;",
+    "answers": [
+      {
+        "text": "Creates a cluster called CLUST1",
+        "isCorrect": false
+      },
+      {
+        "text": "Creates a table called PRODUCTS_CLUSTER",
+        "isCorrect": true
+      },
+      {
+        "text": "Creates a cluster called PRODUCTS_CLUSTER",
+        "isCorrect": false
+      },
+      {
+        "text": "Puts in the cluster only the products that have the price greater than 1000",
+        "isCorrect": true
+      },
+      {
+        "text": "Is not working",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "question": "The table STUDENT (id, name, surname, faculty, city)",
+    "answers": [
+      {
+        "text": "Has a composed primary key",
+        "isCorrect": false
+      },
+      {
+        "text": "Is normalized",
+        "isCorrect": false
+      },
+      {
+        "text": "Is in the 3rd Normal Form",
+        "isCorrect": false
+      },
+      {
+        "text": "Has a transitive dependence",
+        "isCorrect": true
+      },
+      {
+        "text": "Has a non-transitive dependence",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4 STORE IN (garden1, garden2, garden3, garden4);",
+    "answers": [
+      {
+        "text": "The partitioning key is 'name'",
+        "isCorrect": false
+      },
+      {
+        "text": "Each partition stores rows based on hash of 'id'",
+        "isCorrect": true
+      },
+      {
+        "text": "This is list partitioning",
+        "isCorrect": false
+      },
+      {
+        "text": "The number of partitions is 3",
+        "isCorrect": false
+      },
+      {
+        "text": "Partition names are garden1–garden4",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "question": "In Oracle, to drop a partition, you use:",
+    "answers": [
+      {
+        "text": "DROP PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "ALTER TABLE ... DROP PARTITION",
+        "isCorrect": true
+      },
+      {
+        "text": "DELETE PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "REMOVE PARTITION",
+        "isCorrect": false
+      },
+      {
+        "text": "TRUNCATE PARTITION",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "question": "A clustered index in Oracle:",
+    "answers": [
+      {
+        "text": "Stores table data physically ordered by the index key",
+        "isCorrect": true
+      },
+      {
+        "text": "Can be created on any table",
+        "isCorrect": false
+      },
+      {
+        "text": "Requires the table to be organized as a cluster",
+        "isCorrect": true
+      },
+      {
+        "text": "Improves performance for range queries",
+        "isCorrect": true
+      },
+      {
+        "text": "Cannot be unique",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Which of the following is true about views?",
+    "answers": [
+      {
+        "text": "A view can contain data from multiple tables",
+        "isCorrect": true
+      },
+      {
+        "text": "A view stores data physically",
+        "isCorrect": false
+      },
+      {
+        "text": "Views can be updated only if they are simple (single table, no aggregates)",
+        "isCorrect": true
+      },
+      {
+        "text": "CREATE OR REPLACE VIEW replaces an existing view",
+        "isCorrect": true
+      },
+      {
+        "text": "Views improve security by restricting access",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "question": "In relational algebra, the natural join operator:",
+    "answers": [
+      {
+        "text": "Requires explicit attribute names",
+        "isCorrect": false
+      },
+      {
+        "text": "Combines tuples with equal values on common attributes",
+        "isCorrect": true
+      },
+      {
+        "text": "Is equivalent to Cartesian product + selection",
+        "isCorrect": true
+      },
+      {
+        "text": "Eliminates duplicate columns",
+        "isCorrect": true
+      },
+      {
+        "text": "Is denoted by ⨝",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "question": "The SQL command: SELECT city + state location FROM customers;",
+    "answers": [
+      {
+        "text": "Concatenates city and state into a column named location",
+        "isCorrect": true
+      },
+      {
+        "text": "Uses '+' as string concatenation (Oracle-specific)",
+        "isCorrect": true
+      },
+      {
+        "text": "Will fail in standard SQL (use || instead)",
+        "isCorrect": false
+      },
+      {
+        "text": "Returns one column",
+        "isCorrect": true
+      },
+      {
+        "text": "Is invalid because '+' is arithmetic only",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Having the following command: CREATE TABLE flowers (id NUMBER, name VARCHAR2(60)) PARTITION BY HASH (id) PARTITIONS 4;",
+    "answers": [
+      {
+        "text": "This creates 4 partitions named SYS_P1, SYS_P2, etc.",
+        "isCorrect": true
+      },
+      {
+        "text": "The partitioning key must be NOT NULL",
+        "isCorrect": true
+      },
+      {
+        "text": "Rows are distributed evenly across partitions",
+        "isCorrect": true
+      },
+      {
+        "text": "You cannot specify storage clauses without STORE IN",
+        "isCorrect": false
+      },
+      {
+        "text": "Hash partitioning supports direct access via partition key",
+        "isCorrect": true
+      }
+    ]
+  }
+]
