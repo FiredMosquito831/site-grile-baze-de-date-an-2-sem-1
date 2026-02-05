@@ -11828,7 +11828,7 @@
   },
 {
     "id": 81,
-    "question": "Having the following command: CREATE TABLE sales (invoice_no NUMBER, sale_year INT NOT NULL, sale_month INT NOT NULL, sale_day INT NOT NULL) PARTITION BY RANGE (sale_year, sale_month, sale_day) (PARTITION sales_q1 VALUES LESS THAN (1999, 04, 01), (PARTITION sales_q1 VALUES LESS THAN (1999, 07, 01),(PARTITION sales_q1 VALUES LESS THAN (1999, 10, 01),(PARTITION sales_q1 VALUES LESS THAN (2000, 01, 01 ); what statement is true:",
+    "question": "Having the following command: CREATE TABLE sales (invoice_no NUMBER, sale_year INT NOT NULL, sale_month INT NOT NULL, sale_day INT NOT NULL) PARTITION BY RANGE (sale_year, sale_month, sale_day) (PARTITION sales_q1 VALUES LESS THAN (1999, 04, 01), (PARTITION sales_q2 VALUES LESS THAN (1999, 07, 01),(PARTITION sales_q3 VALUES LESS THAN (1999, 10, 01),(PARTITION sales_q4 VALUES LESS THAN (2000, 01, 01 ); what statement is true:",
     "answers": [
       { "text": "a) A row with sale_year=1999, sale_month=8, and sale_day=1 would be stored in partition sales_q3.", "isCorrect": true },
       { "text": "b) A row with sale_year=1999, sale_month=10, and sale_day=11 would be stored in partition sales_q3.", "isCorrect": false },
