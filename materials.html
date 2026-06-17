@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases Materials</title>
+    <style>
+        :root {
+            --bg: #08111f;
+            --bg-2: #10233b;
+            --panel: rgba(10, 18, 31, 0.84);
+            --panel-2: rgba(18, 30, 49, 0.92);
+            --line: rgba(148, 163, 184, 0.2);
+            --text: #eef5ff;
+            --muted: #a5b4cf;
+            --blue: #63a5ff;
+            --green: #39d98a;
+            --amber: #f7ba57;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 10% 15%, rgba(99, 165, 255, 0.18), transparent 24rem),
+                radial-gradient(circle at 85% 12%, rgba(57, 217, 138, 0.14), transparent 18rem),
+                linear-gradient(145deg, var(--bg), var(--bg-2));
+            color: var(--text);
+            font-family: "Segoe UI", Tahoma, sans-serif;
+        }
+
+        main {
+            width: min(1220px, calc(100% - 28px));
+            margin: 0 auto;
+            padding: 30px 0 64px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #bfdbfe;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .hero {
+            border: 1px solid var(--line);
+            border-radius: 28px;
+            background: linear-gradient(135deg, rgba(23, 39, 63, 0.96), rgba(12, 20, 35, 0.88));
+            box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+            padding: clamp(24px, 4vw, 42px);
+            margin-bottom: 20px;
+        }
+
+        .eyebrow {
+            color: var(--green);
+            font-size: 0.78rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+
+        h1 {
+            margin: 12px 0 10px;
+            font-size: clamp(2.2rem, 5vw, 4rem);
+            line-height: 0.96;
+        }
+
+        .lead {
+            max-width: 860px;
+            color: var(--muted);
+            line-height: 1.68;
+            font-size: 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .panel {
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            background: var(--panel);
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.22);
+            padding: 22px;
+        }
+
+        .section-title {
+            margin: 0 0 12px;
+            font-size: 1.12rem;
+            font-weight: 800;
+        }
+
+        .section-copy {
+            margin: 0 0 16px;
+            color: var(--muted);
+            line-height: 1.62;
+        }
+
+        .cards {
+            display: grid;
+            gap: 14px;
+        }
+
+        .card {
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            border-radius: 20px;
+            background: var(--panel-2);
+            padding: 18px;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .badge.blue {
+            color: #dbeafe;
+            background: rgba(59, 130, 246, 0.18);
+            border: 1px solid rgba(96, 165, 250, 0.24);
+        }
+
+        .badge.green {
+            color: #dcfce7;
+            background: rgba(34, 197, 94, 0.16);
+            border: 1px solid rgba(74, 222, 128, 0.2);
+        }
+
+        .badge.amber {
+            color: #fef3c7;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid rgba(251, 191, 36, 0.24);
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 0.82rem;
+            white-space: nowrap;
+        }
+
+        h2 {
+            margin: 0 0 8px;
+            font-size: 1.2rem;
+            line-height: 1.22;
+        }
+
+        .summary,
+        .details {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.65;
+        }
+
+        .details {
+            margin-top: 10px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 42px;
+            padding: 0 14px;
+            border-radius: 14px;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            background: rgba(255, 255, 255, 0.06);
+            font-size: 0.84rem;
+            font-weight: 800;
+        }
+
+        .btn.primary {
+            border-color: transparent;
+            background: linear-gradient(135deg, #3b82f6, #4f46e5);
+        }
+
+        .sidebar-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .sidebar-item {
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            border-radius: 16px;
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .sidebar-item strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .sidebar-item span {
+            color: var(--muted);
+            line-height: 1.55;
+            font-size: 0.9rem;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 6px;
+            padding: 2px 6px;
+        }
+
+        @media (max-width: 930px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <a class="back" href="./index.html">← Back to quiz</a>
+
+        <section class="hero">
+            <div class="eyebrow">Study Materials</div>
+            <h1>Databases / SQL</h1>
+            <p class="lead">
+                These PDFs are ordered by actual exam usefulness: short synthesis and execution-focused guides first,
+                then the full course and seminar corpus, then topic-specific drills for DDL, DML, functions, hierarchies,
+                views, indexes, NoSQL, and storage topics.
+            </p>
+        </section>
+
+        <section class="grid">
+            <div class="panel">
+                <h2 class="section-title">Recommended Order</h2>
+                <p class="section-copy">
+                    Start with the compressed high-value study path, then use the full sources only when you need depth
+                    or worked seminar examples. The last group is for targeted revision on the topics that tend to
+                    generate practical and MCQ traps.
+                </p>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge blue">1. Fast Synthesis</span>
+                            <span class="meta">44 pages</span>
+                        </div>
+                        <h2>Databases Courses Synthesis</h2>
+                        <p class="summary">
+                            The strongest first-pass document for broad exam prep. It condenses the full Courses 1-14
+                            series into a structured synthesis instead of raw lecture scans.
+                        </p>
+                        <p class="details">
+                            Best use: read this first if you want the shortest path from zero to exam-ready conceptual
+                            coverage before switching into MCQs or practical SQL work.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/databases-courses-synthesis.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/databases-courses-synthesis.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge blue">2. Practical Core</span>
+                            <span class="meta">14 pages</span>
+                        </div>
+                        <h2>Best Practice For Exam Practical Part</h2>
+                        <p class="summary">
+                            A concentrated implementation guide around SELECT, views, and hierarchical queries, with
+                            execution-order explanations and practical SQL framing.
+                        </p>
+                        <p class="details">
+                            Best use: use this as the practical exam manual when you need to execute queries correctly,
+                            not just recognize theory in MCQ form.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/exam-practical-best-practices.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/exam-practical-best-practices.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">3. Main Cheatsheet</span>
+                            <span class="meta">15 pages</span>
+                        </div>
+                        <h2>Cheatsheet V3 Including Hierarchies And Views</h2>
+                        <p class="summary">
+                            The more complete expanded reorganized SQL cheatsheet. Covers DDL foundations and extends into
+                            higher-yield structures like hierarchies and views.
+                        </p>
+                        <p class="details">
+                            Best use: keep this next to the quiz site during revision. It is short enough for rapid lookup
+                            but broad enough to support both theory and practice.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/cheatsheet-v3-hierarchies-views.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/cheatsheet-v3-hierarchies-views.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">4. Alternate Cheatsheet</span>
+                            <span class="meta">15 pages</span>
+                        </div>
+                        <h2>DB Cheatsheet 2 Updated And Most Recent</h2>
+                        <p class="summary">
+                            A second reorganized SQL cheatsheet revision. Very close in scope to V3, useful as a backup
+                            phrasing/version when one explanation clicks better than the other.
+                        </p>
+                        <p class="details">
+                            Best use: compare with V3 only when you want a second condensed phrasing, not as your first
+                            document.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/db-cheatsheet-2-latest.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/db-cheatsheet-2-latest.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge amber">5. Full Course Source</span>
+                            <span class="meta">282 pages</span>
+                        </div>
+                        <h2>Courses 1-14</h2>
+                        <p class="summary">
+                            The full primary lecture corpus. This is the authoritative source when you need the original
+                            explanations, not the compressed synthesis.
+                        </p>
+                        <p class="details">
+                            Best use: open only when a quiz topic or synthesis section is unclear and you need the full
+                            context behind it.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/courses-1-14.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/courses-1-14.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge amber">6. Full Seminar Source</span>
+                            <span class="meta">52 pages</span>
+                        </div>
+                        <h2>Seminars 1-14</h2>
+                        <p class="summary">
+                            The original seminar compilation with the practical learning path and worked topic coverage
+                            across the semester.
+                        </p>
+                        <p class="details">
+                            Best use: use this when you want the original seminar sequencing and examples, especially for
+                            practice-oriented revision.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/seminars-1-14.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/seminars-1-14.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge amber">7. Reworked Seminar Path</span>
+                            <span class="meta">34 pages</span>
+                        </div>
+                        <h2>Seminars 1-14 Rewritten</h2>
+                        <p class="summary">
+                            A cleaner restructured version of the seminar materials that keeps the full information but
+                            improves readability and flow.
+                        </p>
+                        <p class="details">
+                            Best use: if the original seminar pack feels noisy, use this version instead as the practical
+                            learning path.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/seminars-1-14-restructured.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/seminars-1-14-restructured.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge amber">8. Compact Seminar Pack</span>
+                            <span class="meta">27 pages</span>
+                        </div>
+                        <h2>Databases Sem 1-9</h2>
+                        <p class="summary">
+                            A shorter seminar-oriented pack for the first nine seminar topics, good for mid-length review
+                            when the full 14-seminar set is too large.
+                        </p>
+                        <p class="details">
+                            Best use: use this as a lighter seminar pass before going into the larger complete seminar files.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/databases-sem-1-9.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/databases-sem-1-9.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">12 pages</span>
+                        </div>
+                        <h2>Hierarchical Views Indexes</h2>
+                        <p class="summary">
+                            Exam-ready reference focused on hierarchical queries, views, and indexes across the higher-yield
+                            seminar range.
+                        </p>
+                        <p class="details">
+                            Best use: targeted revision after you already understand the basics and need one concentrated file
+                            for these trap-heavy topics.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/hierarchies-views-indexes.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/hierarchies-views-indexes.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">5 pages</span>
+                        </div>
+                        <h2>Hierarchies Practice</h2>
+                        <p class="summary">
+                            A compact hierarchical-query drill file with both theory and practice framing for tree-structured SQL work.
+                        </p>
+                        <p class="details">
+                            Best use: short focused practice right before quizzes or exam questions on CONNECT BY and parent-child traversal.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/hierarchies-practice.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/hierarchies-practice.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">6 pages</span>
+                        </div>
+                        <h2>DDL Theory Seminars 2-4</h2>
+                        <p class="summary">
+                            Focused DDL guide covering schema-definition commands and the structural side of SQL.
+                        </p>
+                        <p class="details">
+                            Best use: isolated review for CREATE, ALTER, DROP, constraints, and schema-design logic.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/ddl-theory-seminars-2-4.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/ddl-theory-seminars-2-4.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">18 pages</span>
+                        </div>
+                        <h2>DML And Querying Seminars 4-6</h2>
+                        <p class="summary">
+                            Dedicated revision file for data manipulation and query construction, including the main exam-relevant query patterns.
+                        </p>
+                        <p class="details">
+                            Best use: targeted review for INSERT/UPDATE/DELETE/MERGE and the query reasoning that supports practical tasks.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/dml-querying-seminars-4-6.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/dml-querying-seminars-4-6.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">11 pages</span>
+                        </div>
+                        <h2>Single Row And Single Table Functions 7-9</h2>
+                        <p class="summary">
+                            Function-focused guide for single-row functions, grouped behavior, and the related query techniques around that seminar block.
+                        </p>
+                        <p class="details">
+                            Best use: direct refresh for string/date/number functions and their role inside single-table and grouped queries.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/functions-seminars-7-9.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/functions-seminars-7-9.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">9 pages</span>
+                        </div>
+                        <h2>Seminars 9-11 Indexing, Clusters, Physical Storage</h2>
+                        <p class="summary">
+                            Specialized revision on performance and physical-design topics: indexes, clusters, and storage structure.
+                        </p>
+                        <p class="details">
+                            Best use: focused prep for the more infrastructure-oriented questions that sit beyond basic SQL querying.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/indexing-clusters-physical-storage-seminars-9-11.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/indexing-clusters-physical-storage-seminars-9-11.pdf" download>Download</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-top">
+                            <span class="badge green">Topic Drill</span>
+                            <span class="meta">13 pages</span>
+                        </div>
+                        <h2>Seminars 12-14 NoSQL, DB Evolution, IMDBS</h2>
+                        <p class="summary">
+                            End-of-course trends and optimization pack focused on query optimization, database evolution, and non-relational directions.
+                        </p>
+                        <p class="details">
+                            Best use: final-topic revision after the SQL core is stable, especially for conceptual MCQs about architecture and DB trends.
+                        </p>
+                        <div class="actions">
+                            <a class="btn primary" href="./materials/nosql-imdbs-seminars-12-14.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+                            <a class="btn" href="./materials/nosql-imdbs-seminars-12-14.pdf" download>Download</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="panel">
+                <h2 class="section-title">How To Use Them</h2>
+                <div class="sidebar-list">
+                    <div class="sidebar-item">
+                        <strong>Fastest route</strong>
+                        <span>Read <code>Databases Courses Synthesis</code>, then <code>Best Practice For Exam Practical Part</code>, then go back to the quiz sets.</span>
+                    </div>
+                    <div class="sidebar-item">
+                        <strong>Practical-first route</strong>
+                        <span>Use the practical best-practice guide first, then the hierarchy and querying drill PDFs, then validate with quizzes.</span>
+                    </div>
+                    <div class="sidebar-item">
+                        <strong>Deep coverage route</strong>
+                        <span>Use <code>Courses 1-14</code> plus <code>Seminars 1-14</code> or the restructured seminar file when the synthesis is not enough.</span>
+                    </div>
+                    <div class="sidebar-item">
+                        <strong>Current MCQ sets</strong>
+                        <span>The active quiz sets in this site are <code>Previous Exam</code>, <code>Generated Questions</code>, and <code>Grile Carte</code>.</span>
+                    </div>
+                </div>
+            </aside>
+        </section>
+    </main>
+</body>
+</html>
