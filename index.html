@@ -683,7 +683,7 @@
                         </div>
 
 {isLeft && (
-                            <div className="mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 space-y-2">
+                            <div className="hidden xl:block mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 space-y-2">
                                 <p className="text-[10px] uppercase tracking-[0.18em] font-black text-gray-400 dark:text-gray-500 mb-2">Comunitate și resurse</p>
                                 <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/40 transition-colors">
                                     <i className="ph-bold ph-squares-four text-base flex-shrink-0"></i>
@@ -701,6 +701,22 @@
                         )}
                     </div>
                 </aside>
+            );
+        }
+
+        function CommunityLinksMobile() {
+            return (
+                <div className="flex flex-wrap gap-2">
+                    <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-blue-50 dark:bg-blue-900/20 border-blue-100 dark:border-blue-800 text-blue-700 dark:text-blue-300">
+                        <i className="ph-bold ph-squares-four"></i> Hub Grile ASE
+                    </a>
+                    <a href="https://discord.gg/nktDnnTQCh" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-indigo-50 dark:bg-indigo-900/20 border-indigo-100 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300">
+                        <i className="ph-bold ph-discord-logo"></i> Discord CSIE
+                    </a>
+                    <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-emerald-50 dark:bg-emerald-900/20 border-emerald-100 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300">
+                        <i className="ph-bold ph-archive-box"></i> Arhivă ASE
+                    </a>
+                </div>
             );
         }
 
@@ -795,6 +811,9 @@
 
             return (
                 <div className="min-h-screen p-4 xl:p-6 fade-in">
+                    <div className="xl:hidden max-w-7xl mx-auto mb-3">
+                        <CommunityLinksMobile />
+                    </div>
                     <div className="mx-auto grid w-full max-w-7xl grid-cols-1 xl:grid-cols-[minmax(230px,1fr)_minmax(420px,448px)_minmax(230px,1fr)] gap-4 xl:gap-6 items-start xl:pt-4">
                     <div className="order-2 xl:order-1">
                         <SetupGuidePanel side="left" />
