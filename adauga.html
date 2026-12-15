@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaugă materii și întrebări — builder interactiv</title>
+<style>
+  :root{--bg:#0f1117;--panel:#1a1d27;--panel2:#222535;--line:#2e3248;--text:#e2e8f0;--dim:#94a3b8;--accent:#4f8ef7;--green:#22c55e;--red:#ef4444;--amber:#f59e0b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5}
+  main{max-width:1100px;margin:0 auto;padding:20px 16px 80px}
+  h1{color:var(--amber);margin:0 0 4px} h2{color:var(--accent);margin:28px 0 10px;font-size:16px}
+  p.lead{color:var(--dim);margin:0 0 16px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .field{display:flex;flex-direction:column;gap:4px;min-width:140px;flex:1}
+  label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
+  input[type=text],input[type=number],textarea,select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--text);padding:8px 10px;font:inherit;width:100%}
+  textarea{min-height:90px;resize:vertical;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+  button{cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:8px;padding:7px 12px;font-weight:700;font-size:12px}
+  button:hover{border-color:var(--accent)}
+  button.primary{background:linear-gradient(135deg,#2563eb,#4f46e5);border:0;color:#fff}
+  button.danger{color:var(--red);border-color:#7f1d1d}
+  button.ok{color:var(--green)}
+  .drop{border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--dim);transition:.15s;cursor:pointer}
+  .drop.over{border-color:var(--accent);background:rgba(79,142,247,.08);color:var(--text)}
+  .drop strong{color:var(--text)}
+  .qcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+  .qhead{display:flex;gap:8px;align-items:center;padding:8px 12px;background:var(--panel2);border-bottom:1px solid var(--line)}
+  .qhead .num{font-weight:800;color:var(--accent);font-size:12px}
+  .qhead .preview{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--dim);font-size:12px}
+  .qbody{padding:12px}
+  .opt{display:flex;gap:8px;align-items:center;margin:6px 0}
+  .opt .mark{cursor:pointer;border:2px solid var(--line);border-radius:6px;width:26px;height:26px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:var(--dim);background:transparent}
+  .opt .mark.correct{background:var(--green);border-color:var(--green);color:#fff}
+  .opt input{flex:1}
+  .opt button{padding:4px 8px}
+  .badge{display:inline-block;font-size:10px;font-weight:800;border-radius:999px;padding:2px 8px;border:1px solid var(--line);color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+  .badge.err{color:var(--red);border-color:#7f1d1d} .badge.warn{color:var(--amber);border-color:#78350f} .badge.ok{color:var(--green);border-color:#14532d}
+  .errs{color:var(--red);font-size:12px;margin:4px 0 0}
+  pre.out{background:#0b0e14;border:1px solid var(--line);border-radius:10px;padding:12px;overflow:auto;max-height:300px;font-size:11px;color:#9ecbff}
+  .small{color:var(--dim);font-size:12px}
+  a{color:var(--accent)}
+  .hidden{display:none}
+  .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14532d;color:#dcfce7;padding:10px 16px;border-radius:10px;font-weight:700;opacity:0;transition:.25s;pointer-events:none}
+  .toast.show{opacity:1}
+</style>
+</head>
+<body>
+<main>
+  <h1>Adaugă materii și întrebări</h1>
+  <p class="lead">Builder interactiv: trage fișiere (JSON / TXT / MD), lipește text, corectează întrebările, validează și descarcă seturile + intrarea de config.
+    Totul rulează local în browser; nu se trimite nimic nicăieri. La final pui fișierele în <code>sets/</code> și <code>sets_en/</code> și adaugi intrarea în <code>data/config.json</code>.
+    <a href="INSTRUCTIUNI.html">Instrucțiuni complete</a> · <a href="index.html">Înapoi la quiz</a></p>
+
+  <h2>1. Detaliile materiei / setului</h2>
+  <div class="panel row">
+    <div class="field"><label>Set ID (fără spații)</label><input type="text" id="setId" placeholder="ex. peag-nou"></div>
+    <div class="field"><label>Nume afișat</label><input type="text" id="setName" placeholder="ex. PEAG nou"></div>
+    <div class="field"><label>Nume scurt</label><input type="text" id="setShort" placeholder="ex. PEAG"></div>
+    <div class="field" style="max-width:180px"><label>Pictogramă (Phosphor)</label>
+      <select id="setIcon">
+        <option value="ph-flask">ph-flask</option><option value="ph-database">ph-database</option><option value="ph-stack">ph-stack</option>
+        <option value="ph-brain">ph-brain</option><option value="ph-cards">ph-cards</option><option value="ph-code">ph-code</option>
+        <option value="ph-book-open">ph-book-open</option><option value="ph-sparkle">ph-sparkle</option><option value="ph-seal-check">ph-seal-check</option>
+      </select></div>
+    <div class="field" style="max-width:130px"><label>Culoare</label>
+      <select id="setColor"><option>blue</option><option>emerald</option><option>amber</option><option>violet</option><option>cyan</option><option>red</option><option>pink</option></select></div>
+    <div class="field" style="max-width:180px"><label>Presetări (virgulă)</label><input type="text" id="setPresets" value="10,20,50,all"></div>
+  </div>
+
+  <h2>2. Importă întrebări</h2>
+  <div class="panel">
+    <div class="drop" id="drop">
+      <strong>Trage aici</strong> fișiere JSON / TXT / MD / CSV / HTML (poți pune mai multe deodată)<br>
+      sau <strong>click pentru a alege</strong>
+      <input type="file" id="fileInput" multiple accept=".json,.txt,.md,.csv,.html,.htm" class="hidden">
+    </div>
+    <p class="small" style="margin:10px 0 4px">…sau lipește text / JSON aici:</p>
+    <textarea id="pasteArea" placeholder='Exemplu TXT:
+Question 1
+Ce face un BroadcastReceiver?
+a) rulează în background
+b) primește mesaje de la sistem
+Correct: b
+
+sau JSON: [{"question":"...","answers":[{"text":"...","isCorrect":true}]}]'></textarea>
+    <div class="row" style="margin-top:8px">
+      <button class="primary" id="btnParsePaste">Adaugă din text</button>
+      <span class="small">Formate acceptate: JSON (listă sau {questions}), „Question N … Correct: a,b”, „N. … a) … (corect)”.</span>
+    </div>
+  </div>
+
+  <h2>3. Întrebările (<span id="qCount">0</span>)</h2>
+  <div class="row" style="margin-bottom:6px">
+    <button id="btnAddQ">+ Întrebare goală</button>
+    <button class="danger" id="btnClearAll">Golește tot</button>
+  </div>
+  <div id="errors" class="panel hidden"></div>
+  <div id="list"></div>
+
+  <h2>4. Export</h2>
+  <div class="panel">
+    <div class="row">
+      <label style="display:flex;align-items:center;gap:6px;text-transform:none;font-size:13px"><input type="checkbox" id="alsoEn" checked> exportă și <code>sets_en/</code> (copie identică deocamdată)</label>
+      <button class="ok" id="btnDownload">Descarcă setul (JSON)</button>
+      <button id="btnConfig">Copiază intrarea de config</button>
+      <span class="small" id="exportStatus"></span>
+    </div>
+    <p class="small" style="margin:10px 0 4px">Previzualizare set:</p>
+    <pre class="out" id="preview">{}</pre>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const state = { questions: [] };
+  const DRAFT_KEY = 'adauga_draft_v1';
+
+  const toast = (msg) => { const t = $('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800); };
+
+  function saveDraft() {
+    try {
+      localStorage.setItem(DRAFT_KEY, JSON.stringify({
+        meta: { id: $('setId').value, name: $('setName').value, short: $('setShort').value, icon: $('setIcon').value, color: $('setColor').value, presets: $('setPresets').value },
+        questions: state.questions
+      }));
+    } catch (e) {}
+  }
+  function loadDraft() {
+    try {
+      const d = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null');
+      if (!d) return;
+      if (d.meta) { $('setId').value = d.meta.id || ''; $('setName').value = d.meta.name || ''; $('setShort').value = d.meta.short || ''; if (d.meta.icon) $('setIcon').value = d.meta.icon; if (d.meta.color) $('setColor').value = d.meta.color; if (d.meta.presets) $('setPresets').value = d.meta.presets; }
+      if (Array.isArray(d.questions)) state.questions = d.questions;
+      toast('Draft restaurat din browser');
+    } catch (e) {}
+  }
+
+  // ---------- parsers ----------
+  const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+
+  function parseJsonText(text) {
+    let data;
+    try { data = JSON.parse(text); } catch (e) { return null; }
+    let qs = data;
+    if (data && !Array.isArray(data)) qs = data.questions || data.data || data.items || null;
+    if (!Array.isArray(qs)) return null;
+    return qs.map(q => {
+      const answers = Array.isArray(q.answers) ? q.answers.map(a => typeof a === 'string'
+        ? { text: a, isCorrect: false }
+        : { text: norm(a.text || a.answer || a.label), isCorrect: Boolean(a.isCorrect ?? a.correct) })
+        : typeof q.answers === 'object' && q.answers ? Object.entries(q.answers).map(([k, v]) => ({ text: norm(v), isCorrect: Array.isArray(q.correct) && q.correct.map(String).includes(String(k)) })) : [];
+      return { question: norm(q.question || q.q || q.text || q.intrebare), answers, explanation: norm(q.explanation || q.exp), code: q.code || '', category: q.category || q.src || '' };
+    }).filter(q => q.question || q.answers.length);
+  }
+
+  function parseTxtBlocks(text) {
+    const out = [];
+    const lines = text.replace(/\r\n?/g, '\n').split('\n');
+    let cur = null, mode = null;
+    const push = () => { if (cur && cur.question && cur.answers.length >= 2) out.push(cur); cur = null; };
+    const markCorrect = (spec) => {
+      const toks = (spec || '').toLowerCase().match(/\b([a-z]|\d+)\b/g) || [];
+      if (!cur) return;
+      cur.answers.forEach((a, i) => { if (toks.includes(String.fromCharCode(97 + i)) || toks.includes(String(i + 1))) a.isCorrect = true; });
+    };
+    for (const raw of lines) {
+      const line = raw.trim();
+      if (!line) continue;
+      let m;
+      if ((m = line.match(/^Question\s+(\d+)\b/i))) { push(); cur = { question: '', answers: [], explanation: '', code: '', category: '' }; mode = 'q'; continue; }
+      if ((m = line.match(/^(\d+)[\.\)]\s+(.+)$/)) && !/^[a-eA-E][\.\)]/.test(line)) {
+        if (cur && cur.answers.length >= 2) push();
+        if (!cur) cur = { question: '', answers: [], explanation: '', code: '', category: '' };
+        cur.question = cur.question ? cur.question + ' ' + m[2] : m[2]; mode = 'q'; continue;
+      }
+      if (!cur) continue;
+      if ((m = line.match(/^Correct\s*:\s*(.+)$/i))) { markCorrect(m[1]); mode = 'key'; continue; }
+      if ((m = line.match(/^([a-eA-E])[\.\)]\s*(.+)$/))) {
+        let t = m[2];
+        let isC = false;
+        if (/\{\.mark\}/.test(t) || /\((corect|correct)\)/i.test(t) || /^corect\b/i.test(t)) { isC = true; }
+        t = norm(t.replace(/\{\.mark\}/g, '').replace(/\((corect|correct)\)\s*\.?/gi, '').replace(/^corect\s*[:\-]?\s*/i, ''));
+        cur.answers.push({ text: t, isCorrect: isC });
+        mode = 'a'; continue;
+      }
+      if ((m = line.match(/^Explica[tț]ie\s*:\s*(.+)$/i))) { cur.explanation = (cur.explanation + ' ' + m[1]).trim(); continue; }
+      if (mode === 'q') cur.question = (cur.question + ' ' + line).trim();
+      else if (mode === 'a' && cur.answers.length) cur.answers[cur.answers.length - 1].text += ' ' + line;
+    }
+    push();
+    return out;
+  }
+
+  function parseAny(text) {
+    const t = String(text || '').trim();
+    if (!t) return [];
+    const js = parseJsonText(t);
+    if (js && js.length) return js;
+    if (/^[{[]/.test(t)) return []; // JSON stricat: nu ghici
+    if (/<(html|body|div|script)/i.test(t)) {
+      const doc = new DOMParser().parseFromString(t, 'text/html');
+      const txt = doc.body ? doc.body.innerText || doc.body.textContent : t;
+      return parseTxtBlocks(txt);
+    }
+    return parseTxtBlocks(t);
+  }
+
+  // ---------- editing ----------
+  function render() {
+    const list = $('list');
+    list.innerHTML = '';
+    state.questions.forEach((q, qi) => {
+      const card = document.createElement('div');
+      card.className = 'qcard';
+      const head = document.createElement('div');
+      head.className = 'qhead';
+      head.innerHTML = `<span class="num">#${qi + 1}</span><span class="preview"></span>`;
+      head.querySelector('.preview').textContent = q.question || '(întrebare goală)';
+      const del = document.createElement('button'); del.className = 'danger'; del.textContent = 'Șterge'; del.onclick = () => { state.questions.splice(qi, 1); render(); };
+      head.appendChild(del);
+      card.appendChild(head);
+
+      const body = document.createElement('div'); body.className = 'qbody';
+      const mk = (tag, attrs, on) => { const el = document.createElement(tag); Object.assign(el, attrs); if (on) el.addEventListener(on[0], on[1]); return el; };
+      const qta = mk('textarea', { value: q.question, placeholder: 'Textul întrebării' });
+      qta.oninput = () => { q.question = qta.value; head.querySelector('.preview').textContent = q.question || '(întrebare goală)'; update(); };
+      body.appendChild(qta);
+
+      const meta = document.createElement('div'); meta.className = 'row'; meta.style.margin = '8px 0';
+      const cat = mk('input', { type: 'text', value: q.category || '', placeholder: 'Categorie / sursă (opțional)' });
+      cat.oninput = () => { q.category = cat.value; update(); };
+      const codeTa = mk('textarea', { value: q.code || '', placeholder: 'Cod (opțional) — apare în bloc monospaced' });
+      codeTa.style.minHeight = '46px'; codeTa.oninput = () => { q.code = codeTa.value; update(); };
+      meta.appendChild(cat); meta.appendChild(codeTa); body.appendChild(meta);
+
+      q.answers.forEach((a, ai) => {
+        const row = document.createElement('div'); row.className = 'opt';
+        const mark = document.createElement('button'); mark.type = 'button'; mark.className = 'mark' + (a.isCorrect ? ' correct' : ''); mark.textContent = String.fromCharCode(65 + ai);
+        mark.title = 'Marchează corect (toggle)'; mark.onclick = () => { a.isCorrect = !a.isCorrect; render(); update(); };
+        const inp = mk('input', { type: 'text', value: a.text, placeholder: 'Textul variantei' });
+        inp.oninput = () => { a.text = inp.value; update(); };
+        const rm = document.createElement('button'); rm.textContent = '✕'; rm.title = 'Șterge varianta'; rm.onclick = () => { q.answers.splice(ai, 1); render(); update(); };
+        row.appendChild(mark); row.appendChild(inp); row.appendChild(rm); body.appendChild(row);
+      });
+
+      const addOpt = document.createElement('button'); addOpt.textContent = '+ Variantă'; addOpt.onclick = () => { q.answers.push({ text: '', isCorrect: false }); render(); update(); };
+      body.appendChild(addOpt);
+
+      const exp = mk('textarea', { value: q.explanation || '', placeholder: 'Explicație (opțională) — apare doar dacă utilizatorul activează opțiunea' });
+      exp.style.minHeight = '46px'; exp.style.marginTop = '8px'; exp.oninput = () => { q.explanation = exp.value; update(); };
+      body.appendChild(exp);
+
+      card.appendChild(body); list.appendChild(card);
+    });
+    $('qCount').textContent = state.questions.length;
+  }
+
+  function validate() {
+    const errs = [];
+    const seen = new Map();
+    state.questions.forEach((q, i) => {
+      const tag = `#${i + 1}`;
+      const key = norm(q.question).toLowerCase();
+      if (!key) errs.push(`${tag}: textul întrebării e gol`);
+      else if (seen.has(key)) errs.push(`${tag}: duplicat cu #${seen.get(key)}`);
+      else seen.set(key, i + 1);
+      if (q.answers.length < 2) errs.push(`${tag}: mai puțin de 2 variante`);
+      if (!q.answers.some(a => a.isCorrect)) errs.push(`${tag}: niciun răspuns corect marcat`);
+      if (q.answers.every(a => a.isCorrect) && q.answers.length) errs.push(`${tag}: toate variantele marcate corect?`);
+      if (q.answers.some(a => !norm(a.text))) errs.push(`${tag}: variantă fără text`);
+    });
+    return errs;
+  }
+
+  function toEngineSet() {
+    return state.questions.map((q, i) => {
+      const o = { id: i + 1, question: norm(q.question), answers: q.answers.map(a => ({ text: norm(a.text), isCorrect: Boolean(a.isCorrect) })) };
+      if (q.explanation && q.explanation.trim()) o.explanation = norm(q.explanation);
+      if (q.code && q.code.trim()) o.code = q.code;
+      if (q.category && q.category.trim()) o.category = norm(q.category);
+      return o;
+    });
+  }
+
+  function update() {
+    const errs = validate();
+    const box = $('errors');
+    if (errs.length) {
+      box.classList.remove('hidden');
+      box.innerHTML = '<strong style="color:var(--red)">Probleme de corectat (' + errs.length + '):</strong><ul style="margin:6px 0 0 18px">' + errs.slice(0, 40).map(e => '<li>' + esc(e) + '</li>').join('') + '</ul>';
+    } else box.classList.add('hidden');
+    $('preview').textContent = JSON.stringify(toEngineSet().slice(0, 3), null, 1) + (state.questions.length > 3 ? '\n… (' + (state.questions.length - 3) + ' mai multe)' : '');
+    saveDraft();
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+  function addParsed(parsed, label) {
+    if (!parsed.length) { toast('Nimic de importat din ' + label); return; }
+    parsed.forEach(q => state.questions.push({ question: q.question || '', answers: (q.answers || []).map(a => ({ text: a.text || '', isCorrect: !!a.isCorrect })), explanation: q.explanation || '', code: q.code || '', category: q.category || '' }));
+    render(); update();
+    toast(`+${parsed.length} întrebări din ${label}`);
+  }
+
+  async function handleFiles(files) {
+    for (const f of files) {
+      const text = await f.text();
+      addParsed(parseAny(text), f.name);
+    }
+  }
+
+  // ---------- events ----------
+  $('drop').addEventListener('click', () => $('fileInput').click());
+  $('fileInput').addEventListener('change', (e) => { handleFiles([...e.target.files]); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(ev => $('drop').addEventListener(ev, (e) => { e.preventDefault(); $('drop').classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(ev => $('drop').addEventListener(ev, (e) => { e.preventDefault(); $('drop').classList.remove('over'); }));
+  $('drop').addEventListener('drop', (e) => { if (e.dataTransfer && e.dataTransfer.files.length) handleFiles([...e.dataTransfer.files]); });
+  $('btnParsePaste').onclick = () => { const t = $('pasteArea').value; if (!t.trim()) return toast('Lipește întâi text'); addParsed(parseAny(t), 'text lipit'); $('pasteArea').value = ''; };
+  $('btnAddQ').onclick = () => { state.questions.push({ question: '', answers: [{ text: '', isCorrect: false }, { text: '', isCorrect: false }], explanation: '', code: '', category: '' }); render(); update(); };
+  $('btnClearAll').onclick = () => { if (!confirm('Golești toate întrebările?')) return; state.questions = []; render(); update(); toast('Golit'); };
+  $('btnDownload').onclick = () => {
+    const errs = validate();
+    if (errs.length) { toast('Corectează întâi problemele (secțiunea 3)'); return; }
+    const id = ($('setId').value || 'set-nou').trim().replace(/\s+/g, '-');
+    const blob = new Blob([JSON.stringify(toEngineSet(), null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = id + '.json'; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    if ($('alsoEn').checked) {
+      const blob2 = new Blob([JSON.stringify(toEngineSet(), null, 2)], { type: 'application/json' });
+      const a2 = document.createElement('a'); a2.href = URL.createObjectURL(blob2); a2.download = id + '.en.json'; a2.click();
+      setTimeout(() => URL.revokeObjectURL(a2.href), 1000);
+    }
+    $('exportStatus').textContent = `Descărcat ${id}.json (pune-l în sets/, iar copia .en.json în sets_en/ ca ${id}.json).`;
+  };
+  $('btnConfig').onclick = async () => {
+    const id = ($('setId').value || 'set-nou').trim().replace(/\s+/g, '-');
+    const presets = $('setPresets').value.split(',').map(x => x.trim()).filter(Boolean).map(x => x === 'all' ? 'all' : (parseInt(x, 10) || x));
+    const entry = {
+      [id]: {
+        id, displayName: $('setName').value || id, shortName: $('setShort').value || id.slice(0, 4).toUpperCase(),
+        icon: $('setIcon').value, colorClass: $('setColor').value,
+        dataFile: `sets/${id}.json`, englishDataFile: `sets_en/${id}.json`,
+        chapters: null, presets, defaultCount: typeof presets[0] === 'number' ? presets[0] : 10
+      }
+    };
+    const snippet = JSON.stringify(entry, null, 2);
+    try { await navigator.clipboard.writeText(snippet); $('exportStatus').textContent = 'Intrarea de config copiată în clipboard.'; }
+    catch (e) { $('preview').textContent = snippet; $('exportStatus').textContent = 'Clipboard blocat — intrarea e afișată în previzualizare.'; }
+    $('preview').textContent = snippet;
+  };
+  ['setId', 'setName', 'setShort', 'setIcon', 'setColor', 'setPresets'].forEach(id => $(id).addEventListener('input', update));
+
+  loadDraft();
+  render();
+  update();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "title": "Databases Exam quiz and simulation",
+  "subtitle": "Created by Alexandru Amadeus",
+  "displayOrder": [
+    "previous",
+    "generated",
+    "book"
+  ],
+  "defaultSet": "previous",
+  "links": {
+    "youtube": "https://youtube.com"
+  },
+  "sets": {
+    "previous": {
+      "id": "previous",
+      "displayName": "Previous Exam",
+      "shortName": "Previous",
+      "icon": "ph-clock-counter-clockwise",
+      "colorClass": "indigo",
+      "dataFile": "sets/previous.json",
+      "englishDataFile": "sets_en/previous.json",
+      "chapters": null,
+      "presets": [
+        5,
+        10,
+        20,
+        "all"
+      ],
+      "defaultCount": 26
+    },
+    "generated": {
+      "id": "generated",
+      "displayName": "Generated Questions",
+      "shortName": "Generated",
+      "icon": "ph-cpu",
+      "colorClass": "orange",
+      "dataFile": "sets/generated.json",
+      "englishDataFile": "sets_en/generated.json",
+      "chapters": [
+        { "id": "ch1", "label": "Chapter 1", "range": [1, 30] },
+        { "id": "ch2", "label": "Chapter 2", "range": [31, 60] },
+        { "id": "ch3", "label": "Chapter 3", "range": [61, 90] },
+        { "id": "ch4", "label": "Chapter 4", "range": [91, 120] },
+        { "id": "ch5", "label": "Chapter 5", "range": [121, 150] },
+        { "id": "ch6", "label": "Chapter 6", "range": [151, 180] },
+        { "id": "ch7", "label": "Chapter 7", "range": [181, 210] },
+        { "id": "ch8", "label": "Chapter 8", "range": [211, 240] },
+        { "id": "ch9", "label": "Chapter 9", "range": [241, 270] },
+        { "id": "ch10", "label": "Chapter 10", "range": [271, 300] },
+        { "id": "ch11", "label": "Chapter 11", "range": [301, 330] },
+        { "id": "ch12", "label": "Chapter 12", "range": [331, 360] }
+      ],
+      "presets": [
+        10,
+        20,
+        30,
+        60
+      ],
+      "defaultCount": 30
+    },
+    "book": {
+      "id": "book",
+      "displayName": "Grile Carte",
+      "shortName": "Grile Carte",
+      "icon": "ph-book-open",
+      "colorClass": "purple",
+      "dataFile": "sets/book.json",
+      "englishDataFile": "sets_en/book.json",
+      "chapters": null,
+      "presets": [
+        10,
+        25,
+        50,
+        "all"
+      ],
+      "defaultCount": 112
+    }
+  }
+}
