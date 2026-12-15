@@ -681,6 +681,20 @@
                                 Tip: for single-answer questions, click one option. For multi-answer questions, select every correct option before checking or submitting.
                             </p>
                         </div>
+
+{isLeft && (
+                            <div className="mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 space-y-2">
+                                <p className="text-[10px] uppercase tracking-[0.18em] font-black text-gray-400 dark:text-gray-500 mb-2">Comunitate și resurse</p>
+                                <a href="https://discord.gg/nktDnnTQCh" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 transition-colors">
+                                    <i className="ph-bold ph-discord-logo text-base flex-shrink-0"></i>
+                                    <span className="text-[11px] font-bold leading-tight">Alătură-te comunității CSIE de studenți pe Discord</span>
+                                </a>
+                                <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition-colors">
+                                    <i className="ph-bold ph-archive-box text-base flex-shrink-0"></i>
+                                    <span className="text-[11px] font-bold leading-tight">Arhiva de materiale ASE — ase-index.danubelabs.net</span>
+                                </a>
+                            </div>
+                        )}
                     </div>
                 </aside>
             );
