@@ -683,19 +683,39 @@
                         </div>
 
 {isLeft && (
-                            <div className="hidden xl:block mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 space-y-2">
+                            <div className="hidden xl:block mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 space-y-2.5">
                                 <p className="text-[10px] uppercase tracking-[0.18em] font-black text-gray-400 dark:text-gray-500 mb-2">Comunitate și resurse</p>
-                                <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/40 transition-colors">
-                                    <i className="ph-bold ph-squares-four text-base flex-shrink-0"></i>
-                                    <span className="text-[11px] font-bold leading-tight">Toate grilele într-un singur loc — Hub Grile ASE</span>
+                                <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3.5 rounded-xl bg-blue-600 text-white shadow-md hover:bg-blue-700 hover:-translate-y-0.5 hover:shadow-lg transition-all">
+                                    <i className="ph-bold ph-squares-four text-xl flex-shrink-0"></i>
+                                    <span className="leading-tight">
+                                        <span className="block text-sm font-black">Hub Grile ASE</span>
+                                        <span className="block text-[11px] font-medium text-blue-100">Toate grilele într-un singur loc</span>
+                                    </span>
+                                    <span className="ml-auto flex-shrink-0 text-xs font-black">→</span>
                                 </a>
-                                <a href="https://discord.gg/nktDnnTQCh" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 transition-colors">
-                                    <i className="ph-bold ph-discord-logo text-base flex-shrink-0"></i>
-                                    <span className="text-[11px] font-bold leading-tight">Alătură-te comunității CSIE de studenți pe Discord</span>
+                                <a href="https://discord.gg/bQpGxnaxPu" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3.5 rounded-xl bg-[#5865f2] text-white shadow-md hover:brightness-110 hover:-translate-y-0.5 hover:shadow-lg transition-all">
+                                    <i className="ph-bold ph-discord-logo text-xl flex-shrink-0"></i>
+                                    <span className="leading-tight">
+                                        <span className="block text-sm font-black">Comunitatea CSIE pe Discord</span>
+                                        <span className="block text-[11px] font-medium text-indigo-100">Alătură-te comunității de studenți</span>
+                                    </span>
+                                    <span className="ml-auto flex-shrink-0 text-xs font-black">→</span>
                                 </a>
-                                <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition-colors">
-                                    <i className="ph-bold ph-archive-box text-base flex-shrink-0"></i>
-                                    <span className="text-[11px] font-bold leading-tight">Arhiva de materiale ASE — ase-index.danubelabs.net</span>
+                                <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3.5 rounded-xl bg-emerald-600 text-white shadow-md hover:bg-emerald-700 hover:-translate-y-0.5 hover:shadow-lg transition-all">
+                                    <i className="ph-bold ph-archive-box text-xl flex-shrink-0"></i>
+                                    <span className="leading-tight">
+                                        <span className="block text-sm font-black">Arhiva de materiale ASE</span>
+                                        <span className="block text-[11px] font-medium text-emerald-100">ase-index.danubelabs.net</span>
+                                    </span>
+                                    <span className="ml-auto flex-shrink-0 text-xs font-black">→</span>
+                                </a>
+                                <a href="https://drive.google.com/drive/folders/1pSDQxPjXHqc8AhiBJjgRZztBqukV3lS-?usp=sharing" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3.5 rounded-xl bg-[#7e2a34] text-white shadow-md hover:brightness-110 hover:-translate-y-0.5 hover:shadow-lg transition-all">
+                                    <i className="ph-bold ph-folder-open text-xl flex-shrink-0"></i>
+                                    <span className="leading-tight">
+                                        <span className="block text-sm font-black">Arhivă Drive — toate materialele</span>
+                                        <span className="block text-[11px] font-medium text-red-100">Toți anii, într-un singur folder</span>
+                                    </span>
+                                    <span className="ml-auto flex-shrink-0 text-xs font-black">→</span>
                                 </a>
                             </div>
                         )}
@@ -707,14 +727,17 @@
         function CommunityLinksMobile() {
             return (
                 <div className="flex flex-wrap gap-2">
-                    <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-blue-50 dark:bg-blue-900/20 border-blue-100 dark:border-blue-800 text-blue-700 dark:text-blue-300">
+                    <a href="https://firedmosquito831.github.io/grile-hub/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black text-white bg-blue-600 shadow hover:bg-blue-700 transition-colors">
                         <i className="ph-bold ph-squares-four"></i> Hub Grile ASE
                     </a>
-                    <a href="https://discord.gg/nktDnnTQCh" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-indigo-50 dark:bg-indigo-900/20 border-indigo-100 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300">
+                    <a href="https://discord.gg/bQpGxnaxPu" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black text-white bg-[#5865f2] shadow hover:brightness-110 transition-colors">
                         <i className="ph-bold ph-discord-logo"></i> Discord CSIE
                     </a>
-                    <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3 py-2 rounded-lg border text-[11px] font-bold transition-colors bg-emerald-50 dark:bg-emerald-900/20 border-emerald-100 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300">
+                    <a href="https://ase-index.danubelabs.net" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black text-white bg-emerald-600 shadow hover:bg-emerald-700 transition-colors">
                         <i className="ph-bold ph-archive-box"></i> Arhivă ASE
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1pSDQxPjXHqc8AhiBJjgRZztBqukV3lS-?usp=sharing" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black text-white bg-[#7e2a34] shadow hover:brightness-110 transition-colors">
+                        <i className="ph-bold ph-folder-open"></i> Drive — toți anii
                     </a>
                 </div>
             );
